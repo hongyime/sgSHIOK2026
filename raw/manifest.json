@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-26T14:39:38.668919+00:00",
+  "generated_at": "2026-07-27T12:52:08.469093+00:00",
   "sources": {
     "building_points": {
       "bytes": 57012074,
@@ -9,6 +9,33 @@
       "sha256": "7c987511548de3a82da403cabca02702031e02ade8703a9e401417883dfeb702",
       "source_name": "HDB Existing Building",
       "url_as_discovered": "https://s3.ap-southeast-1.amazonaws.com/blobs.data.gov.sg/d_16b157c52ed637edd6ba1232e026258d.geojson?AWSAccessKeyId=REDACTED_HISTORICAL_TOKEN&Expires=1785055836&Signature=REDACTED_HISTORICAL_TOKEN&X-Amzn-Trace-Id=Root%3D1-6a65bc4c-56ceeaa43dc7bd2a59c228db%3BParent%3D73e76f52680ebe9e%3BSampled%3D0%3BLineage%3D1%3Ab9934a3d%3A0&response-content-disposition=attachment%3B%20filename%3D%22HDBExistingBuilding.geojson%22&x-amz-security-token=REDACTED_HISTORICAL_TOKEN"
+    },
+    "bus_routes": {
+      "bytes": 6211748,
+      "etag": null,
+      "fetched_at": "2026-07-27T12:52:05.789605+00:00",
+      "last_modified": null,
+      "sha256": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+      "source_name": "Bus Routes",
+      "url_as_discovered": "https://datamall2.mytransport.sg/ltaodataservice/BusRoutes"
+    },
+    "bus_services": {
+      "bytes": 185358,
+      "etag": null,
+      "fetched_at": "2026-07-27T12:52:06.210491+00:00",
+      "last_modified": null,
+      "sha256": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+      "source_name": "Bus Services",
+      "url_as_discovered": "https://datamall2.mytransport.sg/ltaodataservice/BusServices"
+    },
+    "bus_stops": {
+      "bytes": 719050,
+      "etag": null,
+      "fetched_at": "2026-07-27T12:52:08.469093+00:00",
+      "last_modified": null,
+      "sha256": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+      "source_name": "Bus Stops",
+      "url_as_discovered": "https://datamall2.mytransport.sg/ltaodataservice/BusStops"
     },
     "covered_linkway": {
       "bytes": 1096785,
