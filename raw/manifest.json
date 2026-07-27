@@ -1,14 +1,77 @@
 {
-  "generated_at": "2026-07-25T17:46:33.864992+00:00",
+  "generated_at": "2026-07-26T14:39:38.668919+00:00",
   "sources": {
+    "building_points": {
+      "bytes": 57012074,
+      "etag": "\"dc2b820605a8a986c1bbfe5700ff9032-6\"",
+      "fetched_at": "2026-07-26T07:50:46.948823+00:00",
+      "last_modified": "Sun, 21 Jun 2026 02:06:46 GMT",
+      "sha256": "7c987511548de3a82da403cabca02702031e02ade8703a9e401417883dfeb702",
+      "source_name": "HDB Existing Building",
+      "url_as_discovered": "https://s3.ap-southeast-1.amazonaws.com/blobs.data.gov.sg/d_16b157c52ed637edd6ba1232e026258d.geojson?AWSAccessKeyId=REDACTED_HISTORICAL_TOKEN&Expires=1785055836&Signature=REDACTED_HISTORICAL_TOKEN&X-Amzn-Trace-Id=Root%3D1-6a65bc4c-56ceeaa43dc7bd2a59c228db%3BParent%3D73e76f52680ebe9e%3BSampled%3D0%3BLineage%3D1%3Ab9934a3d%3A0&response-content-disposition=attachment%3B%20filename%3D%22HDBExistingBuilding.geojson%22&x-amz-security-token=REDACTED_HISTORICAL_TOKEN"
+    },
+    "covered_linkway": {
+      "bytes": 1096785,
+      "etag": "W/\"10bc51-6577cb5926587\"",
+      "fetched_at": "2026-07-26T07:50:20.678116+00:00",
+      "last_modified": "Sun, 26 Jul 2026 05:16:34 GMT",
+      "sha256": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+      "source_name": "Covered Linkway",
+      "url_as_discovered": "https://datamall.lta.gov.sg/content/dam/datamall/datasets/Geospatial/CoveredLinkWay_Mar2026.zip"
+    },
+    "lamp_posts": {
+      "bytes": 41907845,
+      "etag": "\"78016b28d968233e6ee851cc2b4c55e5-4\"",
+      "fetched_at": "2026-07-26T07:50:33.401278+00:00",
+      "last_modified": "Tue, 07 Jul 2026 02:06:48 GMT",
+      "sha256": "2b552c1429aaf93c544209df3da68838d708a78ec5ae86dcd2852c10b0589f29",
+      "source_name": "Lamp Posts",
+      "url_as_discovered": "https://s3.ap-southeast-1.amazonaws.com/blobs.data.gov.sg/d_ca109de3e83efdd9a10bc5f3dda70a98.geojson?AWSAccessKeyId=REDACTED_HISTORICAL_TOKEN&Expires=1785055827&Signature=REDACTED_HISTORICAL_TOKEN&X-Amzn-Trace-Id=Root%3D1-6a65bc43-5f2da6b6357f263023e94082%3BParent%3D95b8a3b0ccacf8ee%3BSampled%3D0%3BLineage%3D1%3Ab9934a3d%3A0&response-content-disposition=attachment%3B%20filename%3D%22LTALampPost.geojson%22&x-amz-security-token=REDACTED_HISTORICAL_TOKEN"
+    },
+    "mrt_lrt_exits": {
+      "bytes": 213057,
+      "etag": "\"0466e2488c0fc6137fa7e765c09e0e65-1\"",
+      "fetched_at": "2026-07-26T14:37:41.957656+00:00",
+      "last_modified": "Sun, 19 Jul 2026 02:06:46 GMT",
+      "sha256": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+      "source_name": "MRT/LRT Station Exits",
+      "url_as_discovered": "https://s3.ap-southeast-1.amazonaws.com/blobs.data.gov.sg/d_b39d3a0871985372d7e1637193335da5.geojson?AWSAccessKeyId=REDACTED_HISTORICAL_TOKEN&Expires=1785080261&Signature=REDACTED_HISTORICAL_TOKEN&X-Amzn-Trace-Id=Root%3D1-6a661bb4-3cb16795676973205a88c5c9%3BParent%3De8cdcadfc9e2d14a%3BSampled%3D0%3BLineage%3D1%3Ab9934a3d%3A0&response-content-disposition=attachment%3B%20filename%3D%22LTAMRTStationExitGEOJSON.geojson%22&x-amz-security-token=REDACTED_HISTORICAL_TOKEN"
+    },
+    "osm_extract": {
+      "bytes": 248783590,
+      "etag": null,
+      "fetched_at": "2026-07-26T14:39:38.610424+00:00",
+      "last_modified": "Sat, 25 Jul 2026 22:37:16 GMT",
+      "sha256": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+      "source_name": "Geofabrik Malaysia/Singapore/Brunei OSM",
+      "url_as_discovered": "https://download.geofabrik.de/asia/malaysia-singapore-brunei-latest.osm.pbf"
+    },
+    "overhead_bridge_underpass": {
+      "bytes": 478973,
+      "etag": "W/\"74efd-6577cb59c5098\"",
+      "fetched_at": "2026-07-26T07:50:21.030704+00:00",
+      "last_modified": "Sun, 26 Jul 2026 05:16:34 GMT",
+      "sha256": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+      "source_name": "Pedestrian Overhead Bridge / Underpass",
+      "url_as_discovered": "https://datamall.lta.gov.sg/content/dam/datamall/datasets/Geospatial/PedestrainOverheadbridge_UnderPass_Mar2026.zip"
+    },
     "planning_area_boundary": {
       "bytes": 2092229,
       "etag": "\"92c3546419bd5e2a6d51fa478ac344d6-1\"",
-      "fetched_at": "2026-07-25T17:46:33.838024+00:00",
+      "fetched_at": "2026-07-26T07:50:50.536671+00:00",
       "last_modified": "Fri, 05 Dec 2025 02:07:56 GMT",
       "sha256": "f23856251b467089f788d0fff72ef5a38e753f21aa69b4352401d7ed50d380cc",
-      "source_name": "Planning Area Boundaries",
-      "url_as_discovered": "https://s3.ap-southeast-1.amazonaws.com/blobs.data.gov.sg/d_4765db0e87b9c86336792efe8a1f7a66.geojson?AWSAccessKeyId=REDACTED_HISTORICAL_TOKEN&Expires=1785005192&Signature=REDACTED_HISTORICAL_TOKEN&X-Amzn-Trace-Id=Root%3D1-6a64f678-3734bea95631708703d8b83d%3BParent%3D23489a06ade3e3a9%3BSampled%3D0%3BLineage%3D1%3Ab9934a3d%3A0&response-content-disposition=attachment%3B%20filename%3D%22MasterPlan2019PlanningAreaBoundaryNoSea.geojson%22&x-amz-security-token=REDACTED_HISTORICAL_TOKEN"
+      "source_name": "Planning Area Boundaries (MP2019 No Sea)",
+      "url_as_discovered": "https://s3.ap-southeast-1.amazonaws.com/blobs.data.gov.sg/d_4765db0e87b9c86336792efe8a1f7a66.geojson?AWSAccessKeyId=REDACTED_HISTORICAL_TOKEN&Expires=1785055849&Signature=REDACTED_HISTORICAL_TOKEN&X-Amzn-Trace-Id=Root%3D1-6a65bc59-512ff0f32a8172d45f6161d7%3BParent%3D8eab53236be81ff0%3BSampled%3D0%3BLineage%3D1%3Ab9934a3d%3A0&response-content-disposition=attachment%3B%20filename%3D%22MasterPlan2019PlanningAreaBoundaryNoSea.geojson%22&x-amz-security-token=REDACTED_HISTORICAL_TOKEN"
+    },
+    "traffic_signals": {
+      "bytes": 1337159,
+      "etag": "W/\"146747-6577cb5d9c316\"",
+      "fetched_at": "2026-07-26T07:50:24.695226+00:00",
+      "last_modified": "Sun, 26 Jul 2026 05:16:38 GMT",
+      "sha256": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af",
+      "source_name": "Traffic Signals",
+      "url_as_discovered": "https://datamall.lta.gov.sg/content/dam/datamall/datasets/Geospatial/TrafficLight_Mar2026.zip"
     }
   }
 }
