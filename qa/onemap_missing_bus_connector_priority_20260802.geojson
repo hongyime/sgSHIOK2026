@@ -4,6 +4,122 @@
       "geometry": {
         "coordinates": [
           [
+            103.890393,
+            1.376554
+          ],
+          [
+            103.890549,
+            1.376345
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "current_route_vs_validation_direct_sanity": "plausible",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "endpoint_source": "postal_universe_to_transit_poi",
+        "new_best_name": "Blk 535",
+        "new_best_routing_type": "direct_bus_fallback_unrouted",
+        "new_best_shortest_m": 28.9,
+        "new_best_type": "bus_stop",
+        "new_bus_routing_type": "direct_bus_fallback_unrouted",
+        "new_bus_shortest_m": 28.9,
+        "new_bus_state": "SCORED_PARTIAL",
+        "new_state": "SCORED_PARTIAL",
+        "new_total": 55.0,
+        "old_abs_pct_delta": 709.07,
+        "old_direction": "project_longer_than_onemap",
+        "old_onemap_walk_m": 43.0,
+        "old_project_shortest_m": 347.9,
+        "old_validation_best_node": "Blk 535",
+        "postal": "530535",
+        "priority_rank": 1,
+        "queue": "missing_bus_connector_priority",
+        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
+        "source_flags": {
+          "best_bridge_underpass_m": 0.0,
+          "best_direct_bus_fallback_m": 28.9,
+          "best_inferred_hdb_m": 0.0,
+          "best_official_lta_shelter_m": 0.0,
+          "best_osm_shelter_m": 0.0,
+          "best_top_source_layer_m": {
+            "direct_bus_fallback": 28.9
+          },
+          "bus_direct_bus_fallback_m": 28.9,
+          "bus_top_source_layer_m": {
+            "direct_bus_fallback": 28.9
+          }
+        },
+        "validation_area": "HOUGANG",
+        "validation_best_node_type": "bus_stop",
+        "validation_direct_distance_m": 29.0,
+        "validation_distance_sanity": "plausible",
+        "validation_onemap_vs_direct_delta_m": 14.0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            103.829376,
+            1.431591
+          ],
+          [
+            103.829557,
+            1.431407
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "current_route_vs_validation_direct_sanity": "plausible",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "endpoint_source": "postal_universe_to_transit_poi",
+        "new_best_name": "Aft Chong Pang CC",
+        "new_best_routing_type": "direct_bus_fallback_unrouted",
+        "new_best_shortest_m": 28.6,
+        "new_best_type": "bus_stop",
+        "new_bus_routing_type": "direct_bus_fallback_unrouted",
+        "new_bus_shortest_m": 28.6,
+        "new_bus_state": "SCORED_PARTIAL",
+        "new_state": "SCORED_PARTIAL",
+        "new_total": 55.0,
+        "old_abs_pct_delta": 667.619,
+        "old_direction": "project_longer_than_onemap",
+        "old_onemap_walk_m": 42.0,
+        "old_project_shortest_m": 322.4,
+        "old_validation_best_node": "Aft Chong Pang CC",
+        "postal": "760103",
+        "priority_rank": 2,
+        "queue": "missing_bus_connector_priority",
+        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
+        "source_flags": {
+          "best_bridge_underpass_m": 0.0,
+          "best_direct_bus_fallback_m": 28.6,
+          "best_inferred_hdb_m": 0.0,
+          "best_official_lta_shelter_m": 0.0,
+          "best_osm_shelter_m": 0.0,
+          "best_top_source_layer_m": {
+            "direct_bus_fallback": 28.6
+          },
+          "bus_direct_bus_fallback_m": 28.6,
+          "bus_top_source_layer_m": {
+            "direct_bus_fallback": 28.6
+          }
+        },
+        "validation_area": "YISHUN",
+        "validation_best_node_type": "bus_stop",
+        "validation_direct_distance_m": 28.7,
+        "validation_distance_sanity": "plausible",
+        "validation_onemap_vs_direct_delta_m": 13.3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
             103.767609,
             1.359711
           ],
@@ -16,38 +132,42 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "The Rail Mall",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 38.5,
+        "new_best_name": "Bef Hillview Stn Exit B",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 370.5,
         "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 38.5,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 370.5,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 97.3,
         "old_abs_pct_delta": 401.364,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 44.0,
         "old_project_shortest_m": 220.6,
         "old_validation_best_node": "The Rail Mall",
         "postal": "678069",
-        "priority_rank": 1,
+        "priority_rank": 3,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 38.5,
+          "best_direct_bus_fallback_m": 0.0,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
+          "best_osm_shelter_m": 352.3,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 38.5
+            "osm_explicit_shelter": 2.0,
+            "osm_native_covered": 350.2,
+            "unknown": 18.2
           },
-          "bus_direct_bus_fallback_m": 38.5,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 38.5
+            "osm_explicit_shelter": 2.0,
+            "osm_native_covered": 350.2,
+            "unknown": 18.2
           }
         },
         "validation_area": "BUKIT_PANJANG",
@@ -74,7 +194,7 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
         "new_best_name": "Opp Hong San Si Tp",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
@@ -91,7 +211,7 @@
         "old_project_shortest_m": 860.6,
         "old_validation_best_node": "Opp Hong San Si Tp",
         "postal": "417092",
-        "priority_rank": 2,
+        "priority_rank": 4,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
@@ -132,38 +252,38 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Aft Corfe Pl",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 47.1,
+        "new_best_name": "Opp Brockhampton Dr",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 321.2,
         "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 47.1,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 52.3,
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 321.2,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 57.3,
         "old_abs_pct_delta": 372.128,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 47.0,
         "old_project_shortest_m": 221.9,
         "old_validation_best_node": "Aft Corfe Pl",
         "postal": "559038",
-        "priority_rank": 3,
+        "priority_rank": 5,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 47.1,
+          "best_direct_bus_fallback_m": 0.0,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 47.1
+            "unknown": 321.2
           },
-          "bus_direct_bus_fallback_m": 47.1,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 47.1
+            "unknown": 321.2
           }
         },
         "validation_area": "SERANGOON",
@@ -171,6 +291,64 @@
         "validation_direct_distance_m": 47.3,
         "validation_distance_sanity": "plausible",
         "validation_onemap_vs_direct_delta_m": -0.3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            103.880887,
+            1.347235
+          ],
+          [
+            103.880912,
+            1.346768
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "current_route_vs_validation_direct_sanity": "plausible",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "endpoint_source": "postal_universe_to_transit_poi",
+        "new_best_name": "Raya Gdn",
+        "new_best_routing_type": "direct_bus_fallback_unrouted",
+        "new_best_shortest_m": 51.7,
+        "new_best_type": "bus_stop",
+        "new_bus_routing_type": "direct_bus_fallback_unrouted",
+        "new_bus_shortest_m": 51.7,
+        "new_bus_state": "SCORED_PARTIAL",
+        "new_state": "SCORED_PARTIAL",
+        "new_total": 55.0,
+        "old_abs_pct_delta": 371.546,
+        "old_direction": "project_longer_than_onemap",
+        "old_onemap_walk_m": 97.0,
+        "old_project_shortest_m": 457.4,
+        "old_validation_best_node": "Raya Gdn",
+        "postal": "534317",
+        "priority_rank": 6,
+        "queue": "missing_bus_connector_priority",
+        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
+        "source_flags": {
+          "best_bridge_underpass_m": 0.0,
+          "best_direct_bus_fallback_m": 51.7,
+          "best_inferred_hdb_m": 0.0,
+          "best_official_lta_shelter_m": 0.0,
+          "best_osm_shelter_m": 0.0,
+          "best_top_source_layer_m": {
+            "direct_bus_fallback": 51.7
+          },
+          "bus_direct_bus_fallback_m": 51.7,
+          "bus_top_source_layer_m": {
+            "direct_bus_fallback": 51.7
+          }
+        },
+        "validation_area": "HOUGANG",
+        "validation_best_node_type": "bus_stop",
+        "validation_direct_distance_m": 52.0,
+        "validation_distance_sanity": "plausible",
+        "validation_onemap_vs_direct_delta_m": 45.0
       },
       "type": "Feature"
     },
@@ -192,12 +370,12 @@
         "current_route_vs_validation_direct_sanity": "plausible",
         "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Bef Tosca St",
+        "new_best_name": "Aft Carmen St",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 238.1,
+        "new_best_shortest_m": 45.5,
         "new_best_type": "bus_stop",
         "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 238.1,
+        "new_bus_shortest_m": 45.5,
         "new_bus_state": "SCORED_PARTIAL",
         "new_state": "SCORED_PARTIAL",
         "new_total": 49.6,
@@ -207,21 +385,21 @@
         "old_project_shortest_m": 919.6,
         "old_validation_best_node": "Aft Carmen St",
         "postal": "455383",
-        "priority_rank": 4,
+        "priority_rank": 7,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 238.1,
+          "best_direct_bus_fallback_m": 45.5,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 238.1
+            "direct_bus_fallback": 45.5
           },
-          "bus_direct_bus_fallback_m": 238.1,
+          "bus_direct_bus_fallback_m": 45.5,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 238.1
+            "direct_bus_fallback": 45.5
           }
         },
         "validation_area": "BEDOK",
@@ -229,6 +407,64 @@
         "validation_direct_distance_m": 45.7,
         "validation_distance_sanity": "plausible",
         "validation_onemap_vs_direct_delta_m": 151.3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            103.88359,
+            1.302364
+          ],
+          [
+            103.884367,
+            1.303159
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "current_route_vs_validation_direct_sanity": "plausible",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "endpoint_source": "postal_universe_to_transit_poi",
+        "new_best_name": "Bef Kg Kayu Rd",
+        "new_best_routing_type": "direct_bus_fallback_unrouted",
+        "new_best_shortest_m": 123.3,
+        "new_best_type": "bus_stop",
+        "new_bus_routing_type": "direct_bus_fallback_unrouted",
+        "new_bus_shortest_m": 123.3,
+        "new_bus_state": "SCORED_PARTIAL",
+        "new_state": "SCORED_PARTIAL",
+        "new_total": 55.0,
+        "old_abs_pct_delta": 314.703,
+        "old_direction": "project_longer_than_onemap",
+        "old_onemap_walk_m": 202.0,
+        "old_project_shortest_m": 837.7,
+        "old_validation_best_node": "Bef Kg Kayu Rd",
+        "postal": "431007",
+        "priority_rank": 8,
+        "queue": "missing_bus_connector_priority",
+        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
+        "source_flags": {
+          "best_bridge_underpass_m": 0.0,
+          "best_direct_bus_fallback_m": 123.3,
+          "best_inferred_hdb_m": 0.0,
+          "best_official_lta_shelter_m": 0.0,
+          "best_osm_shelter_m": 0.0,
+          "best_top_source_layer_m": {
+            "direct_bus_fallback": 123.3
+          },
+          "bus_direct_bus_fallback_m": 123.3,
+          "bus_top_source_layer_m": {
+            "direct_bus_fallback": 123.3
+          }
+        },
+        "validation_area": "KALLANG",
+        "validation_best_node_type": "bus_stop",
+        "validation_direct_distance_m": 123.6,
+        "validation_distance_sanity": "plausible",
+        "validation_onemap_vs_direct_delta_m": 78.4
       },
       "type": "Feature"
     },
@@ -248,7 +484,7 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
         "new_best_name": "Aft Tuas Sth St 2",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
@@ -265,7 +501,7 @@
         "old_project_shortest_m": 613.4,
         "old_validation_best_node": "Aft Tuas Sth St 2",
         "postal": "637814",
-        "priority_rank": 5,
+        "priority_rank": 9,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
@@ -306,38 +542,38 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Aft Tg Katong Rd",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 70.8,
-        "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 70.8,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_best_name": "TANJONG KATONG MRT STATION Exit 2",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 410.1,
+        "new_best_type": "mrt_lrt_exit",
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 210.0,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 60.3,
         "old_abs_pct_delta": 250.541,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 74.0,
         "old_project_shortest_m": 259.4,
         "old_validation_best_node": "Aft Tg Katong Rd",
         "postal": "437793",
-        "priority_rank": 6,
+        "priority_rank": 10,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 70.8,
+          "best_direct_bus_fallback_m": 0.0,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 70.8
+            "unknown": 410.1
           },
-          "bus_direct_bus_fallback_m": 70.8,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 70.8
+            "unknown": 210.0
           }
         },
         "validation_area": "MARINE_PARADE",
@@ -364,38 +600,38 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Aft Katong PO",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 27.4,
+        "new_best_name": "Bef Katong PO",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 143.9,
         "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 27.4,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 143.9,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 65.0,
         "old_abs_pct_delta": 227.045,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 44.0,
         "old_project_shortest_m": 143.9,
         "old_validation_best_node": "Aft Katong PO",
         "postal": "437107",
-        "priority_rank": 7,
+        "priority_rank": 11,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 27.4,
+          "best_direct_bus_fallback_m": 0.0,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 27.4
+            "unknown": 143.9
           },
-          "bus_direct_bus_fallback_m": 27.4,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 27.4
+            "unknown": 143.9
           }
         },
         "validation_area": "MARINE_PARADE",
@@ -403,6 +639,64 @@
         "validation_direct_distance_m": 27.4,
         "validation_distance_sanity": "plausible",
         "validation_onemap_vs_direct_delta_m": 16.6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            103.701198,
+            1.35072
+          ],
+          [
+            103.701079,
+            1.350532
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "current_route_vs_validation_direct_sanity": "plausible",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "endpoint_source": "postal_universe_to_transit_poi",
+        "new_best_name": "Aft Westwood Ave",
+        "new_best_routing_type": "direct_bus_fallback_unrouted",
+        "new_best_shortest_m": 24.6,
+        "new_best_type": "bus_stop",
+        "new_bus_routing_type": "direct_bus_fallback_unrouted",
+        "new_bus_shortest_m": 24.6,
+        "new_bus_state": "SCORED_PARTIAL",
+        "new_state": "SCORED_PARTIAL",
+        "new_total": 55.0,
+        "old_abs_pct_delta": 221.603,
+        "old_direction": "project_longer_than_onemap",
+        "old_onemap_walk_m": 131.0,
+        "old_project_shortest_m": 421.3,
+        "old_validation_best_node": "Aft Westwood Ave",
+        "postal": "648874",
+        "priority_rank": 12,
+        "queue": "missing_bus_connector_priority",
+        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
+        "source_flags": {
+          "best_bridge_underpass_m": 0.0,
+          "best_direct_bus_fallback_m": 24.6,
+          "best_inferred_hdb_m": 0.0,
+          "best_official_lta_shelter_m": 0.0,
+          "best_osm_shelter_m": 0.0,
+          "best_top_source_layer_m": {
+            "direct_bus_fallback": 24.6
+          },
+          "bus_direct_bus_fallback_m": 24.6,
+          "bus_top_source_layer_m": {
+            "direct_bus_fallback": 24.6
+          }
+        },
+        "validation_area": "JURONG_WEST",
+        "validation_best_node_type": "bus_stop",
+        "validation_direct_distance_m": 24.7,
+        "validation_distance_sanity": "plausible",
+        "validation_onemap_vs_direct_delta_m": 106.3
       },
       "type": "Feature"
     },
@@ -422,7 +716,7 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
         "new_best_name": "Blk 82",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
@@ -439,7 +733,7 @@
         "old_project_shortest_m": 295.6,
         "old_validation_best_node": "Blk 82",
         "postal": "320087",
-        "priority_rank": 8,
+        "priority_rank": 13,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
@@ -480,38 +774,40 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Blk 648C",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 111.0,
+        "new_best_name": "Tampines Nth Int",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 612.5,
         "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 111.0,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 612.5,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 73.0,
         "old_abs_pct_delta": 209.149,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 141.0,
         "old_project_shortest_m": 435.9,
         "old_validation_best_node": "Blk 648C",
         "postal": "520647",
-        "priority_rank": 9,
+        "priority_rank": 14,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 111.0,
+          "best_direct_bus_fallback_m": 0.0,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
+          "best_osm_shelter_m": 155.9,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 111.0
+            "osm_native_covered": 155.9,
+            "unknown": 456.6
           },
-          "bus_direct_bus_fallback_m": 111.0,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 111.0
+            "osm_native_covered": 155.9,
+            "unknown": 456.6
           }
         },
         "validation_area": "TAMPINES",
@@ -538,38 +834,44 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Cashew Pk Condo",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 50.0,
+        "new_best_name": "Aft Cashew Terr",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 100.6,
         "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 50.0,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 100.6,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 93.0,
         "old_abs_pct_delta": 207.213,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 61.0,
         "old_project_shortest_m": 187.4,
         "old_validation_best_node": "Cashew Pk Condo",
         "postal": "679634",
-        "priority_rank": 10,
+        "priority_rank": 15,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 50.0,
+          "best_direct_bus_fallback_m": 0.0,
           "best_inferred_hdb_m": 0.0,
-          "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
+          "best_official_lta_shelter_m": 4.7,
+          "best_osm_shelter_m": 78.4,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 50.0
+            "covered_linkway": 4.7,
+            "osm_explicit_shelter": 3.4,
+            "osm_native_covered": 75.0,
+            "unknown": 17.6
           },
-          "bus_direct_bus_fallback_m": 50.0,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 50.0
+            "covered_linkway": 4.7,
+            "osm_explicit_shelter": 3.4,
+            "osm_native_covered": 75.0,
+            "unknown": 17.6
           }
         },
         "validation_area": "BUKIT_PANJANG",
@@ -596,38 +898,42 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Blk 730",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 144.1,
+        "new_best_name": "Blk 863",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 396.0,
         "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 144.1,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 396.0,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 57.8,
         "old_abs_pct_delta": 194.235,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 196.0,
         "old_project_shortest_m": 576.7,
         "old_validation_best_node": "Blk 730",
         "postal": "520724",
-        "priority_rank": 11,
+        "priority_rank": 16,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 144.1,
-          "best_inferred_hdb_m": 0.0,
+          "best_direct_bus_fallback_m": 0.0,
+          "best_inferred_hdb_m": 94.1,
           "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
+          "best_osm_shelter_m": 11.2,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 144.1
+            "inferred_hdb_precinct": 94.1,
+            "osm_native_covered": 11.2,
+            "unknown": 290.7
           },
-          "bus_direct_bus_fallback_m": 144.1,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 144.1
+            "inferred_hdb_precinct": 94.1,
+            "osm_native_covered": 11.2,
+            "unknown": 290.7
           }
         },
         "validation_area": "TAMPINES",
@@ -654,38 +960,40 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
         "new_best_name": "Tampines Nth Int",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 189.4,
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 199.8,
         "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 189.4,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 199.8,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 73.7,
         "old_abs_pct_delta": 179.508,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 183.0,
         "old_project_shortest_m": 511.5,
         "old_validation_best_node": "Blk 648A",
         "postal": "529447",
-        "priority_rank": 12,
+        "priority_rank": 17,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 189.4,
+          "best_direct_bus_fallback_m": 0.0,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
+          "best_osm_shelter_m": 68.5,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 189.4
+            "osm_native_covered": 68.5,
+            "unknown": 131.3
           },
-          "bus_direct_bus_fallback_m": 189.4,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 189.4
+            "osm_native_covered": 68.5,
+            "unknown": 131.3
           }
         },
         "validation_area": "TAMPINES",
@@ -712,38 +1020,38 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Bef Tampines West Stn",
+        "new_best_name": "Blk 967A",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 232.6,
+        "new_best_shortest_m": 168.6,
         "new_best_type": "bus_stop",
         "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 232.6,
+        "new_bus_shortest_m": 168.6,
         "new_bus_state": "SCORED_PARTIAL",
         "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_total": 50.8,
         "old_abs_pct_delta": 168.413,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 189.0,
         "old_project_shortest_m": 507.3,
         "old_validation_best_node": "Blk 967A",
         "postal": "478983",
-        "priority_rank": 13,
+        "priority_rank": 18,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 232.6,
+          "best_direct_bus_fallback_m": 168.6,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 232.6
+            "direct_bus_fallback": 168.6
           },
-          "bus_direct_bus_fallback_m": 232.6,
+          "bus_direct_bus_fallback_m": 168.6,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 232.6
+            "direct_bus_fallback": 168.6
           }
         },
         "validation_area": "TAMPINES",
@@ -770,7 +1078,7 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
         "new_best_name": "Serenity Pk",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
@@ -787,7 +1095,7 @@
         "old_project_shortest_m": 559.1,
         "old_validation_best_node": "Serenity Pk",
         "postal": "806063",
-        "priority_rank": 14,
+        "priority_rank": 19,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
@@ -816,6 +1124,64 @@
       "geometry": {
         "coordinates": [
           [
+            103.743943,
+            1.342984
+          ],
+          [
+            103.744076,
+            1.342172
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "current_route_vs_validation_direct_sanity": "plausible",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "endpoint_source": "postal_universe_to_transit_poi",
+        "new_best_name": "Blk 241",
+        "new_best_routing_type": "direct_bus_fallback_unrouted",
+        "new_best_shortest_m": 91.0,
+        "new_best_type": "bus_stop",
+        "new_bus_routing_type": "direct_bus_fallback_unrouted",
+        "new_bus_shortest_m": 91.0,
+        "new_bus_state": "SCORED_PARTIAL",
+        "new_state": "SCORED_PARTIAL",
+        "new_total": 55.0,
+        "old_abs_pct_delta": 163.209,
+        "old_direction": "project_longer_than_onemap",
+        "old_onemap_walk_m": 215.0,
+        "old_project_shortest_m": 565.9,
+        "old_validation_best_node": "Blk 241",
+        "postal": "601291",
+        "priority_rank": 20,
+        "queue": "missing_bus_connector_priority",
+        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
+        "source_flags": {
+          "best_bridge_underpass_m": 0.0,
+          "best_direct_bus_fallback_m": 91.0,
+          "best_inferred_hdb_m": 0.0,
+          "best_official_lta_shelter_m": 0.0,
+          "best_osm_shelter_m": 0.0,
+          "best_top_source_layer_m": {
+            "direct_bus_fallback": 91.0
+          },
+          "bus_direct_bus_fallback_m": 91.0,
+          "bus_top_source_layer_m": {
+            "direct_bus_fallback": 91.0
+          }
+        },
+        "validation_area": "JURONG_EAST",
+        "validation_best_node_type": "bus_stop",
+        "validation_direct_distance_m": 91.5,
+        "validation_distance_sanity": "plausible",
+        "validation_onemap_vs_direct_delta_m": 123.5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
             103.702616,
             1.333896
           ],
@@ -828,7 +1194,7 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
         "new_best_name": "Opp Blk 657 CP",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
@@ -845,7 +1211,7 @@
         "old_project_shortest_m": 409.7,
         "old_validation_best_node": "Aft Fan Yoong Rd",
         "postal": "627662",
-        "priority_rank": 15,
+        "priority_rank": 21,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
@@ -874,64 +1240,6 @@
       "geometry": {
         "coordinates": [
           [
-            103.908745,
-            1.322157
-          ],
-          [
-            103.91,
-            1.32027
-          ]
-        ],
-        "type": "LineString"
-      },
-      "properties": {
-        "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
-        "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Opp Hong San Si Tp",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 251.1,
-        "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 251.1,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
-        "old_abs_pct_delta": 133.61,
-        "old_direction": "project_longer_than_onemap",
-        "old_onemap_walk_m": 313.0,
-        "old_project_shortest_m": 731.2,
-        "old_validation_best_node": "Opp Hong San Si Tp",
-        "postal": "417117",
-        "priority_rank": 16,
-        "queue": "missing_bus_connector_priority",
-        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
-        "source_flags": {
-          "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 251.1,
-          "best_inferred_hdb_m": 0.0,
-          "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
-          "best_top_source_layer_m": {
-            "direct_bus_fallback": 251.1
-          },
-          "bus_direct_bus_fallback_m": 251.1,
-          "bus_top_source_layer_m": {
-            "direct_bus_fallback": 251.1
-          }
-        },
-        "validation_area": "BEDOK",
-        "validation_best_node_type": "bus_stop",
-        "validation_direct_distance_m": 252.0,
-        "validation_distance_sanity": "plausible",
-        "validation_onemap_vs_direct_delta_m": 61.0
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
             103.780253,
             1.41038
           ],
@@ -944,7 +1252,7 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
         "new_best_name": "Bef Mandai Lake Rd",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
@@ -961,7 +1269,7 @@
         "old_project_shortest_m": 567.9,
         "old_validation_best_node": "Bef Mandai Lake Rd",
         "postal": "729761",
-        "priority_rank": 17,
+        "priority_rank": 22,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
@@ -1002,14 +1310,14 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Opp S'pore Girls' Hme",
+        "new_best_name": "Bef S'pore Girls' Hme",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 145.6,
+        "new_best_shortest_m": 156.1,
         "new_best_type": "bus_stop",
         "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 145.6,
+        "new_bus_shortest_m": 156.1,
         "new_bus_state": "SCORED_PARTIAL",
         "new_state": "SCORED_PARTIAL",
         "new_total": 55.0,
@@ -1019,21 +1327,21 @@
         "old_project_shortest_m": 343.2,
         "old_validation_best_node": "Opp S'pore Girls' Hme",
         "postal": "530180",
-        "priority_rank": 18,
+        "priority_rank": 23,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 145.6,
+          "best_direct_bus_fallback_m": 156.1,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 145.6
+            "direct_bus_fallback": 156.1
           },
-          "bus_direct_bus_fallback_m": 145.6,
+          "bus_direct_bus_fallback_m": 156.1,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 145.6
+            "direct_bus_fallback": 156.1
           }
         },
         "validation_area": "HOUGANG",
@@ -1041,64 +1349,6 @@
         "validation_direct_distance_m": 146.4,
         "validation_distance_sanity": "plausible",
         "validation_onemap_vs_direct_delta_m": 6.6
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            103.724463,
-            1.333599
-          ],
-          [
-            103.724936,
-            1.333636
-          ]
-        ],
-        "type": "LineString"
-      },
-      "properties": {
-        "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
-        "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Opp Blk 115",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 75.7,
-        "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 75.7,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
-        "old_abs_pct_delta": 122.394,
-        "old_direction": "project_longer_than_onemap",
-        "old_onemap_walk_m": 71.0,
-        "old_project_shortest_m": 157.9,
-        "old_validation_best_node": "Blk 115",
-        "postal": "610115",
-        "priority_rank": 19,
-        "queue": "missing_bus_connector_priority",
-        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
-        "source_flags": {
-          "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 75.7,
-          "best_inferred_hdb_m": 0.0,
-          "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
-          "best_top_source_layer_m": {
-            "direct_bus_fallback": 75.7
-          },
-          "bus_direct_bus_fallback_m": 75.7,
-          "bus_top_source_layer_m": {
-            "direct_bus_fallback": 75.7
-          }
-        },
-        "validation_area": "JURONG_WEST",
-        "validation_best_node_type": "bus_stop",
-        "validation_direct_distance_m": 52.7,
-        "validation_distance_sanity": "plausible",
-        "validation_onemap_vs_direct_delta_m": 18.3
       },
       "type": "Feature"
     },
@@ -1135,7 +1385,7 @@
         "old_project_shortest_m": 1008.9,
         "old_validation_best_node": "Opp Lakeside Stn",
         "postal": "648320",
-        "priority_rank": 20,
+        "priority_rank": 24,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
@@ -1164,57 +1414,63 @@
       "geometry": {
         "coordinates": [
           [
-            103.91918,
-            1.320274
+            103.731288,
+            1.361911
           ],
           [
-            103.918104,
-            1.320764
+            103.73349,
+            1.36187
           ]
         ],
         "type": "LineString"
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Aft Perpetual Succour Ch",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 131.4,
+        "new_best_name": "Blk 238",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 567.0,
         "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 131.4,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
-        "old_abs_pct_delta": 113.111,
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 567.0,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 72.2,
+        "old_abs_pct_delta": 111.567,
         "old_direction": "project_longer_than_onemap",
-        "old_onemap_walk_m": 180.0,
-        "old_project_shortest_m": 383.6,
-        "old_validation_best_node": "Aft Perpetual Succour Ch",
-        "postal": "456103",
-        "priority_rank": 21,
+        "old_onemap_walk_m": 268.0,
+        "old_project_shortest_m": 567.0,
+        "old_validation_best_node": "Blk 238",
+        "postal": "699887",
+        "priority_rank": 25,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 131.4,
-          "best_inferred_hdb_m": 0.0,
+          "best_direct_bus_fallback_m": 0.0,
+          "best_inferred_hdb_m": 41.0,
           "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
+          "best_osm_shelter_m": 168.9,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 131.4
+            "inferred_hdb_precinct": 41.0,
+            "osm_explicit_shelter": 3.2,
+            "osm_native_covered": 165.7,
+            "unknown": 357.1
           },
-          "bus_direct_bus_fallback_m": 131.4,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 131.4
+            "inferred_hdb_precinct": 41.0,
+            "osm_explicit_shelter": 3.2,
+            "osm_native_covered": 165.7,
+            "unknown": 357.1
           }
         },
-        "validation_area": "BEDOK",
+        "validation_area": "TENGAH",
         "validation_best_node_type": "bus_stop",
-        "validation_direct_distance_m": 131.4,
+        "validation_direct_distance_m": 244.8,
         "validation_distance_sanity": "plausible",
-        "validation_onemap_vs_direct_delta_m": 48.6
+        "validation_onemap_vs_direct_delta_m": 23.2
       },
       "type": "Feature"
     },
@@ -1236,36 +1492,39 @@
         "current_route_vs_validation_direct_sanity": "plausible",
         "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Bef Lor 18 Geylang",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 230.3,
-        "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 230.3,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_best_name": "MOUNTBATTEN MRT STATION Exit A",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 794.1,
+        "new_best_type": "mrt_lrt_exit",
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 180.6,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 61.5,
         "old_abs_pct_delta": 110.293,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 205.0,
         "old_project_shortest_m": 431.1,
         "old_validation_best_node": "Blk 56",
         "postal": "398690",
-        "priority_rank": 22,
+        "priority_rank": 26,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 230.3,
-          "best_inferred_hdb_m": 0.0,
+          "best_direct_bus_fallback_m": 0.0,
+          "best_inferred_hdb_m": 41.5,
           "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
+          "best_osm_shelter_m": 160.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 230.3
+            "inferred_hdb_precinct": 41.5,
+            "osm_explicit_shelter": 4.2,
+            "osm_native_covered": 155.8,
+            "unknown": 592.6
           },
-          "bus_direct_bus_fallback_m": 230.3,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 230.3
+            "unknown": 180.6
           }
         },
         "validation_area": "GEYLANG",
@@ -1292,38 +1551,44 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Blk 759",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 97.7,
+        "new_best_name": "Blk 880",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 346.2,
         "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 97.7,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 346.2,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 69.5,
         "old_abs_pct_delta": 109.221,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 154.0,
         "old_project_shortest_m": 322.2,
         "old_validation_best_node": "Blk 759",
         "postal": "730753",
-        "priority_rank": 23,
+        "priority_rank": 27,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 97.7,
-          "best_inferred_hdb_m": 0.0,
+          "best_direct_bus_fallback_m": 0.0,
+          "best_inferred_hdb_m": 238.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 97.7
+            "inferred_hdb_point_footway": 154.3,
+            "inferred_hdb_precinct": 48.0,
+            "inferred_hdb_void_deck": 35.7,
+            "unknown": 108.3
           },
-          "bus_direct_bus_fallback_m": 97.7,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 97.7
+            "inferred_hdb_point_footway": 154.3,
+            "inferred_hdb_precinct": 48.0,
+            "inferred_hdb_void_deck": 35.7,
+            "unknown": 108.3
           }
         },
         "validation_area": "WOODLANDS",
@@ -1338,128 +1603,12 @@
       "geometry": {
         "coordinates": [
           [
-            103.911259,
-            1.313171
+            103.768146,
+            1.360504
           ],
           [
-            103.910611,
-            1.313064
-          ]
-        ],
-        "type": "LineString"
-      },
-      "properties": {
-        "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
-        "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Aft Ji Xiang Ct",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 73.1,
-        "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 73.1,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
-        "old_abs_pct_delta": 106.848,
-        "old_direction": "project_longer_than_onemap",
-        "old_onemap_walk_m": 92.0,
-        "old_project_shortest_m": 190.3,
-        "old_validation_best_node": "Aft Ji Xiang Ct",
-        "postal": "425686",
-        "priority_rank": 24,
-        "queue": "missing_bus_connector_priority",
-        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
-        "source_flags": {
-          "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 73.1,
-          "best_inferred_hdb_m": 0.0,
-          "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
-          "best_top_source_layer_m": {
-            "direct_bus_fallback": 73.1
-          },
-          "bus_direct_bus_fallback_m": 73.1,
-          "bus_top_source_layer_m": {
-            "direct_bus_fallback": 73.1
-          }
-        },
-        "validation_area": "BEDOK",
-        "validation_best_node_type": "bus_stop",
-        "validation_direct_distance_m": 73.0,
-        "validation_distance_sanity": "plausible",
-        "validation_onemap_vs_direct_delta_m": 19.0
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            103.92698,
-            1.350803
-          ],
-          [
-            103.92732,
-            1.352209
-          ]
-        ],
-        "type": "LineString"
-      },
-      "properties": {
-        "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
-        "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Opp Tropica Condo",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 172.7,
-        "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 172.7,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
-        "old_abs_pct_delta": 106.369,
-        "old_direction": "project_longer_than_onemap",
-        "old_onemap_walk_m": 157.0,
-        "old_project_shortest_m": 324.0,
-        "old_validation_best_node": "The Santorini",
-        "postal": "528585",
-        "priority_rank": 25,
-        "queue": "missing_bus_connector_priority",
-        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
-        "source_flags": {
-          "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 172.7,
-          "best_inferred_hdb_m": 0.0,
-          "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
-          "best_top_source_layer_m": {
-            "direct_bus_fallback": 172.7
-          },
-          "bus_direct_bus_fallback_m": 172.7,
-          "bus_top_source_layer_m": {
-            "direct_bus_fallback": 172.7
-          }
-        },
-        "validation_area": "TAMPINES",
-        "validation_best_node_type": "bus_stop",
-        "validation_direct_distance_m": 160.8,
-        "validation_distance_sanity": "plausible",
-        "validation_onemap_vs_direct_delta_m": -3.8
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            103.853784,
-            1.36158
-          ],
-          [
-            103.853055,
-            1.36206
+            103.76705,
+            1.359101
           ]
         ],
         "type": "LineString"
@@ -1468,43 +1617,43 @@
         "current_route_vs_validation_direct_sanity": "plausible",
         "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Blk 409 Mkt/FC",
+        "new_best_name": "Opp The Rail Mall",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 229.2,
+        "new_best_shortest_m": 197.2,
         "new_best_type": "bus_stop",
         "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 229.2,
+        "new_bus_shortest_m": 197.2,
         "new_bus_state": "SCORED_PARTIAL",
         "new_state": "SCORED_PARTIAL",
         "new_total": 55.0,
-        "old_abs_pct_delta": 104.375,
+        "old_abs_pct_delta": 108.173,
         "old_direction": "project_longer_than_onemap",
-        "old_onemap_walk_m": 128.0,
-        "old_project_shortest_m": 261.6,
-        "old_validation_best_node": "Opp Christ The King Ch",
-        "postal": "560405",
-        "priority_rank": 26,
+        "old_onemap_walk_m": 323.0,
+        "old_project_shortest_m": 672.4,
+        "old_validation_best_node": "Opp The Rail Mall",
+        "postal": "678799",
+        "priority_rank": 28,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 229.2,
+          "best_direct_bus_fallback_m": 197.2,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 229.2
+            "direct_bus_fallback": 197.2
           },
-          "bus_direct_bus_fallback_m": 229.2,
+          "bus_direct_bus_fallback_m": 197.2,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 229.2
+            "direct_bus_fallback": 197.2
           }
         },
-        "validation_area": "ANG_MO_KIO",
+        "validation_area": "BUKIT_PANJANG",
         "validation_best_node_type": "bus_stop",
-        "validation_direct_distance_m": 97.0,
+        "validation_direct_distance_m": 197.9,
         "validation_distance_sanity": "plausible",
-        "validation_onemap_vs_direct_delta_m": 31.0
+        "validation_onemap_vs_direct_delta_m": 125.1
       },
       "type": "Feature"
     },
@@ -1524,14 +1673,14 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Bef Punggol Rd",
+        "new_best_name": "Blk 190C",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 166.0,
+        "new_best_shortest_m": 173.0,
         "new_best_type": "bus_stop",
         "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 166.0,
+        "new_bus_shortest_m": 173.0,
         "new_bus_state": "SCORED_PARTIAL",
         "new_state": "SCORED_PARTIAL",
         "new_total": 55.0,
@@ -1541,21 +1690,21 @@
         "old_project_shortest_m": 496.1,
         "old_validation_best_node": "Bef Punggol Rd",
         "postal": "544188",
-        "priority_rank": 27,
+        "priority_rank": 29,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 166.0,
+          "best_direct_bus_fallback_m": 173.0,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 166.0
+            "direct_bus_fallback": 173.0
           },
-          "bus_direct_bus_fallback_m": 166.0,
+          "bus_direct_bus_fallback_m": 173.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 166.0
+            "direct_bus_fallback": 173.0
           }
         },
         "validation_area": "SENGKANG",
@@ -1582,38 +1731,42 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
         "new_best_name": "Blk 239",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 24.0,
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 56.7,
         "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 24.0,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 56.7,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 100.0,
         "old_abs_pct_delta": 102.5,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 28.0,
         "old_project_shortest_m": 56.7,
         "old_validation_best_node": "Blk 239",
         "postal": "680239",
-        "priority_rank": 28,
+        "priority_rank": 30,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 24.0,
-          "best_inferred_hdb_m": 0.0,
+          "best_direct_bus_fallback_m": 0.0,
+          "best_inferred_hdb_m": 27.0,
           "best_official_lta_shelter_m": 0.0,
-          "best_osm_shelter_m": 0.0,
+          "best_osm_shelter_m": 29.7,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 24.0
+            "inferred_hdb_void_deck": 27.0,
+            "osm_explicit_shelter": 2.2,
+            "osm_native_covered": 27.5
           },
-          "bus_direct_bus_fallback_m": 24.0,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 24.0
+            "inferred_hdb_void_deck": 27.0,
+            "osm_explicit_shelter": 2.2,
+            "osm_native_covered": 27.5
           }
         },
         "validation_area": "CHOA_CHU_KANG",
@@ -1628,57 +1781,247 @@
       "geometry": {
         "coordinates": [
           [
-            103.847509,
-            1.416684
+            103.771865,
+            1.440706
           ],
           [
-            103.846311,
-            1.41755
+            103.771087,
+            1.441809
           ]
         ],
         "type": "LineString"
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Opp The Shaughnessy",
-        "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 189.0,
+        "new_best_name": "Blk 25",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 425.4,
         "new_best_type": "bus_stop",
-        "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 189.0,
-        "new_bus_state": "SCORED_PARTIAL",
-        "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
-        "old_abs_pct_delta": 97.635,
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 425.4,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 83.8,
+        "old_abs_pct_delta": 101.611,
         "old_direction": "project_longer_than_onemap",
-        "old_onemap_walk_m": 203.0,
-        "old_project_shortest_m": 401.2,
-        "old_validation_best_node": "The Shaughnessy",
-        "postal": "768106",
-        "priority_rank": 29,
+        "old_onemap_walk_m": 211.0,
+        "old_project_shortest_m": 425.4,
+        "old_validation_best_node": "Blk 25",
+        "postal": "739983",
+        "priority_rank": 31,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 189.0,
+          "best_direct_bus_fallback_m": 0.0,
+          "best_inferred_hdb_m": 68.4,
+          "best_official_lta_shelter_m": 58.0,
+          "best_osm_shelter_m": 137.9,
+          "best_top_source_layer_m": {
+            "covered_linkway": 58.0,
+            "inferred_hdb_precinct": 68.4,
+            "osm_explicit_shelter": 3.6,
+            "osm_native_covered": 134.3,
+            "unknown": 161.1
+          },
+          "bus_direct_bus_fallback_m": 0.0,
+          "bus_top_source_layer_m": {
+            "covered_linkway": 58.0,
+            "inferred_hdb_precinct": 68.4,
+            "osm_explicit_shelter": 3.6,
+            "osm_native_covered": 134.3,
+            "unknown": 161.1
+          }
+        },
+        "validation_area": "WOODLANDS",
+        "validation_best_node_type": "bus_stop",
+        "validation_direct_distance_m": 150.1,
+        "validation_distance_sanity": "plausible",
+        "validation_onemap_vs_direct_delta_m": 60.9
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            103.901537,
+            1.325965
+          ],
+          [
+            103.900219,
+            1.326801
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "current_route_vs_validation_direct_sanity": "plausible",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "endpoint_source": "postal_universe_to_transit_poi",
+        "new_best_name": "Opp Blk 343",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 487.2,
+        "new_best_type": "bus_stop",
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 487.2,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 63.6,
+        "old_abs_pct_delta": 96.452,
+        "old_direction": "project_longer_than_onemap",
+        "old_onemap_walk_m": 248.0,
+        "old_project_shortest_m": 487.2,
+        "old_validation_best_node": "Opp Blk 343",
+        "postal": "400337",
+        "priority_rank": 32,
+        "queue": "missing_bus_connector_priority",
+        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
+        "source_flags": {
+          "best_bridge_underpass_m": 0.0,
+          "best_direct_bus_fallback_m": 0.0,
+          "best_inferred_hdb_m": 131.8,
+          "best_official_lta_shelter_m": 0.0,
+          "best_osm_shelter_m": 169.6,
+          "best_top_source_layer_m": {
+            "inferred_hdb_precinct": 131.8,
+            "osm_native_covered": 169.6,
+            "unknown": 185.8
+          },
+          "bus_direct_bus_fallback_m": 0.0,
+          "bus_top_source_layer_m": {
+            "inferred_hdb_precinct": 131.8,
+            "osm_native_covered": 169.6,
+            "unknown": 185.8
+          }
+        },
+        "validation_area": "GEYLANG",
+        "validation_best_node_type": "bus_stop",
+        "validation_direct_distance_m": 173.5,
+        "validation_distance_sanity": "plausible",
+        "validation_onemap_vs_direct_delta_m": 74.5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            103.935104,
+            1.330361
+          ],
+          [
+            103.935314,
+            1.3316
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "current_route_vs_validation_direct_sanity": "plausible",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "endpoint_source": "postal_universe_to_transit_poi",
+        "new_best_name": "Blk 111",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 333.7,
+        "new_best_type": "bus_stop",
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 333.7,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 84.0,
+        "old_abs_pct_delta": 96.294,
+        "old_direction": "project_longer_than_onemap",
+        "old_onemap_walk_m": 170.0,
+        "old_project_shortest_m": 333.7,
+        "old_validation_best_node": "Blk 111",
+        "postal": "460113",
+        "priority_rank": 33,
+        "queue": "missing_bus_connector_priority",
+        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
+        "source_flags": {
+          "best_bridge_underpass_m": 0.0,
+          "best_direct_bus_fallback_m": 0.0,
+          "best_inferred_hdb_m": 146.8,
+          "best_official_lta_shelter_m": 0.0,
+          "best_osm_shelter_m": 0.0,
+          "best_top_source_layer_m": {
+            "inferred_hdb_point_footway": 51.9,
+            "inferred_hdb_precinct": 94.9,
+            "unknown": 186.8
+          },
+          "bus_direct_bus_fallback_m": 0.0,
+          "bus_top_source_layer_m": {
+            "inferred_hdb_point_footway": 51.9,
+            "inferred_hdb_precinct": 94.9,
+            "unknown": 186.8
+          }
+        },
+        "validation_area": "BEDOK",
+        "validation_best_node_type": "bus_stop",
+        "validation_direct_distance_m": 139.7,
+        "validation_distance_sanity": "plausible",
+        "validation_onemap_vs_direct_delta_m": 30.3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            103.873356,
+            1.39648
+          ],
+          [
+            103.873073,
+            1.39705
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "current_route_vs_validation_direct_sanity": "plausible",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "endpoint_source": "postal_universe_to_transit_poi",
+        "new_best_name": "Jln Kayu Shophouse",
+        "new_best_routing_type": "sheltered",
+        "new_best_shortest_m": 131.3,
+        "new_best_type": "bus_stop",
+        "new_bus_routing_type": "sheltered",
+        "new_bus_shortest_m": 131.3,
+        "new_bus_state": "SCORED",
+        "new_state": "SCORED",
+        "new_total": 60.0,
+        "old_abs_pct_delta": 95.97,
+        "old_direction": "project_longer_than_onemap",
+        "old_onemap_walk_m": 67.0,
+        "old_project_shortest_m": 131.3,
+        "old_validation_best_node": "Jln Kayu Shophouse",
+        "postal": "799452",
+        "priority_rank": 34,
+        "queue": "missing_bus_connector_priority",
+        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
+        "source_flags": {
+          "best_bridge_underpass_m": 0.0,
+          "best_direct_bus_fallback_m": 0.0,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 189.0
+            "unknown": 131.3
           },
-          "bus_direct_bus_fallback_m": 189.0,
+          "bus_direct_bus_fallback_m": 0.0,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 189.0
+            "unknown": 131.3
           }
         },
-        "validation_area": "YISHUN",
+        "validation_area": "SENGKANG",
         "validation_best_node_type": "bus_stop",
-        "validation_direct_distance_m": 164.3,
+        "validation_direct_distance_m": 70.8,
         "validation_distance_sanity": "plausible",
-        "validation_onemap_vs_direct_delta_m": 38.7
+        "validation_onemap_vs_direct_delta_m": -3.8
       },
       "type": "Feature"
     },
@@ -1698,7 +2041,7 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
         "new_best_name": "Opp Kaily Packaging",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
@@ -1715,7 +2058,7 @@
         "old_project_shortest_m": 427.3,
         "old_validation_best_node": "Opp Kaily Packaging",
         "postal": "618769",
-        "priority_rank": 30,
+        "priority_rank": 35,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
@@ -1756,14 +2099,14 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Aft Lentor Gr",
+        "new_best_name": "Lentor Stn Exit 3",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 120.1,
+        "new_best_shortest_m": 183.4,
         "new_best_type": "bus_stop",
         "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 120.1,
+        "new_bus_shortest_m": 183.4,
         "new_bus_state": "SCORED_PARTIAL",
         "new_state": "SCORED_PARTIAL",
         "new_total": 50.4,
@@ -1773,21 +2116,21 @@
         "old_project_shortest_m": 307.0,
         "old_validation_best_node": "Aft Florissa Pk",
         "postal": "789592",
-        "priority_rank": 31,
+        "priority_rank": 36,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 120.1,
+          "best_direct_bus_fallback_m": 183.4,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 120.1
+            "direct_bus_fallback": 183.4
           },
-          "bus_direct_bus_fallback_m": 120.1,
+          "bus_direct_bus_fallback_m": 183.4,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 120.1
+            "direct_bus_fallback": 183.4
           }
         },
         "validation_area": "ANG_MO_KIO",
@@ -1814,38 +2157,38 @@
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Opp Perpetual Succour Ch",
+        "new_best_name": "The Buddhist Union",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 196.9,
+        "new_best_shortest_m": 119.9,
         "new_best_type": "bus_stop",
         "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 196.9,
+        "new_bus_shortest_m": 119.9,
         "new_bus_state": "SCORED_PARTIAL",
         "new_state": "SCORED_PARTIAL",
-        "new_total": 55.0,
+        "new_total": 46.5,
         "old_abs_pct_delta": 92.969,
         "old_direction": "project_longer_than_onemap",
         "old_onemap_walk_m": 192.0,
         "old_project_shortest_m": 370.5,
         "old_validation_best_node": "The Buddhist Union",
         "postal": "418531",
-        "priority_rank": 32,
+        "priority_rank": 37,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 196.9,
+          "best_direct_bus_fallback_m": 119.9,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 196.9
+            "direct_bus_fallback": 119.9
           },
-          "bus_direct_bus_fallback_m": 196.9,
+          "bus_direct_bus_fallback_m": 119.9,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 196.9
+            "direct_bus_fallback": 119.9
           }
         },
         "validation_area": "BEDOK",
@@ -1860,57 +2203,115 @@
       "geometry": {
         "coordinates": [
           [
-            103.808602,
-            1.443973
+            103.719144,
+            1.34023
           ],
           [
-            103.807138,
-            1.444307
+            103.71932,
+            1.338364
           ]
         ],
         "type": "LineString"
       },
       "properties": {
         "current_route_vs_validation_direct_sanity": "plausible",
-        "direct_bus_fallback_reason": "no_graph_routed_transit_candidate_but_datamall_bus_stop_within_direct_radius",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
         "endpoint_source": "postal_universe_to_transit_poi",
-        "new_best_name": "Blk 688 CP",
+        "new_best_name": "Blk 367",
         "new_best_routing_type": "direct_bus_fallback_unrouted",
-        "new_best_shortest_m": 167.1,
+        "new_best_shortest_m": 207.2,
         "new_best_type": "bus_stop",
         "new_bus_routing_type": "direct_bus_fallback_unrouted",
-        "new_bus_shortest_m": 167.1,
+        "new_bus_shortest_m": 207.2,
         "new_bus_state": "SCORED_PARTIAL",
         "new_state": "SCORED_PARTIAL",
         "new_total": 55.0,
-        "old_abs_pct_delta": 91.303,
+        "old_abs_pct_delta": 92.358,
         "old_direction": "project_longer_than_onemap",
-        "old_onemap_walk_m": 238.0,
-        "old_project_shortest_m": 455.3,
-        "old_validation_best_node": "Blk 688 CP",
-        "postal": "735689",
-        "priority_rank": 33,
+        "old_onemap_walk_m": 352.0,
+        "old_project_shortest_m": 677.1,
+        "old_validation_best_node": "Blk 367",
+        "postal": "618471",
+        "priority_rank": 38,
         "queue": "missing_bus_connector_priority",
         "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
         "source_flags": {
           "best_bridge_underpass_m": 0.0,
-          "best_direct_bus_fallback_m": 167.1,
+          "best_direct_bus_fallback_m": 207.2,
           "best_inferred_hdb_m": 0.0,
           "best_official_lta_shelter_m": 0.0,
           "best_osm_shelter_m": 0.0,
           "best_top_source_layer_m": {
-            "direct_bus_fallback": 167.1
+            "direct_bus_fallback": 207.2
           },
-          "bus_direct_bus_fallback_m": 167.1,
+          "bus_direct_bus_fallback_m": 207.2,
           "bus_top_source_layer_m": {
-            "direct_bus_fallback": 167.1
+            "direct_bus_fallback": 207.2
           }
         },
-        "validation_area": "WOODLANDS",
+        "validation_area": "JURONG_WEST",
         "validation_best_node_type": "bus_stop",
-        "validation_direct_distance_m": 166.9,
+        "validation_direct_distance_m": 208.4,
         "validation_distance_sanity": "plausible",
-        "validation_onemap_vs_direct_delta_m": 71.1
+        "validation_onemap_vs_direct_delta_m": 143.6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            103.768141,
+            1.360842
+          ],
+          [
+            103.76705,
+            1.359101
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "current_route_vs_validation_direct_sanity": "plausible",
+        "direct_bus_fallback_reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "endpoint_source": "postal_universe_to_transit_poi",
+        "new_best_name": "Opp The Rail Mall",
+        "new_best_routing_type": "direct_bus_fallback_unrouted",
+        "new_best_shortest_m": 227.5,
+        "new_best_type": "bus_stop",
+        "new_bus_routing_type": "direct_bus_fallback_unrouted",
+        "new_bus_shortest_m": 227.5,
+        "new_bus_state": "SCORED_PARTIAL",
+        "new_state": "SCORED_PARTIAL",
+        "new_total": 55.0,
+        "old_abs_pct_delta": 92.066,
+        "old_direction": "project_longer_than_onemap",
+        "old_onemap_walk_m": 363.0,
+        "old_project_shortest_m": 697.2,
+        "old_validation_best_node": "Opp The Rail Mall",
+        "postal": "678805",
+        "priority_rank": 39,
+        "queue": "missing_bus_connector_priority",
+        "source_artifact": "qa\\onemap_outlier_replay_bus_longer_profile_100_20260802.json",
+        "source_flags": {
+          "best_bridge_underpass_m": 0.0,
+          "best_direct_bus_fallback_m": 227.5,
+          "best_inferred_hdb_m": 0.0,
+          "best_official_lta_shelter_m": 0.0,
+          "best_osm_shelter_m": 0.0,
+          "best_top_source_layer_m": {
+            "direct_bus_fallback": 227.5
+          },
+          "bus_direct_bus_fallback_m": 227.5,
+          "bus_top_source_layer_m": {
+            "direct_bus_fallback": 227.5
+          }
+        },
+        "validation_area": "BUKIT_PANJANG",
+        "validation_best_node_type": "bus_stop",
+        "validation_direct_distance_m": 228.4,
+        "validation_distance_sanity": "plausible",
+        "validation_onemap_vs_direct_delta_m": 134.6
       },
       "type": "Feature"
     }
