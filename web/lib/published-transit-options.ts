@@ -1,4 +1,5 @@
 import { decodePolyline, type LatLng } from './polyline';
+import { createContiguousPartMatcher } from './contiguous-route-parts';
 import type { RouteSegment, TransitAccessMode } from './types';
 
 export type PublishedTransitCategory = Exclude<TransitAccessMode, 'best_transit'>;
@@ -248,14 +249,16 @@ function logicalGaps(raw: unknown, classification: PublishedRouteClassification,
 function fragments(raw: unknown, base: GeometryCapability): FragmentCapability {
   if (raw == null) return { status: 'missing', entries: [], reasons: ['gap_fragments_missing'] };
   if (!Array.isArray(raw)) return { status: 'invalid', entries: [], reasons: ['gap_fragments_invalid'] };
+  if (raw.length === 0) return { status: 'complete', entries: [], reasons: [] };
   const parts = base.parts.map(part => distinctConsecutive(part.points));
+  const matchesPart = createContiguousPartMatcher(parts);
   const entries = raw.map((gap, sourceIndex) => {
     const row = object(gap);
     const points = strictPolyline(row?.geom);
     const length = metric(row?.len_m, 'nonnegative', `geometry.exposure_gaps[${sourceIndex}].len_m`);
     const indexValid = !own(row, 'part_index') || (typeof row?.part_index === 'number' && Number.isSafeInteger(row.part_index) && row.part_index >= 0);
     const reasons = [...(!points ? ['gap_fragment_geometry_invalid'] : []), ...(length.status !== 'valid' ? ['gap_fragment_length_invalid'] : []), ...(!indexValid ? ['gap_fragment_index_invalid'] : [])];
-    if (points && !matchesContiguousPart(distinctConsecutive(points), parts)) {
+    if (points && !matchesPart(distinctConsecutive(points))) {
       reasons.push(parts.length ? 'gap_fragment_path_mismatch' : 'gap_fragment_path_unavailable');
     }
     return { sourceIndex, length, label: typeof row?.label === 'string' ? row.label : null, points, encoded: points && typeof row?.geom === 'string' ? row.geom : null,
@@ -300,13 +303,6 @@ const edgeKey = (a: LatLng, b: LatLng): string => JSON.stringify(JSON.stringify(
 function distinctConsecutive(points: LatLng[]): LatLng[] {
   return points.filter((point, index) => index === 0 || !samePoint(point, points[index - 1]));
 }
-function matchesContiguousPart(points: LatLng[], parts: LatLng[][]): boolean {
-  for (const part of parts) for (let start = 0; start <= part.length - points.length; start++) {
-    if (points.every((point, offset) => samePoint(point, part[start + offset]))
-      || points.every((point, offset) => samePoint(point, part[start + points.length - 1 - offset]))) return true;
-  }
-  return false;
-}
 function segmentCapability(raw: unknown, variant: 'shortest' | 'sheltered', base: GeometryCapability): RouteSegmentCapability {
   const unavailable = (status: RouteSegmentCapability['status'], reason: string): RouteSegmentCapability => ({ status, segments: [], reasons: [reason] });
   if (raw == null) return unavailable('missing', 'optional_route_segments_missing');
@@ -332,6 +328,7 @@ function segmentCapability(raw: unknown, variant: 'shortest' | 'sheltered', base
   }
   if (base.status !== 'complete') return unavailable('unavailable', 'optional_route_segments_base_incomplete');
   const parts = base.parts.map(part => distinctConsecutive(part.points));
+  const matchesPart = createContiguousPartMatcher(parts);
   const remaining = new Map<string, number>();
   for (const part of parts) for (let index = 1; index < part.length; index++) {
     const key = edgeKey(part[index - 1], part[index]);
@@ -341,7 +338,7 @@ function segmentCapability(raw: unknown, variant: 'shortest' | 'sheltered', base
   // coordinate partition may replace them; malformed, partial or unrelated detail is omitted.
   // Edge multiplicities avoid greedy placement when the published route repeats a stretch.
   for (const entry of validated) {
-    if (!matchesContiguousPart(entry.points, parts)) return unavailable('invalid', 'optional_route_segments_path_mismatch');
+    if (!matchesPart(entry.points)) return unavailable('invalid', 'optional_route_segments_path_mismatch');
     for (let index = 1; index < entry.points.length; index++) {
       const key = edgeKey(entry.points[index - 1], entry.points[index]);
       const count = remaining.get(key) ?? 0;
