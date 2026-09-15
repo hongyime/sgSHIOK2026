@@ -48,7 +48,8 @@ async function userBody(response: Response, signal: AbortSignal): Promise<unknow
       const part = await reader.read();
       signal.throwIfAborted();
       if (part.done) return JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes.subarray(0, size)));
-      if (part.value.byteLength > bytes.length - size) throw Error('unavailable');
+      if (!(part.value instanceof Uint8Array) || part.value.byteLength === 0
+        || part.value.byteLength > bytes.length - size) throw Error('unavailable');
       bytes.set(part.value, size); size += part.value.byteLength;
     }
   } finally { cancel(); signal.removeEventListener('abort', cancel); reader.releaseLock(); }

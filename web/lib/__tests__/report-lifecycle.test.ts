@@ -57,6 +57,12 @@ describe('T14 proposed provider-neutral moderation, not authentication or persis
     const reason = ' <script>not executable</script> ' + '\u{1f4cd}'.repeat(900);
     expect(valid(planReportModeration(pending(), command({ reason }), moderator)).event.reason).toBe(reason);
   });
+  it('rejects NUL reasons in commands and stored decisions before a PostgreSQL write', () => {
+    expect(planReportModeration(pending(), command({ reason: 'review\u0000note' }), moderator))
+      .toEqual({ ok: false, error: 'invalid_command' });
+    expect(planReportModeration(closed('report-a', 'accepted', { reason: 'review\u0000note' }), command(), moderator))
+      .toEqual({ ok: false, error: 'invalid_state' });
+  });
   it.each([{}, { moderator_id: '', moderated_at: 2000 }, { ...moderator, authenticated: true }, { ...moderator, moderated_at: NaN }])('requires shaped server context but does not implement authorization %j', context => {
     expect(planReportModeration(pending(), command(), context).ok).toBe(false);
   });

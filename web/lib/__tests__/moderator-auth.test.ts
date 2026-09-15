@@ -79,6 +79,15 @@ describe('Moderator authentication before independent database authorization', (
   it('rejects oversized Auth replies', async () => {
     expect(await run(vi.fn().mockResolvedValue(Response.json({ ...user, padding: 'x'.repeat(16384) })))).toEqual({ ok: false, error: 'unavailable' });
   });
+  it('rejects zero-progress Auth body chunks and cancels the reader', async () => {
+    const cancel = vi.fn();
+    const body = new ReadableStream({ start(c) {
+      c.enqueue(new Uint8Array(0)); c.enqueue(new TextEncoder().encode(JSON.stringify(user))); c.close();
+    }, cancel });
+    expect(await run(vi.fn().mockResolvedValue(new Response(body)))).toEqual({ ok: false, error: 'unavailable' });
+    expect(cancel).toHaveBeenCalled();
+    expect(body.locked).toBe(false);
+  });
   it('rejects invalid UTF8 and malformed JSON', async () => {
     for (const body of [new Uint8Array([255]), '{']) {
       expect(await run(vi.fn().mockResolvedValue(new Response(body)))).toEqual({ ok: false, error: 'unavailable' });

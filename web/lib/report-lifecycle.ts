@@ -75,7 +75,7 @@ function reason(value: unknown): value is string {
   let count = 0;
   for (const character of value) {
     const code = character.codePointAt(0)!;
-    if (++count > MAX_MODERATION_REASON_CHARACTERS || (code >= 0xd800 && code <= 0xdfff)) return false;
+    if (++count > MAX_MODERATION_REASON_CHARACTERS || code === 0 || (code >= 0xd800 && code <= 0xdfff)) return false;
   }
   return true;
 }
