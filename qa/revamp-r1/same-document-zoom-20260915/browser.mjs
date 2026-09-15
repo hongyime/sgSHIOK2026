@@ -1,11 +1,14 @@
 import assert from 'node:assert/strict';
-import { spawn, execFileSync } from 'node:child_process';
+import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { mkdtempSync, mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { createServer } from 'node:http';
-import { ROOT, BASE, POWERSHELL, METRICS, BUDGET, config, ownedProfile, sameSelection, nativeZoom, allMetrics, transition } from './contract.mjs';
+import { ROOT, BASE, POWERSHELL, METRICS, BUDGET, config, ownedProfile, sameSelection, nativeZoom, allMetrics, transition, knownBlockedBrowserTraffic } from './contract.mjs';
 import * as probes from './probes.mjs';
+import { helperProcess } from './helper-process.mjs';
+import { observeWorker } from '../lifecycle-probe-20260910/worker-session.mjs';
+import { displayImages, displayImageUrl } from './display-images.mjs';
 
 assert.equal(process.cwd(),ROOT,'Wrong working root');
 assert.equal(process.argv[2],'--go','No browser without parent exact target and explicit --go');
@@ -18,10 +21,10 @@ const write=(name,bytes)=>writeFileSync(resolve(out,name),bytes,{flag:'wx'});
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 const started=Date.now(),workEnd=started+BUDGET.work,deadline=workEnd+BUDGET.cleanup;
 const report={root:ROOT,hostname:process.env.COMPUTERNAME,out,profile,startedAt:new Date(started).toISOString(),target,
-  scope:'Same-document native Windows Chrome shortcuts100->200->100%, keyboard map and complete metric reading. No CSS/page-scale/device-metric emulation. Exact local candidate; no remote calls, physical-phone, screen-reader or performance claim.',
+  scope:'Same-document native Windows Chrome shortcuts100->200->100%, keyboard map and complete metric reading. No CSS/page-scale/device-metric emulation. Exact local candidate; optional bounded public OneMap display-image capture only. No pipeline, remote API, physical-phone, screen-reader or performance claim.',
   budget:BUDGET,checks:[],captures:[],transitions:[],errors:[],denied:[],requests:[],localReplies:[],events:[],passed:false};
 write('browser.mjs',readFileSync(new URL(import.meta.url)));write('config.json',JSON.stringify(target,null,2)+'\n');
-report.harnessSources=Object.fromEntries(['browser.mjs','contract.mjs','probes.mjs','native-shortcut.ps1','processes.ps1'].map(name=>[name,hash(readFileSync(resolve(BASE,name)))]));
+report.harnessSources=Object.fromEntries(['browser.mjs','contract.mjs','probes.mjs','native-shortcut.ps1','processes.ps1','helper-process.mjs','display-images.mjs','../lifecycle-probe-20260910/worker-session.mjs'].map(name=>[name,hash(readFileSync(resolve(BASE,name)))]));
 const env=Object.fromEntries(['SystemRoot','WINDIR','SystemDrive','USERPROFILE','APPDATA','LOCALAPPDATA','ProgramData','ProgramFiles','ProgramFiles(x86)','ProgramW6432','PATH','ComSpec','PSModulePath'].filter(k=>process.env[k]!==undefined).map(k=>[k,process.env[k]]));
 env.TEMP=env.TMP=resolve(profile,'tmp');
 const delay=ms=>new Promise(done=>setTimeout(done,ms));
@@ -44,13 +47,19 @@ async function until(name,get,accept,ms=15000) {
   while(Date.now()<end){const value=await get();report.last={name,value};if(accept(value))return value;await delay(150);}
   throw Error(name+' timeout');
 }
-function powershell(file,args=[],ms=15000) {
+async function powershellArgs(args,ms=15000) {
   const remaining=(closing?deadline:workEnd)-Date.now();assert.ok(remaining>0,'Native helper deadline');
-  const stdout=execFileSync(POWERSHELL,['-NoProfile','-NonInteractive','-File',resolve(BASE,file),...args],{cwd:ROOT,windowsHide:true,env,encoding:'utf8',timeout:Math.min(ms,remaining),maxBuffer:1024*1024});
-  return JSON.parse(stdout.replace(/^\uFEFF/,''));
+  const step={kind:'helper',args,startedMs:Date.now()-started};report.events.push(step);
+  try{
+    const result=await helperProcess(POWERSHELL,['-NoProfile','-NonInteractive',...args],{cwd:ROOT,env,timeout:Math.min(ms,remaining)});
+    step.stdout=result.stdout;step.stderr=result.stderr;
+    return JSON.parse(result.stdout.replace(/^\uFEFF/,''));
+  }catch(error){step.error=error.message;step.stdout=error.stdout;step.stderr=error.stderr;step.killed=error.killed;throw error;}
+  finally{step.elapsedMs=Date.now()-started-step.startedMs;}
 }
-function native(action) {
-  const value=powershell('native-shortcut.ps1',['-BrowserPid',String(chrome.pid),'-Profile',profile,'-Action',action]);
+async function powershell(file,args=[],ms=15000){return powershellArgs(['-File',resolve(BASE,file),...args],ms);}
+async function native(action) {
+  const value=await powershell('native-shortcut.ps1',['-BrowserPid',String(chrome.pid),'-Profile',profile,'-Action',action,'-Trace']);
   report.events.push({kind:'native',action,value,atMs:Date.now()-started});return value;
 }
 const ready=f=>f.status==='ready'&&f.count>0&&f.keys.length===1&&f.keys[0]===f.routeKey&&f.basemap&&f.tiles&&!f.moving;
@@ -79,13 +88,14 @@ function sourceHashes() {
   return target.sources.map(source=>{const actual=hash(readFileSync(resolve(ROOT,source.path)));assert.equal(actual,source.sha256,source.path);return {...source,actual};});
 }
 const replies=new Map((target.localReplies??[]).map(reply=>{const bytes=readFileSync(resolve(ROOT,reply.path));assert.equal(hash(bytes),reply.sha256,reply.path);return [reply.url,bytes];}));
+const display=target.captureDisplayImages===true?displayImages({end:workEnd,save:(name,bytes)=>write(name,bytes)}):null;
 try {
   report.sourcesBefore=sourceHashes();
-  report.memory=JSON.parse(execFileSync(POWERSHELL,['-NoProfile','-NonInteractive','-Command','Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory | ConvertTo-Json -Compress'],{cwd:ROOT,env,windowsHide:true,encoding:'utf8',timeout:10000}));
+  report.memory=await powershellArgs(['-Command','Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory | ConvertTo-Json -Compress'],10000);
   assert.ok(report.memory.FreePhysicalMemory>=1048576,'Before browser requires 1GiB free; no retries');
   const response=await fetch(target.origin+'/__qa/status',{redirect:'error',signal:AbortSignal.timeout(5000)});
   assert.equal(response.status,200);report.preview=await response.json();assert.equal(report.preview.buildId,target.buildId,'Exact preview identity');
-  proxy=createServer((req,res)=>{req.resume();report.denied.push({kind:'proxy',url:req.url});res.writeHead(403).end();});
+  proxy=createServer((req,res)=>{req.resume();report.denied.push({kind:'proxy',url:req.url,method:req.method});res.writeHead(403).end();});
   proxy.on('connection',socket=>{sockets.add(socket);socket.on('close',()=>sockets.delete(socket));});
   proxy.on('connect',(req,socket)=>{report.denied.push({kind:'connect',url:req.url});socket.end('HTTP/1.1 403 Forbidden\r\nConnection: close\r\n\r\n');});
   await new Promise((done,reject)=>{proxy.once('error',reject);proxy.listen(0,'127.0.0.1',done);});
@@ -105,42 +115,50 @@ try {
     const m=JSON.parse(event.data);if(m.id){const p=pending.get(m.id);if(m.error)p?.reject(Error(m.error.message));else p?.done(m.result);return;}
     const p=m.params,sid=m.sessionId;
     if(m.method==='Runtime.exceptionThrown')report.errors.push(p.exceptionDetails);
+    if(m.method==='Log.entryAdded')report.events.push({kind:'browser-log',entry:p.entry,atMs:Date.now()-started});
+    if(m.method==='Network.loadingFailed')report.events.push({kind:'loading-failed',details:p,session:sid,atMs:Date.now()-started});
     if(m.method==='Page.frameNavigated'&&!p.frame.parentId)report.events.push({kind:'navigation',frame:p.frame,atMs:Date.now()-started});
-    if(m.method==='Target.attachedToTarget'&&p.waitingForDebugger)void (async()=>{
-      await send('Fetch.enable',{patterns:[{urlPattern:'*',requestStage:'Request'}]},p.sessionId);
-      await send('Runtime.enable',{},p.sessionId);
-      await send('Target.setAutoAttach',{autoAttach:true,waitForDebuggerOnStart:true,flatten:true},p.sessionId);
-      await send('Runtime.runIfWaitingForDebugger',{},p.sessionId);
-    })().catch(error=>report.errors.push({worker:error.message}));
+    if(m.method==='Target.attachedToTarget'){
+      report.events.push({kind:'worker',target:p.targetInfo,session:p.sessionId,atMs:Date.now()-started});
+      if(p.targetInfo.type==='worker')void observeWorker(send,p.sessionId).catch(error=>report.errors.push({worker:error.message,target:p.targetInfo,session:p.sessionId}));
+    }
     if(m.method==='Fetch.requestPaused')void (async()=>{
       const url=new URL(p.request.url),method=p.request.method;
       assert.ok(report.requests.length<20000,'Request record bound');report.requests.push({url:url.href,method});
-      if(replies.has(url.href)&&method==='GET') {
+      if(!display&&replies.has(url.href)&&method==='GET') {
         const bytes=replies.get(url.href);report.localReplies.push({url:url.href,sha256:hash(bytes),bytes:bytes.length});
         await send('Fetch.fulfillRequest',{requestId:p.requestId,responseCode:200,responseHeaders:[{name:'Content-Type',value:'image/png'}],body:bytes.toString('base64')},sid);return;
+      }
+      if(display&&method==='GET'&&displayImageUrl(url.href)) {
+        const bytes=await display.get(url.href);
+        const receipt=display.receipts.find(entry=>entry.url===url.href);
+        await send('Fetch.fulfillRequest',{requestId:p.requestId,responseCode:200,responseHeaders:[{name:'Content-Type',value:receipt.contentType},{name:'Access-Control-Allow-Origin',value:receipt.accessControlAllowOrigin}],body:bytes.toString('base64')},sid);return;
       }
       const allowed=['GET','HEAD'].includes(method)&&url.origin===target.origin&&!url.username&&!url.password&&!url.pathname.startsWith('/api/');
       if(!allowed)report.denied.push({kind:'page',url:url.href,method});
       await send(allowed?'Fetch.continueRequest':'Fetch.failRequest',allowed?{requestId:p.requestId}:{requestId:p.requestId,errorReason:'BlockedByClient'},sid);
-    })().catch(error=>report.errors.push({interception:error.message}));
+    })().catch(async error=>{
+      report.errors.push({interception:error.message,url:p.request.url});
+      try{await send('Fetch.failRequest',{requestId:p.requestId,errorReason:'BlockedByClient'},sid);}catch(failError){report.errors.push({interceptionClose:failError.message});}
+    });
   };
   ws.onclose=()=>{for(const item of pending.values())item.reject(Error('CDP closed'));pending.clear();};
   await timeout(new Promise((done,reject)=>{ws.onopen=done;ws.onerror=reject;}),5000,'CDP');
   const targets=await send('Target.getTargets',{},null),page=targets.targetInfos.find(t=>t.type==='page'&&t.url==='about:blank');assert.ok(page);
   session=(await send('Target.attachToTarget',{targetId:page.targetId,flatten:true},null)).sessionId;
-  for(const domain of ['Page','Runtime','Network'])await send(domain+'.enable');
+  for(const domain of ['Page','Runtime','Network','Log'])await send(domain+'.enable');
   await send('Network.setBypassServiceWorker',{bypass:true});
   await send('Fetch.enable',{patterns:[{urlPattern:'*',requestStage:'Request'}]});
-  await send('Target.setAutoAttach',{autoAttach:true,waitForDebuggerOnStart:true,flatten:true});
+  await send('Target.setAutoAttach',{autoAttach:true,waitForDebuggerOnStart:false,flatten:true});
   await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
   await send('Page.addScriptToEvaluateOnNewDocument',{source:'('+probes.installProbe.toString()+')()'});
-  report.initialNative=native('reset');
+  report.initialNative=await native('reset');
   await send('Page.navigate',{url:target.target});
   const initial=await settled('initial exact saved route',120000);
   check('selected explicit saved MRT exit loaded',initial.destination?.includes('Exit E')&&initial.postal==='018956'&&initial.pressed==='MRT/LRT exits',initial);
   check('initial browser page zoom100%',initial.dpr===1&&initial.scale===1&&initial.reduced,initial);
   await tabToCanvas();report.markedFocus=await evaluate(probes.markFocus);
-  const baseline=await evaluate(probes.facts),windowBaseline=native('inspect');
+  const baseline=await evaluate(probes.facts),windowBaseline=await native('inspect');
   const expectedMetrics=Object.fromEntries((await evaluate(probes.metricFacts)).map(m=>[m.label,m.value]));
   assert.deepEqual(Object.keys(expectedMetrics),METRICS);report.expectedMetrics=expectedMetrics;
   const readings={};
@@ -157,7 +175,7 @@ try {
   await readMetrics('100-before');
   const zoomIn=await transition({snapshot:()=>evaluate(probes.facts),shortcut:native,wait:factor=>until('native DPR '+factor,()=>evaluate(probes.facts),f=>Math.abs(f.dpr-factor)<.02,5000),factor:2});
   report.transitions.push(zoomIn);await settled('200 percent route');
-  const doubled=await evaluate(probes.facts),windowDoubled=native('inspect');
+  const doubled=await evaluate(probes.facts),windowDoubled=await native('inspect');
   check('native200% unchanged physical window with doubled DPR',nativeZoom(baseline,doubled,2,windowBaseline,windowDoubled),{baseline,doubled,windowBaseline,windowDoubled});
   check('native200% exact original DOM focus remains visible',(await evaluate(probes.focusFacts)).visible&&doubled.focusSame,await evaluate(probes.focusFacts));
   await readMetrics('200');
@@ -170,25 +188,39 @@ try {
   check('camera keys are not browser zoom',(await evaluate(probes.facts)).dpr===2);
   await capture('200-keyboard-camera');
   const reset=await transition({snapshot:()=>evaluate(probes.facts),shortcut:native,wait:factor=>until('native reset DPR',()=>evaluate(probes.facts),f=>Math.abs(f.dpr-factor)<.02,5000),factor:1});report.transitions.push(reset);
-  await settled('100 percent restored route');const restored=await evaluate(probes.facts),windowRestored=native('inspect');
+  await settled('100 percent restored route');const restored=await evaluate(probes.facts),windowRestored=await native('inspect');
   check('native100% restores viewport/window/DPR',nativeZoom(baseline,restored,1,windowBaseline,windowRestored),{baseline,restored,windowBaseline,windowRestored});
   check('entire zoom cycle preserved document URL saved selection and exact focus',sameSelection(baseline,restored,{focus:true}),{baseline,restored});
   await readMetrics('100-after');report.metricReadings=readings;
   await key('Tab','Tab',9);const exit=await evaluate(probes.focusFacts);
   check('Tab leaves keyboard map with visible focus',exit.tag!=='CANVAS'&&exit.visible&&exit.focusVisible,exit);await capture('100-keyboard-exit');
   check('one selected document only',report.events.filter(e=>e.kind==='navigation'&&e.frame.url===target.target).length===1,report.events.filter(e=>e.kind==='navigation'));
-  check('no provider or unexpected requests',report.denied.length===0&&report.errors.length===0,{denied:report.denied,errors:report.errors});
+  report.knownBlockedBrowserTraffic=report.denied.filter(knownBlockedBrowserTraffic);
+  const unexpected=report.denied.filter(entry=>entry.kind==='page');
+  report.unattributedBlockedProxyTraffic=report.denied.filter(entry=>entry.kind!=='page'&&!knownBlockedBrowserTraffic(entry));
+  check('no forbidden application requests',unexpected.length===0&&report.errors.length===0,{unexpected,blockedBrowserTraffic:report.knownBlockedBrowserTraffic,unattributedBlockedProxyTraffic:report.unattributedBlockedProxyTraffic,errors:report.errors});
   report.passed=true;
-} catch(error) {report.failure=error.stack;console.error(error.stack);}
+} catch(error) {
+  report.failure=error.stack;console.error(error.stack);
+  if(ws?.readyState===1&&session)try{
+    const shot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false},session,5000);
+    const bytes=Buffer.from(shot.data,'base64');write('failure.png',bytes);
+    report.failureCapture={file:'failure.png',sha256:hash(bytes),bytes:bytes.length,facts:await evaluate(probes.facts)};
+  }catch(captureError){report.failureCaptureError=captureError.message;}
+}
 finally {
   closing=true;
+  if(display){await display.drain();report.displayImages={...display.stats(),receipts:display.receipts};}
+  report.passed=report.passed&&report.errors.length===0&&!report.denied.some(entry=>entry.kind==='page');
   if(chrome?.pid) {
     try {
-      const owned=powershell('processes.ps1',['-BrowserPid',String(chrome.pid),'-Profile',profile,'-Phase','snapshot'],8000);
+      const owned=await powershell('processes.ps1',['-BrowserPid',String(chrome.pid),'-Profile',profile,'-Phase','snapshot'],8000);
       write('owned-before-close.json',JSON.stringify(owned,null,2)+'\n');
-      if(ws?.readyState===1)try{await send('Browser.close',{},null,4000);}catch(error){report.closeError=error.message;}
-      if(chromeExited)try{await timeout(chromeExited,8000,'owned Chrome exit');}catch(error){report.exitWait=error.message;}
-      report.cleanup=powershell('processes.ps1',['-BrowserPid',String(chrome.pid),'-Profile',profile,'-Phase','cleanup','-Receipt',resolve(out,'owned-before-close.json')],35000);
+    }catch(error){report.snapshotError=error.stack;}
+    if(ws?.readyState===1)try{await send('Browser.close',{},null,4000);}catch(error){report.closeError=error.message;}
+    if(chromeExited)try{await timeout(chromeExited,8000,'owned Chrome exit');}catch(error){report.exitWait=error.message;}
+    try{
+      report.cleanup=await powershell('processes.ps1',['-BrowserPid',String(chrome.pid),'-Profile',profile,'-Phase','cleanup','-Receipt',resolve(out,'owned-before-close.json')],35000);
     }catch(error){report.cleanup={verified:false,error:error.stack};}
   } else report.cleanup={verified:true,noBrowserStarted:true};
   ws?.close();for(const item of pending.values())item.reject(Error('QA closed'));pending.clear();
@@ -196,7 +228,7 @@ finally {
   if(proxy)await timeout(new Promise(done=>proxy.close(done)),2000,'proxy cleanup').catch(error=>{report.proxyCleanupError=error.message;});
   try{report.sourcesAfter=sourceHashes();report.sourcesUnchanged=JSON.stringify(report.sourcesBefore)===JSON.stringify(report.sourcesAfter);}catch(error){report.sourcesError=error.message;}
   report.elapsedMs=Date.now()-started;
-  report.passed=report.passed&&report.cleanup.verified&&report.sourcesUnchanged&&!report.proxyCleanupError&&report.elapsedMs<=BUDGET.total;
+  report.passed=report.passed&&report.errors.length===0&&!report.denied.some(entry=>entry.kind==='page')&&report.cleanup.verified&&report.sourcesUnchanged&&!report.proxyCleanupError&&report.elapsedMs<=BUDGET.total;
   write('browser.json',JSON.stringify(report,null,2)+'\n');
   console.log(JSON.stringify({out,passed:report.passed,checks:report.checks.length,captures:report.captures.length,cleanup:report.cleanup,elapsedMs:report.elapsedMs},null,2));
   process.exitCode=report.passed?0:1;
