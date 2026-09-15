@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { mkdtempSync, mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { createServer } from 'node:http';
-import { ROOT, BASE, METRICS, BUDGET, config, ownedProfile, sameSelection, nativeZoom, allMetrics, transition } from './contract.mjs';
+import { ROOT, BASE, POWERSHELL, METRICS, BUDGET, config, ownedProfile, sameSelection, nativeZoom, allMetrics, transition } from './contract.mjs';
 import * as probes from './probes.mjs';
 
 assert.equal(process.cwd(),ROOT,'Wrong working root');
@@ -46,7 +46,7 @@ async function until(name,get,accept,ms=15000) {
 }
 function powershell(file,args=[],ms=15000) {
   const remaining=(closing?deadline:workEnd)-Date.now();assert.ok(remaining>0,'Native helper deadline');
-  const stdout=execFileSync('powershell.exe',['-NoProfile','-NonInteractive','-File',resolve(BASE,file),...args],{cwd:ROOT,windowsHide:true,env,encoding:'utf8',timeout:Math.min(ms,remaining),maxBuffer:1024*1024});
+  const stdout=execFileSync(POWERSHELL,['-NoProfile','-NonInteractive','-File',resolve(BASE,file),...args],{cwd:ROOT,windowsHide:true,env,encoding:'utf8',timeout:Math.min(ms,remaining),maxBuffer:1024*1024});
   return JSON.parse(stdout.replace(/^\uFEFF/,''));
 }
 function native(action) {
@@ -81,7 +81,7 @@ function sourceHashes() {
 const replies=new Map((target.localReplies??[]).map(reply=>{const bytes=readFileSync(resolve(ROOT,reply.path));assert.equal(hash(bytes),reply.sha256,reply.path);return [reply.url,bytes];}));
 try {
   report.sourcesBefore=sourceHashes();
-  report.memory=JSON.parse(execFileSync('powershell.exe',['-NoProfile','-NonInteractive','-Command','Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory | ConvertTo-Json -Compress'],{cwd:ROOT,env,windowsHide:true,encoding:'utf8',timeout:10000}));
+  report.memory=JSON.parse(execFileSync(POWERSHELL,['-NoProfile','-NonInteractive','-Command','Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory | ConvertTo-Json -Compress'],{cwd:ROOT,env,windowsHide:true,encoding:'utf8',timeout:10000}));
   assert.ok(report.memory.FreePhysicalMemory>=1048576,'Before browser requires 1GiB free; no retries');
   const response=await fetch(target.origin+'/__qa/status',{redirect:'error',signal:AbortSignal.timeout(5000)});
   assert.equal(response.status,200);report.preview=await response.json();assert.equal(report.preview.buildId,target.buildId,'Exact preview identity');
