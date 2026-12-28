@@ -1,0 +1,29 @@
+{
+  "alias_smoke_receipt": "phase4_production_smoke_20261011.json",
+  "bundle": "generated_20261010_full_rescore_phase4_merged",
+  "checks": {
+    "candidate_bundle_in_page_chunk": true,
+    "home_200": true,
+    "page_chunk_200": true
+  },
+  "deployment_id": "dpl_CYm6EAxHRq37XDcptzpQRBi5VEP3",
+  "deployment_url": "https://sgshiok-ninso3w78-theprawnvercel.vercel.app",
+  "ok": true,
+  "production_home": {
+    "bytes": 8753,
+    "content_type": "text/html",
+    "final_host": "sgshiok.vercel.app",
+    "status": 200
+  },
+  "ready_state": "READY",
+  "route_scripts": [
+    {
+      "bytes": 109198,
+      "candidate_bundle_marker_present": true,
+      "content_type": "application/javascript",
+      "path": "/_next/static/chunks/app/page-c6cda5bcd84afaa6.js",
+      "sha256": "8d1a2322cecbfc7602d98024f4ef4945b0b0af4794c95a7d1fdf9f8157575429",
+      "status": 200
+    }
+  ]
+}

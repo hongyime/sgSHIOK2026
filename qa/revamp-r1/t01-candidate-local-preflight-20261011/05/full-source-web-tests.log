@@ -1,0 +1,63 @@
+installed_dependencies=ok
+✔ test entry refuses the real MapLibre 6.4.1 lock versus 6.1.0 install shape before Vitest (223.6767ms)
+✔ matching versions may launch the test entry (816.2132ms)
+✔ a failing native guard contract suite prevents Vitest from starting (486.9137ms)
+✔ build entry refuses stale dependencies before even the preparation double (224.0611ms)
+✔ matching build reaches only the refusing preparation double, never Next (356.5872ms)
+✔ release CLI checks dependencies before retention/build with installed 6.1.0 (165.0434ms)
+✔ release CLI checks dependencies before retention/build with installed 6.4.1 (160.5269ms)
+✔ reports exact resolved versions for runtime and development dependencies (19.2413ms)
+✔ development dependency drift also fails (19.6953ms)
+✔ a manifest edit without matching lock-root metadata is not accepted (21.3438ms)
+✔ refuses invalid JSON in package.json (19.9403ms)
+✔ refuses null in package.json (18.2189ms)
+✔ refuses [] in package.json (19.5652ms)
+✔ refuses invalid JSON in package-lock.json (20.6122ms)
+✔ refuses null in package-lock.json (19.511ms)
+✔ refuses [] in package-lock.json (17.1917ms)
+✔ refuses invalid JSON in node_modules/maplibre-gl/package.json (21.6039ms)
+✔ refuses null in node_modules/maplibre-gl/package.json (21.1004ms)
+✔ refuses [] in node_modules/maplibre-gl/package.json (19.1992ms)
+✔ refuses malformed dependencies (21.0946ms)
+✔ refuses malformed devDependencies (21.6915ms)
+✔ unsupported lock format 1 fails closed (27.9048ms)
+✔ unsupported lock format 4 fails closed (27.7732ms)
+✔ unsupported lock format "3" fails closed (29.3513ms)
+✔ unsupported lock format null fails closed (23.2208ms)
+✔ lock v2 resolved-package metadata is supported (26.3928ms)
+✔ refuses unresolved lock entry null (24.0209ms)
+✔ refuses unresolved lock entry {} (27.3342ms)
+✔ refuses unresolved lock entry {"link":true,"version":"6.4.1"} (26.3195ms)
+✔ refuses unresolved lock entry {"version":""} (25.2634ms)
+✔ missing installed package is reported without loading or executing it (25.5992ms)
+✔ refuses unsafe dependency name ../escape (27.5202ms)
+✔ refuses unsafe dependency name @scope/../../escape (30.8409ms)
+✔ refuses unsafe dependency name C:\escape (25.8756ms)
+✔ refuses unsafe dependency name /escape (25.3949ms)
+✔ refuses unsafe dependency name @scope\escape (47.6928ms)
+✔ refuses unsafe dependency name .hidden (27.9492ms)
+✔ scoped packages and a dependency listed in both sections are checked once (32.2154ms)
+✔ empty dependency metadata cannot authorize a vacuous success (38.6797ms)
+✔ matching null dependencies sections are invalid, not absent (27.595ms)
+✔ matching null devDependencies sections are invalid, not absent (28.2462ms)
+✔ package executable exports are never imported by the version check (29.9465ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3533.6228
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v4.1.11 C:/sgSHIOK2026/web
+
+
+ Test Files  86 passed (86)
+      Tests  3355 passed (3355)
+   Start at  13:50:25
+   Duration  43.47s (transform 3.09s, setup 0ms, import 7.66s, tests 13.03s, environment 13ms)
+

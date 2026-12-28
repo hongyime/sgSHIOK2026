@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-09-09T00:00:00+00:00",
+  "catalogSha256": "fffc6dbcb4fa21e1462a32556899649d66cbb571a73631a704f2202152654a91",
+  "baselineMeaning": "Fixture input metadata only",
+  "stateRestored": true,
+  "previousStateSha256": "4765c41adc5e9961c6c788d1bb578eaa082f65ed71a7e5c7649c2ebbe36fa038",
+  "noticeDelivery": "not_configured",
+  "sources": [
+    {
+      "key": "rail",
+      "name": "Rail",
+      "adapter": "datagov_metadata",
+      "result": {
+        "outcome": "deferred",
+        "attempted": false,
+        "reason": "request_budget"
+      },
+      "state": {
+        "version": 1,
+        "sourceKey": "rail",
+        "sourceContext": "c68c9b1eb12df5d532841fc5ade1687dbdc60766c37abda79a5f8cd1f5372672",
+        "evaluatedAt": "2026-09-09T00:00:00Z",
+        "lastAttemptAt": "2026-09-09T00:00:00Z",
+        "lastSuccessfulCheckAt": "2026-09-09T00:00:00Z",
+        "availability": "available",
+        "availabilityReason": null,
+        "statusCode": 200,
+        "retryAt": null,
+        "freshness": {
+          "status": "current",
+          "publisherUpdatedAt": "2026-08-01T00:00:00Z",
+          "ageDays": 39.0,
+          "staleAfterDays": 120
+        },
+        "observedFreshness": {
+          "status": "current",
+          "publisherUpdatedAt": "2026-08-01T00:00:00Z",
+          "ageDays": 39.0,
+          "staleAfterDays": 120
+        },
+        "latestObservation": {
+          "identity": "c511df975b8821d69003084e6ea3b1f70ce18afb872e54478bd9c6b78928ecc9",
+          "publisherUpdatedAt": "2026-08-01T00:00:00Z",
+          "kind": "catalogue_revision",
+          "etag": null,
+          "observedAt": "2026-09-09T00:00:00Z"
+        },
+        "lastKnownRevision": {
+          "identity": "c511df975b8821d69003084e6ea3b1f70ce18afb872e54478bd9c6b78928ecc9",
+          "publisherUpdatedAt": "2026-08-01T00:00:00Z",
+          "kind": "catalogue_revision",
+          "etag": null,
+          "observedAt": "2026-09-09T00:00:00Z"
+        },
+        "comparison": "unknown",
+        "priorStateInvalid": false,
+        "episode": 1,
+        "conditionId": "01dbf0bdbab14f08e9445f9ce3081310130c92bde112b497f4d21817dfdd3d84",
+        "pendingNotices": [],
+        "lastAcknowledgedAt": null
+      }
+    }
+  ],
+  "bounds": {
+    "maxRequests": 24,
+    "maxSeconds": 300,
+    "maxBytesPerResponse": 262144,
+    "requestSeconds": 10,
+    "perHostIntervalSeconds": 13
+  },
+  "finishedAt": "2026-09-09T00:00:00+00:00",
+  "elapsedSeconds": 0.014999999999417923,
+  "transport": {
+    "requests": 1,
+    "bodyBytes": 0,
+    "responses": []
+  },
+  "pendingNotices": [],
+  "counts": {
+    "sources": 1,
+    "attempted": 0,
+    "outcomes": {
+      "deferred": 1
+    }
+  },
+  "checkCompleted": false,
+  "integrity": {
+    "status": "ok",
+    "before": {
+      "pipeline/config/sources.yaml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "raw/manifest.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "after": {
+      "pipeline/config/sources.yaml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "raw/manifest.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  },
+  "persistence": {
+    "status": "verified",
+    "stateSha256": "6f5f2de9791b4e4647ee310d6d21af8c3399f8961207b24b44a7c447f002ecbd"
+  },
+  "exitCode": 1,
+  "runStatus": "attention_required"
+}

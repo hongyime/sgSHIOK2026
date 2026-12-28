@@ -1,0 +1,130 @@
+{
+  "fallback_reason_counts": {
+    "dominant_unrouted_bus_endpoint_and_access_connectors": 9,
+    "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 46,
+    "multiple_implausible_graph_routes_to_datamall_bus_stops_within_direct_radius": 6,
+    "none": 39
+  },
+  "generated_at": "2026-10-10T09:09:11.091503+00:00",
+  "network": "processed\\network_island.parquet",
+  "new_best_direct_bus_fallback_count": 0,
+  "new_best_type_counts": {
+    "bus_stop": 100
+  },
+  "new_bus_direct_bus_fallback_count": 0,
+  "postal_universe": "processed\\postal_universe_candidate_full_registered_geocoded.parquet",
+  "route_source_profile_summary": {
+    "new_best_shortest": {
+      "confidence_m": {
+        "inferred": 568.4,
+        "inferred_endpoint_snap": 4925.2,
+        "inferred_existing_pedestrian_edge": 88.1,
+        "inferred_existing_pedestrian_edge_point_proxy": 197.6,
+        "inferred_hdb_point_cluster": 164.9,
+        "osm_tag": 985.8,
+        "source_polygon_match": 190.5,
+        "unknown": 9385.2
+      },
+      "covered_m": 2195.3,
+      "exposed_m": 14310.7,
+      "flag_row_counts": {
+        "bridge_underpass_m": 1,
+        "inferred_hdb_m": 19,
+        "official_lta_shelter_m": 3,
+        "osm_shelter_m": 17
+      },
+      "profiled_rows": 100,
+      "source_layer_m": {
+        "bus_stop_access_connector": 1092.1,
+        "covered_linkway": 161.2,
+        "destination_graph_snap_connector": 928.5,
+        "inferred_hdb_point_cluster": 164.9,
+        "inferred_hdb_point_footway": 197.6,
+        "inferred_hdb_precinct": 406.6,
+        "inferred_hdb_precinct_footway": 88.1,
+        "inferred_hdb_void_deck": 161.8,
+        "origin_graph_snap_connector": 2904.0,
+        "osm_explicit_shelter": 8.3,
+        "osm_native_covered": 985.8,
+        "overhead_bridge_underpass": 21.0,
+        "unknown": 9385.2
+      },
+      "synth_class_m": {
+        "BUS_STOP_ACCESS_CONNECTOR": 1092.1,
+        "DESTINATION_GRAPH_SNAP_CONNECTOR": 928.5,
+        "INFERRED_HDB_POINT_CLUSTER_CONNECTOR": 164.9,
+        "INFERRED_HDB_PRECINCT_CONNECTOR": 406.6,
+        "INFERRED_HDB_VOID_DECK": 91.1,
+        "INFERRED_HDB_VOID_DECK_ANCHOR": 70.7,
+        "ORIGIN_GRAPH_SNAP_CONNECTOR": 2904.0,
+        "none": 10846.9
+      },
+      "total_m": 16505.1
+    },
+    "new_bus_shortest": {
+      "confidence_m": {
+        "inferred": 568.4,
+        "inferred_endpoint_snap": 4925.2,
+        "inferred_existing_pedestrian_edge": 88.1,
+        "inferred_existing_pedestrian_edge_point_proxy": 197.6,
+        "inferred_hdb_point_cluster": 164.9,
+        "osm_tag": 985.8,
+        "source_polygon_match": 190.5,
+        "unknown": 9385.2
+      },
+      "covered_m": 2195.3,
+      "exposed_m": 14310.7,
+      "flag_row_counts": {
+        "bridge_underpass_m": 1,
+        "inferred_hdb_m": 19,
+        "official_lta_shelter_m": 3,
+        "osm_shelter_m": 17
+      },
+      "profiled_rows": 100,
+      "source_layer_m": {
+        "bus_stop_access_connector": 1092.1,
+        "covered_linkway": 161.2,
+        "destination_graph_snap_connector": 928.5,
+        "inferred_hdb_point_cluster": 164.9,
+        "inferred_hdb_point_footway": 197.6,
+        "inferred_hdb_precinct": 406.6,
+        "inferred_hdb_precinct_footway": 88.1,
+        "inferred_hdb_void_deck": 161.8,
+        "origin_graph_snap_connector": 2904.0,
+        "osm_explicit_shelter": 8.3,
+        "osm_native_covered": 985.8,
+        "overhead_bridge_underpass": 21.0,
+        "unknown": 9385.2
+      },
+      "synth_class_m": {
+        "BUS_STOP_ACCESS_CONNECTOR": 1092.1,
+        "DESTINATION_GRAPH_SNAP_CONNECTOR": 928.5,
+        "INFERRED_HDB_POINT_CLUSTER_CONNECTOR": 164.9,
+        "INFERRED_HDB_PRECINCT_CONNECTOR": 406.6,
+        "INFERRED_HDB_VOID_DECK": 91.1,
+        "INFERRED_HDB_VOID_DECK_ANCHOR": 70.7,
+        "ORIGIN_GRAPH_SNAP_CONNECTOR": 2904.0,
+        "none": 10846.9
+      },
+      "total_m": 16505.1
+    }
+  },
+  "sample_size": 100,
+  "selection": {
+    "direction": "any",
+    "include_route_source_profile": true,
+    "limit": 100,
+    "min_abs_pct_delta": 25.0,
+    "min_onemap_walk_m_for_pct_rank": 0.0,
+    "node_type": "bus_stop",
+    "scored_postals": 100,
+    "selected_postals": 100
+  },
+  "source_report": "qa\\revamp-r1\\post-rescore-20261001\\onemap_validation_gate_rows_bus_replay_input_20261010.json",
+  "untrusted_bus_route_reason_counts": {
+    "dominant_unrouted_bus_endpoint_and_access_connectors": 13,
+    "dominant_unrouted_bus_endpoint_snap": 1,
+    "large_unrouted_bus_stop_access_connector": 2,
+    "low_trust_bus_stop_road_centerline_route": 11
+  }
+}

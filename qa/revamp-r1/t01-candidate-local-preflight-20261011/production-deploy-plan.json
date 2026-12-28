@@ -1,0 +1,88 @@
+{
+  "receipt": "C:\\sgSHIOK2026\\tmp\\source_archive_phase4_gzip_20261011\\source-archive.json",
+  "receiptSha256": "ff2c787371db2206e3cfdbbc7d255bda17bb36f897aa1b24123646069b2daf3b",
+  "artifactDirectory": "C:\\sgSHIOK2026\\tmp\\source_archive_phase4_gzip_20261011",
+  "parts": [
+    {
+      "file": ".vercel/source.tgz.part1",
+      "mode": 438,
+      "sha": "3fa44e527d3701c524a62eb3375d25b11fb86e19",
+      "sha256": "ddd5eec57d42759707a1aa78a8fce53afd3a93e53424d78ce95c60c9b7a34a1f",
+      "size": 104857600
+    },
+    {
+      "file": ".vercel/source.tgz.part2",
+      "mode": 438,
+      "sha": "22dc2b68baa0bbc90ee100aec32e9a4a0afd7f57",
+      "sha256": "e6a2658a04d4ea55c2ce3e7eb1b12244f0ebb5c74a44362eca3c3bea8c398506",
+      "size": 104857600
+    },
+    {
+      "file": ".vercel/source.tgz.part3",
+      "mode": 438,
+      "sha": "099bfcc0347ef1f621eb9356d3ffef9f3c0f4f20",
+      "sha256": "5d2517abb2c3a84690fea37e291062750c360fff6be527f0ce6b65c95f0565a9",
+      "size": 36812553
+    }
+  ],
+  "compressedBytes": 246527753,
+  "target": "production",
+  "teamId": "team_ARK7HKobyCMp0PCArQTLxbz6",
+  "request": {
+    "name": "sgshiok",
+    "project": "prj_y6GIQUdEyXXmtg3UTWkcJECKHdEE",
+    "files": [
+      {
+        "file": ".vercel/source.tgz.part1",
+        "sha": "3fa44e527d3701c524a62eb3375d25b11fb86e19",
+        "size": 104857600,
+        "mode": 438
+      },
+      {
+        "file": ".vercel/source.tgz.part2",
+        "sha": "22dc2b68baa0bbc90ee100aec32e9a4a0afd7f57",
+        "size": 104857600,
+        "mode": 438
+      },
+      {
+        "file": ".vercel/source.tgz.part3",
+        "sha": "099bfcc0347ef1f621eb9356d3ffef9f3c0f4f20",
+        "size": 36812553,
+        "mode": 438
+      }
+    ],
+    "projectSettings": {
+      "rootDirectory": "web",
+      "framework": "nextjs",
+      "nodeVersion": "24.x",
+      "buildCommand": "node scripts/build-next-release.mjs build",
+      "installCommand": "npm ci --ignore-scripts --no-audit --no-fund",
+      "outputDirectory": null
+    },
+    "env": {
+      "SHIOK_DATA_BUNDLE": "generated_20261010_full_rescore_phase4_merged",
+      "NEXT_PUBLIC_DATA_BASE": "/data/generated_20261010_full_rescore_phase4_merged/",
+      "NEXT_PUBLIC_LAMP_OVERLAY_BASE": "/data/lamp_posts_v1/",
+      "SHIOK_REPORTS_ENABLED": "false",
+      "SHIOK_MODERATION_ENABLED": "false",
+      "NODE_OPTIONS": ""
+    },
+    "build": {
+      "env": {
+        "SHIOK_DATA_BUNDLE": "generated_20261010_full_rescore_phase4_merged",
+        "NEXT_PUBLIC_DATA_BASE": "/data/generated_20261010_full_rescore_phase4_merged/",
+        "NEXT_PUBLIC_LAMP_OVERLAY_BASE": "/data/lamp_posts_v1/",
+        "SHIOK_REPORTS_ENABLED": "false",
+        "SHIOK_MODERATION_ENABLED": "false",
+        "NODE_OPTIONS": ""
+      }
+    },
+    "meta": {
+      "sourceArchiveSha256": "ff2c787371db2206e3cfdbbc7d255bda17bb36f897aa1b24123646069b2daf3b",
+      "sourceRevision": "b465e79fb9c94f715bc0b1eaba9ef4892ab032d1"
+    },
+    "target": "production",
+    "autoAssignCustomDomains": false
+  },
+  "requestSha256": "2ec7160ea43fc6a4ed3131e86a6e51c81d2526cb29493a03848ce3220dd3ef28"
+}

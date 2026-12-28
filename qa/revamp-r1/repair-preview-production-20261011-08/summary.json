@@ -1,0 +1,691 @@
+{
+  "phase": "preview-production-20261011-08",
+  "startedAt": "2026-10-10T21:49:48.477Z",
+  "url": "https://sgshiok.vercel.app/",
+  "captures": [
+    {
+      "name": "empty-desktop",
+      "time": 2166.9000000059605,
+      "width": 1440,
+      "height": 950,
+      "counts": {
+        "shiokest-route-line": 0,
+        "shortest-route-line": 0
+      },
+      "debug": {
+        "routeKey": "1:shiokest:",
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "mode": "shiokest",
+        "routeCount": 0,
+        "sourceFeatureCounts": {
+          "shortest": 0,
+          "shiokest": 0,
+          "exposure": 0,
+          "transit": 0,
+          "activeGap": 0,
+          "lamp": 0
+        },
+        "lampStatus": "off",
+        "summary": "Singapore shelter-map view with 0 MRT or LRT stations, 0 exits, and 0 bus stops."
+      },
+      "url": "https://sgshiok.vercel.app/",
+      "camera": {
+        "center": {
+          "lng": 103.851959,
+          "lat": 1.29027
+        },
+        "zoom": 11.6,
+        "padding": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "moving": false,
+        "loaded": false,
+        "sourceCount": 0,
+        "sample": []
+      },
+      "identity": {
+        "x": 12,
+        "y": 12,
+        "width": 300,
+        "height": 32,
+        "bottom": 44,
+        "right": 312
+      },
+      "search": {
+        "x": 12,
+        "y": 52,
+        "width": 300,
+        "height": 44,
+        "bottom": 96,
+        "right": 312
+      },
+      "panel": null,
+      "metrics": [],
+      "attribution": {
+        "x": 1164,
+        "y": 922,
+        "width": 268,
+        "height": 24,
+        "bottom": 946,
+        "right": 1432
+      },
+      "status": "initializing",
+      "overflow": false,
+      "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\nSingapore shelter-map view with 0 MRT or LRT stations, 0 exits, and 0 bus stops.\n\nSHIOK.\n\nMap loading",
+      "screenshotEnd": {
+        "time": 3042.5,
+        "width": 1440,
+        "height": 950,
+        "key": "1:shiokest:",
+        "center": {
+          "lng": 103.851959,
+          "lat": 1.29027
+        },
+        "zoom": 11.6,
+        "count": 0
+      },
+      "sameCaptureState": true
+    },
+    {
+      "name": "loaded-390x667",
+      "time": 7679.800000011921,
+      "width": 390,
+      "height": 667,
+      "counts": {
+        "shiokest-route-line": 4,
+        "shortest-route-line": 0
+      },
+      "debug": {
+        "routeKey": "3:shiokest:primary",
+        "padding": {
+          "top": 379.6875,
+          "right": 12,
+          "bottom": 40,
+          "left": 12
+        },
+        "mode": "shiokest",
+        "routeCount": 1,
+        "sourceFeatureCounts": {
+          "shortest": 0,
+          "shiokest": 4,
+          "exposure": 3,
+          "transit": 1,
+          "activeGap": 0,
+          "lamp": 794
+        },
+        "lampStatus": "loaded",
+        "summary": "Shelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 mapped exposed sections, and 7 MRT or LRT stations, 34 exits, and 27 bus stops. 794 lamp-post points in view."
+      },
+      "url": "https://sgshiok.vercel.app/?postal=018956&transit=bus",
+      "camera": {
+        "center": {
+          "lng": 103.86003,
+          "lat": 1.284101919023044
+        },
+        "zoom": 16.6,
+        "padding": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "moving": false,
+        "loaded": true,
+        "sourceCount": 8,
+        "sample": [
+          {
+            "properties": {
+              "kind": "sheltered",
+              "is_covered": 0,
+              "len_m": 16.3,
+              "segment_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR",
+              "confidence": "inferred_endpoint_snap",
+              "source_summary": "exposed:1",
+              "route_id": "primary",
+              "route_label": "Postal 018956",
+              "color": "#008f86",
+              "render_key": "3:shiokest:primary"
+            },
+            "projected": [
+              {
+                "x": 195.0140921284353,
+                "y": 540.1027925139603
+              },
+              {
+                "x": 179.4779973218347,
+                "y": 525.9876819860333
+              }
+            ]
+          }
+        ]
+      },
+      "identity": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 36.6875,
+        "bottom": 46.6875,
+        "right": 310
+      },
+      "search": {
+        "x": 10,
+        "y": 54.6875,
+        "width": 300,
+        "height": 44,
+        "bottom": 98.6875,
+        "right": 310
+      },
+      "panel": {
+        "x": 10,
+        "y": 106.6875,
+        "width": 300,
+        "height": 261,
+        "bottom": 367.6875,
+        "right": 310
+      },
+      "metrics": [
+        {
+          "text": "81 m\nWalk distance",
+          "bottom": 244.6875
+        },
+        {
+          "text": "55%\nCovered",
+          "bottom": 244.6875
+        },
+        {
+          "text": "37 m\nUncovered",
+          "bottom": 244.6875
+        },
+        {
+          "text": "20 m\nLongest gap",
+          "bottom": 244.6875
+        }
+      ],
+      "attribution": {
+        "x": 114,
+        "y": 639,
+        "width": 268,
+        "height": 24,
+        "bottom": 663,
+        "right": 382
+      },
+      "status": "ready",
+      "overflow": false,
+      "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\n794 lamp-post points in view.\n\nShelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 mapped exposed sections, and 7 MRT or LRT stations, 34 exits, and 27 bus stops. 794 lamp-post points in view.\n\nSHIOK.\n\nMap ready\n\nPostal 018956\n\nWalk to bus stop\nBayfront Stn Exit B/MBS\n\n81 m\nWalk distance\n55%\nCovered\n37 m\nUncovered\n20 m\nLongest gap\nMRT/LRT exits\nBus stops\nWalk details",
+      "screenshotEnd": {
+        "time": 8302.90000000596,
+        "width": 390,
+        "height": 667,
+        "key": "3:shiokest:primary",
+        "center": {
+          "lng": 103.86003,
+          "lat": 1.284101919023044
+        },
+        "zoom": 16.6,
+        "count": 4
+      },
+      "sameCaptureState": true
+    },
+    {
+      "name": "preview-failed",
+      "time": 36104.20000000298,
+      "width": 1440,
+      "height": 950,
+      "counts": {
+        "shiokest-route-line": 4,
+        "shortest-route-line": 0
+      },
+      "debug": {
+        "routeKey": "5:shiokest:primary",
+        "padding": {
+          "top": 12,
+          "right": 12,
+          "bottom": 40,
+          "left": 324
+        },
+        "mode": "shiokest",
+        "routeCount": 1,
+        "sourceFeatureCounts": {
+          "shortest": 0,
+          "shiokest": 4,
+          "exposure": 3,
+          "transit": 1,
+          "activeGap": 0,
+          "lamp": 1180
+        },
+        "lampStatus": "loaded",
+        "summary": "Shelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 mapped exposed sections, and 7 MRT or LRT stations, 34 exits, and 27 bus stops. 1180 lamp-post points in view."
+      },
+      "url": "https://sgshiok.vercel.app/?postal=018956&transit=bus&stop=bus%3A03501",
+      "camera": {
+        "center": {
+          "lng": 103.85892577084377,
+          "lat": 1.2828009273631125
+        },
+        "zoom": 16.6,
+        "padding": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "moving": false,
+        "loaded": true,
+        "sourceCount": 8,
+        "sample": [
+          {
+            "properties": {
+              "kind": "sheltered",
+              "is_covered": 0,
+              "len_m": 16.3,
+              "segment_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR",
+              "confidence": "inferred_endpoint_snap",
+              "source_summary": "exposed:1",
+              "route_id": "primary",
+              "route_label": "Postal 018956",
+              "color": "#008f86",
+              "render_key": "5:shiokest:primary"
+            },
+            "projected": [
+              {
+                "x": 876.0140921341746,
+                "y": 497.7590425136633
+              },
+              {
+                "x": 860.4779973240902,
+                "y": 483.6439319811369
+              }
+            ]
+          }
+        ]
+      },
+      "identity": {
+        "x": 12,
+        "y": 12,
+        "width": 300,
+        "height": 32,
+        "bottom": 44,
+        "right": 312
+      },
+      "search": {
+        "x": 12,
+        "y": 52,
+        "width": 300,
+        "height": 44,
+        "bottom": 96,
+        "right": 312
+      },
+      "panel": {
+        "x": 12,
+        "y": 221.09375,
+        "width": 300,
+        "height": 355,
+        "bottom": 576.09375,
+        "right": 312
+      },
+      "metrics": [
+        {
+          "text": "81 m\nWalk distance",
+          "bottom": 387.09375
+        },
+        {
+          "text": "55%\nCovered",
+          "bottom": 387.09375
+        },
+        {
+          "text": "37 m\nUncovered",
+          "bottom": 447.09375
+        },
+        {
+          "text": "20 m\nLongest gap",
+          "bottom": 447.09375
+        }
+      ],
+      "attribution": {
+        "x": 1164,
+        "y": 922,
+        "width": 268,
+        "height": 24,
+        "bottom": 946,
+        "right": 1432
+      },
+      "status": "ready",
+      "overflow": false,
+      "text": "Marina Bay Sands Theatre\nBus stop / Stop 03501\n×\n \nOneMap\n © contributors | \nSingapore Land Authority\n\n1180 lamp-post points in view.\n\nShelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 mapped exposed sections, and 7 MRT or LRT stations, 34 exits, and 27 bus stops. 1180 lamp-post points in view.\n\nSHIOK.\n\nMap ready\n\nOnline preview unavailable. Your saved walk is still shown.\nRetry preview\nBack to saved walk\n\nPostal 018956\n\nWalk to bus stop\nBayfront Stn Exit B/MBS\n\n81 m\nWalk distance\n55%\nCovered\n37 m\nUncovered\n20 m\nLongest gap\nMRT/LRT exits\nBus stops\nWalk details",
+      "screenshotEnd": {
+        "time": 36725.5,
+        "width": 1440,
+        "height": 950,
+        "key": "5:shiokest:primary",
+        "center": {
+          "lng": 103.85892577084377,
+          "lat": 1.2828009273631125
+        },
+        "zoom": 16.6,
+        "count": 4
+      },
+      "sameCaptureState": true
+    },
+    {
+      "name": "geometry-delayed",
+      "time": 1572.2999999970198,
+      "width": 1440,
+      "height": 950,
+      "counts": {
+        "shiokest-route-line": 0,
+        "shortest-route-line": 0
+      },
+      "debug": {
+        "routeKey": "3:shiokest:",
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "mode": "shiokest",
+        "routeCount": 0,
+        "sourceFeatureCounts": {
+          "shortest": 0,
+          "shiokest": 0,
+          "exposure": 0,
+          "transit": 0,
+          "activeGap": 0,
+          "lamp": 0
+        },
+        "lampStatus": "off",
+        "summary": "Singapore shelter-map view with 0 MRT or LRT stations, 0 exits, and 0 bus stops."
+      },
+      "url": "https://sgshiok.vercel.app/?postal=018956",
+      "camera": {
+        "center": {
+          "lng": 103.851959,
+          "lat": 1.29027
+        },
+        "zoom": 11.6,
+        "padding": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "moving": false,
+        "loaded": false,
+        "sourceCount": 0,
+        "sample": []
+      },
+      "identity": {
+        "x": 12,
+        "y": 12,
+        "width": 300,
+        "height": 32,
+        "bottom": 44,
+        "right": 312
+      },
+      "search": {
+        "x": 12,
+        "y": 52,
+        "width": 300,
+        "height": 44,
+        "bottom": 96,
+        "right": 312
+      },
+      "panel": {
+        "x": 12,
+        "y": 104,
+        "width": 300,
+        "height": 355,
+        "bottom": 459,
+        "right": 312
+      },
+      "metrics": [
+        {
+          "text": "81 m\nWalk distance",
+          "bottom": 270
+        },
+        {
+          "text": "55%\nCovered",
+          "bottom": 270
+        },
+        {
+          "text": "37 m\nUncovered",
+          "bottom": 330
+        },
+        {
+          "text": "20 m\nLongest gap",
+          "bottom": 330
+        }
+      ],
+      "attribution": {
+        "x": 1164,
+        "y": 922,
+        "width": 268,
+        "height": 24,
+        "bottom": 946,
+        "right": 1432
+      },
+      "status": "initializing",
+      "overflow": false,
+      "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\nSingapore shelter-map view with 0 MRT or LRT stations, 0 exits, and 0 bus stops.\n\nSHIOK.\n\nMap loading\n\nPostal 018956\n\nWalk to bus stop\nBayfront Stn Exit B/MBS\n\n81 m\nWalk distance\n55%\nCovered\n37 m\nUncovered\n20 m\nLongest gap\nMRT/LRT exits\nBus stops\nWalk details",
+      "screenshotEnd": {
+        "time": 2569.2000000029802,
+        "width": 1440,
+        "height": 950,
+        "key": "3:shiokest:",
+        "center": {
+          "lng": 103.851959,
+          "lat": 1.29027
+        },
+        "zoom": 11.6,
+        "count": 0
+      },
+      "sameCaptureState": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "M01/M02/M13/M15 390x667",
+      "ok": true,
+      "detail": {
+        "shiokest-route-line": 4,
+        "shortest-route-line": 0
+      }
+    },
+    {
+      "name": "M04 non-tile errors are not suppressed",
+      "ok": true
+    },
+    {
+      "name": "W12 failed stop preview preserves published evidence",
+      "ok": true
+    },
+    {
+      "name": "S06 valid shared stop restored",
+      "ok": true
+    },
+    {
+      "name": "W12 preview request held",
+      "ok": true
+    },
+    {
+      "name": "W10/W12 stale preview failure after B success",
+      "ok": true,
+      "detail": {
+        "chosenStop": {
+          "x": 958.0522512924462,
+          "y": 163.54353959468372,
+          "id": "bus:03501",
+          "kind": "bus_stop"
+        }
+      }
+    },
+    {
+      "name": "M06 delayed geometry publishes text independently",
+      "ok": false
+    },
+    {
+      "name": "M06 delayed geometry eventually renders",
+      "ok": true
+    },
+    {
+      "name": "S04 unavailable postal",
+      "ok": false
+    },
+    {
+      "name": "S07 malformed URL safe",
+      "ok": true
+    },
+    {
+      "name": "S02 paste bounded to six digits",
+      "ok": true
+    },
+    {
+      "name": "S02 numeric input",
+      "ok": true
+    },
+    {
+      "name": "S03 accessible validation",
+      "ok": true
+    },
+    {
+      "name": "S08 keyboard reaches search button",
+      "ok": true
+    },
+    {
+      "name": "S02 no address API search",
+      "ok": true
+    },
+    {
+      "name": "S01/S08 keyboard search retains leading zero",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "resourceErrors": [
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "url": "https://sgshiok.vercel.app/api/onemap-route?startLat=1.282640&startLng=103.860030&endLat=1.285005&endLng=103.860611"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "url": "https://sgshiok.vercel.app/api/onemap-route?startLat=1.282640&startLng=103.860030&endLat=1.285005&endLng=103.860611"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/MUSEUM.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/geom/h3/896520d9533ffff.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/NEWTON_PART_002.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/ORCHARD.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d951fffff.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "url": "https://sgshiok.vercel.app/api/onemap-route?startLat=1.282640&startLng=103.860030&endLat=1.285005&endLng=103.860611"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/BISHAN_PART_001.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/UNKNOWN.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/transit/pois.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz"
+    }
+  ],
+  "startupLastError": "fetch failed",
+  "serviceWorker": "bypassed for deterministic network failure and HTTP cache measurement",
+  "cancelledInterceptions": 3
+}

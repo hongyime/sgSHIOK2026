@@ -1,0 +1,1793 @@
+[
+  {
+    "candidates": {
+      "bus:23249": {
+        "exposure_gaps": [],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "partial_unrouted",
+              "geom": "_b_GumxwRbGcM",
+              "is_covered": false,
+              "len_m": 289.5,
+              "part_index": 0,
+              "source_class": "direct_unrouted_bus",
+              "source_layer": "direct_bus_fallback",
+              "source_summary": "direct_unrouted_bus:1",
+              "synth_class": "unrouted_straight_line"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "partial_unrouted",
+              "geom": "_b_GumxwRbGcM",
+              "is_covered": false,
+              "len_m": 289.5,
+              "part_index": 0,
+              "source_class": "direct_unrouted_bus",
+              "source_layer": "direct_bus_fallback",
+              "source_summary": "direct_unrouted_bus:1",
+              "synth_class": "unrouted_straight_line"
+            }
+          ]
+        },
+        "sheltered": "_b_GumxwRbGcM",
+        "shortest": "_b_GumxwRbGcM"
+      },
+      "bus:23341": {
+        "exposure_gaps": [],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "partial_unrouted",
+              "geom": "_b_GumxwRB_G",
+              "is_covered": false,
+              "len_m": 142.2,
+              "part_index": 0,
+              "source_class": "direct_unrouted_bus",
+              "source_layer": "direct_bus_fallback",
+              "source_summary": "direct_unrouted_bus:1",
+              "synth_class": "unrouted_straight_line"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "partial_unrouted",
+              "geom": "_b_GumxwRB_G",
+              "is_covered": false,
+              "len_m": 142.2,
+              "part_index": 0,
+              "source_class": "direct_unrouted_bus",
+              "source_layer": "direct_bus_fallback",
+              "source_summary": "direct_unrouted_bus:1",
+              "synth_class": "unrouted_straight_line"
+            }
+          ]
+        },
+        "sheltered": "_b_GumxwRB_G",
+        "shortest": "_b_GumxwRB_G"
+      },
+      "bus:23349": {
+        "exposure_gaps": [],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "partial_unrouted",
+              "geom": "_b_GumxwRtAiH",
+              "is_covered": false,
+              "len_m": 172.1,
+              "part_index": 0,
+              "source_class": "direct_unrouted_bus",
+              "source_layer": "direct_bus_fallback",
+              "source_summary": "direct_unrouted_bus:1",
+              "synth_class": "unrouted_straight_line"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "partial_unrouted",
+              "geom": "_b_GumxwRtAiH",
+              "is_covered": false,
+              "len_m": 172.1,
+              "part_index": 0,
+              "source_class": "direct_unrouted_bus",
+              "source_layer": "direct_bus_fallback",
+              "source_summary": "direct_unrouted_bus:1",
+              "synth_class": "unrouted_straight_line"
+            }
+          ]
+        },
+        "sheltered": "_b_GumxwRtAiH",
+        "shortest": "_b_GumxwRtAiH"
+      },
+      "bus:23441": {
+        "exposure_gaps": [
+          {
+            "geom": "wd_GakxwRWkIe@?",
+            "label": "exposed gap",
+            "len_m": 207.6,
+            "part_index": 0
+          },
+          {
+            "geom": "_b_GumxwRwArA",
+            "label": "exposed gap",
+            "len_m": 67.1,
+            "part_index": 1
+          },
+          {
+            "geom": "}m_G{uxwRLQ",
+            "label": "exposed gap",
+            "len_m": 12.4
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "_b_GumxwRwArA",
+              "is_covered": false,
+              "len_m": 67.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "wd_GakxwRWkIe@?",
+              "is_covered": false,
+              "len_m": 207.5,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:2"
+            },
+            {
+              "confidence": "source_polygon_match",
+              "geom": "uf_GmuxwRmBA?A",
+              "is_covered": true,
+              "len_m": 61.8,
+              "part_index": 0,
+              "source_class": "osm_covered",
+              "source_layer": "osm_explicit_shelter",
+              "source_summary": "osm_covered:2"
+            },
+            {
+              "confidence": "osm_tag",
+              "geom": "cj_GquxwR?Cg@A?BqAG",
+              "is_covered": true,
+              "len_m": 71.5,
+              "part_index": 0,
+              "source_class": "osm_covered",
+              "source_layer": "osm_native_covered",
+              "source_summary": "osm_covered:4"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "}m_G{uxwRLQ",
+              "is_covered": false,
+              "len_m": 12.4,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "_b_GumxwRwArA",
+              "is_covered": false,
+              "len_m": 67.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "wd_GakxwRWkIe@?",
+              "is_covered": false,
+              "len_m": 207.5,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:2"
+            },
+            {
+              "confidence": "source_polygon_match",
+              "geom": "uf_GmuxwRmBA?A",
+              "is_covered": true,
+              "len_m": 61.8,
+              "part_index": 0,
+              "source_class": "osm_covered",
+              "source_layer": "osm_explicit_shelter",
+              "source_summary": "osm_covered:2"
+            },
+            {
+              "confidence": "osm_tag",
+              "geom": "cj_GquxwR?Cg@A?BqAG",
+              "is_covered": true,
+              "len_m": 71.5,
+              "part_index": 0,
+              "source_class": "osm_covered",
+              "source_layer": "osm_native_covered",
+              "source_summary": "osm_covered:4"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "}m_G{uxwRLQ",
+              "is_covered": false,
+              "len_m": 12.4,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "wd_GakxwRWkIe@?mBA?A?Cg@A?BqAG|JdGwArAeHyILQ",
+        "sheltered_parts": [
+          "wd_GakxwRWkIe@?mBA?A?Cg@A?BqAG",
+          "_b_GumxwRwArA",
+          "}m_G{uxwRLQ"
+        ],
+        "shortest": "wd_GakxwRWkIe@?mBA?A?Cg@A?BqAG|JdGwArAeHyILQ",
+        "shortest_parts": [
+          "wd_GakxwRWkIe@?mBA?A?Cg@A?BqAG",
+          "_b_GumxwRwArA",
+          "}m_G{uxwRLQ"
+        ]
+      },
+      "bus:23449": {
+        "exposure_gaps": [
+          {
+            "geom": "wd_GakxwRWkIe@?",
+            "label": "exposed gap",
+            "len_m": 207.6,
+            "part_index": 0
+          },
+          {
+            "geom": "_b_GumxwRwArA",
+            "label": "exposed gap",
+            "len_m": 67.1,
+            "part_index": 1
+          },
+          {
+            "geom": "il_G_xxwR@R",
+            "label": "exposed gap",
+            "len_m": 11.7
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "_b_GumxwRwArA",
+              "is_covered": false,
+              "len_m": 67.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "wd_GakxwRWkIe@?",
+              "is_covered": false,
+              "len_m": 207.5,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:2"
+            },
+            {
+              "confidence": "source_polygon_match",
+              "geom": "uf_GmuxwRmBA?A",
+              "is_covered": true,
+              "len_m": 61.8,
+              "part_index": 0,
+              "source_class": "osm_covered",
+              "source_layer": "osm_explicit_shelter",
+              "source_summary": "osm_covered:2"
+            },
+            {
+              "confidence": "osm_tag",
+              "geom": "cj_GquxwR?Cg@A?B",
+              "is_covered": true,
+              "len_m": 25.5,
+              "part_index": 0,
+              "source_class": "osm_covered",
+              "source_layer": "osm_native_covered",
+              "source_summary": "osm_covered:3"
+            },
+            {
+              "confidence": "osm_tag",
+              "geom": "kk_GsuxwRf@?",
+              "is_covered": true,
+              "len_m": 22.1,
+              "part_index": 0,
+              "source_class": "bridge_underpass",
+              "source_layer": "osm_native_covered",
+              "source_summary": "bridge_underpass:1"
+            },
+            {
+              "confidence": "source_polygon_match",
+              "geom": "cj_GsuxwR?A",
+              "is_covered": true,
+              "len_m": 1.3,
+              "part_index": 0,
+              "source_class": "bridge_underpass",
+              "source_layer": "osm_explicit_shelter",
+              "source_summary": "bridge_underpass:1"
+            },
+            {
+              "confidence": "source_polygon_match",
+              "geom": "cj_GuuxwRBaA",
+              "is_covered": true,
+              "len_m": 36.8,
+              "part_index": 0,
+              "source_class": "bridge_underpass",
+              "source_layer": "overhead_bridge_underpass",
+              "source_summary": "bridge_underpass:1"
+            },
+            {
+              "confidence": "source_polygon_match",
+              "geom": "_j_GwwxwR?E",
+              "is_covered": true,
+              "len_m": 3.0,
+              "part_index": 0,
+              "source_class": "bridge_underpass",
+              "source_layer": "osm_explicit_shelter",
+              "source_summary": "bridge_underpass:1"
+            },
+            {
+              "confidence": "osm_tag",
+              "geom": "_j_G}wxwR_@?E?c@A",
+              "is_covered": true,
+              "len_m": 41.1,
+              "part_index": 0,
+              "source_class": "osm_covered",
+              "source_layer": "osm_native_covered",
+              "source_summary": "osm_covered:3"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "il_G_xxwR@R",
+              "is_covered": false,
+              "len_m": 11.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "_b_GumxwRwArA",
+              "is_covered": false,
+              "len_m": 67.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "wd_GakxwRWkIe@?",
+              "is_covered": false,
+              "len_m": 207.5,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:2"
+            },
+            {
+              "confidence": "source_polygon_match",
+              "geom": "uf_GmuxwRmBA?A",
+              "is_covered": true,
+              "len_m": 61.8,
+              "part_index": 0,
+              "source_class": "osm_covered",
+              "source_layer": "osm_explicit_shelter",
+              "source_summary": "osm_covered:2"
+            },
+            {
+              "confidence": "osm_tag",
+              "geom": "cj_GquxwR?Cg@A?B",
+              "is_covered": true,
+              "len_m": 25.5,
+              "part_index": 0,
+              "source_class": "osm_covered",
+              "source_layer": "osm_native_covered",
+              "source_summary": "osm_covered:3"
+            },
+            {
+              "confidence": "osm_tag",
+              "geom": "kk_GsuxwRf@?",
+              "is_covered": true,
+              "len_m": 22.1,
+              "part_index": 0,
+              "source_class": "bridge_underpass",
+              "source_layer": "osm_native_covered",
+              "source_summary": "bridge_underpass:1"
+            },
+            {
+              "confidence": "source_polygon_match",
+              "geom": "cj_GsuxwR?A",
+              "is_covered": true,
+              "len_m": 1.3,
+              "part_index": 0,
+              "source_class": "bridge_underpass",
+              "source_layer": "osm_explicit_shelter",
+              "source_summary": "bridge_underpass:1"
+            },
+            {
+              "confidence": "source_polygon_match",
+              "geom": "cj_GuuxwRBaA",
+              "is_covered": true,
+              "len_m": 36.8,
+              "part_index": 0,
+              "source_class": "bridge_underpass",
+              "source_layer": "overhead_bridge_underpass",
+              "source_summary": "bridge_underpass:1"
+            },
+            {
+              "confidence": "source_polygon_match",
+              "geom": "_j_GwwxwR?E",
+              "is_covered": true,
+              "len_m": 3.0,
+              "part_index": 0,
+              "source_class": "bridge_underpass",
+              "source_layer": "osm_explicit_shelter",
+              "source_summary": "bridge_underpass:1"
+            },
+            {
+              "confidence": "osm_tag",
+              "geom": "_j_G}wxwR_@?E?c@A",
+              "is_covered": true,
+              "len_m": 41.1,
+              "part_index": 0,
+              "source_class": "osm_covered",
+              "source_layer": "osm_native_covered",
+              "source_summary": "osm_covered:3"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "il_G_xxwR@R",
+              "is_covered": false,
+              "len_m": 11.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "wd_GakxwRWkIe@?mBA?A?Cg@A?Bf@??ABaA?E_@?E?c@AhIhIwArAqF}K@R",
+        "sheltered_parts": [
+          "wd_GakxwRWkIe@?mBA?A?Cg@A?Bf@??ABaA?E_@?E?c@A",
+          "_b_GumxwRwArA",
+          "il_G_xxwR@R"
+        ],
+        "shortest": "wd_GakxwRWkIe@?mBA?A?Cg@A?Bf@??ABaA?E_@?E?c@AhIhIwArAqF}K@R",
+        "shortest_parts": [
+          "wd_GakxwRWkIe@?mBA?A?Cg@A?Bf@??ABaA?E_@?E?c@A",
+          "_b_GumxwRwArA",
+          "il_G_xxwR@R"
+        ]
+      }
+    },
+    "exposure_gaps": [],
+    "postal": "627725",
+    "route_options": {
+      "best_transit": {
+        "exposure_gaps": [],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "partial_unrouted",
+              "geom": "_b_GumxwRoFxM",
+              "is_covered": false,
+              "len_m": 295.5,
+              "part_index": 0,
+              "source_class": "direct_unrouted_bus",
+              "source_layer": "direct_bus_fallback",
+              "source_summary": "direct_unrouted_bus:1",
+              "synth_class": "unrouted_straight_line"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "partial_unrouted",
+              "geom": "_b_GumxwRoFxM",
+              "is_covered": false,
+              "len_m": 295.5,
+              "part_index": 0,
+              "source_class": "direct_unrouted_bus",
+              "source_layer": "direct_bus_fallback",
+              "source_summary": "direct_unrouted_bus:1",
+              "synth_class": "unrouted_straight_line"
+            }
+          ]
+        },
+        "sheltered": "_b_GumxwRoFxM",
+        "shortest": "_b_GumxwRoFxM"
+      },
+      "bus": {
+        "exposure_gaps": [],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "partial_unrouted",
+              "geom": "_b_GumxwRoFxM",
+              "is_covered": false,
+              "len_m": 295.5,
+              "part_index": 0,
+              "source_class": "direct_unrouted_bus",
+              "source_layer": "direct_bus_fallback",
+              "source_summary": "direct_unrouted_bus:1",
+              "synth_class": "unrouted_straight_line"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "partial_unrouted",
+              "geom": "_b_GumxwRoFxM",
+              "is_covered": false,
+              "len_m": 295.5,
+              "part_index": 0,
+              "source_class": "direct_unrouted_bus",
+              "source_layer": "direct_bus_fallback",
+              "source_summary": "direct_unrouted_bus:1",
+              "synth_class": "unrouted_straight_line"
+            }
+          ]
+        },
+        "sheltered": "_b_GumxwRoFxM",
+        "shortest": "_b_GumxwRoFxM"
+      }
+    },
+    "route_segments": {
+      "sheltered": [
+        {
+          "confidence": "partial_unrouted",
+          "geom": "_b_GumxwRoFxM",
+          "is_covered": false,
+          "len_m": 295.5,
+          "part_index": 0,
+          "source_class": "direct_unrouted_bus",
+          "source_layer": "direct_bus_fallback",
+          "source_summary": "direct_unrouted_bus:1",
+          "synth_class": "unrouted_straight_line"
+        }
+      ],
+      "shortest": [
+        {
+          "confidence": "partial_unrouted",
+          "geom": "_b_GumxwRoFxM",
+          "is_covered": false,
+          "len_m": 295.5,
+          "part_index": 0,
+          "source_class": "direct_unrouted_bus",
+          "source_layer": "direct_bus_fallback",
+          "source_summary": "direct_unrouted_bus:1",
+          "synth_class": "unrouted_straight_line"
+        }
+      ]
+    },
+    "sheltered": "_b_GumxwRoFxM",
+    "shortest": "_b_GumxwRoFxM"
+  },
+  {
+    "candidates": {
+      "bus:23241": {
+        "exposure_gaps": [
+          {
+            "geom": "iw~FkqxwREsA@GJOMIIGEME[CGI?Y?O}@w@{CGB",
+            "label": "exposed gap",
+            "len_m": 260.2,
+            "part_index": 0
+          },
+          {
+            "geom": "{t~FmrxwRmA`@",
+            "label": "exposed gap",
+            "len_m": 46.7,
+            "part_index": 1
+          },
+          {
+            "geom": "}{~Fq}xwRCG",
+            "label": "exposed gap",
+            "len_m": 5.9,
+            "part_index": 2
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGEME[CGI?Y?O}@w@{CGB",
+              "is_covered": false,
+              "len_m": 260.3,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:13"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "}{~Fq}xwRCG",
+              "is_covered": false,
+              "len_m": 5.9,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGEME[CGI?Y?O}@w@{CGB",
+              "is_covered": false,
+              "len_m": 260.3,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:13"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "}{~Fq}xwRCG",
+              "is_covered": false,
+              "len_m": 5.9,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "iw~FkqxwREsA@GJOMIIGEME[CGI?Y?O}@w@{CGB`FbJmA`@sCeKCG",
+        "sheltered_parts": [
+          "iw~FkqxwREsA@GJOMIIGEME[CGI?Y?O}@w@{CGB",
+          "{t~FmrxwRmA`@",
+          "}{~Fq}xwRCG"
+        ],
+        "shortest": "iw~FkqxwREsA@GJOMIIGEME[CGI?Y?O}@w@{CGB`FbJmA`@sCeKCG",
+        "shortest_parts": [
+          "iw~FkqxwREsA@GJOMIIGEME[CGI?Y?O}@w@{CGB",
+          "{t~FmrxwRmA`@",
+          "}{~Fq}xwRCG"
+        ]
+      },
+      "bus:23249": {
+        "exposure_gaps": [
+          {
+            "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+            "label": "exposed gap",
+            "len_m": 198.3,
+            "part_index": 0
+          },
+          {
+            "geom": "{t~FmrxwRmA`@",
+            "label": "exposed gap",
+            "len_m": 46.7,
+            "part_index": 1
+          },
+          {
+            "geom": "ay~Fg{xwRYQ",
+            "label": "exposed gap",
+            "len_m": 17.1,
+            "part_index": 2
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+              "is_covered": false,
+              "len_m": 198.4,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:15"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "ay~Fg{xwRYQ",
+              "is_covered": false,
+              "len_m": 17.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+              "is_covered": false,
+              "len_m": 198.4,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:15"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "ay~Fg{xwRYQ",
+              "is_covered": false,
+              "len_m": 17.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@EdCxGmA`@w@{HYQ",
+        "sheltered_parts": [
+          "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+          "{t~FmrxwRmA`@",
+          "ay~Fg{xwRYQ"
+        ],
+        "shortest": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@EdCxGmA`@w@{HYQ",
+        "shortest_parts": [
+          "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+          "{t~FmrxwRmA`@",
+          "ay~Fg{xwRYQ"
+        ]
+      },
+      "bus:23341": {
+        "exposure_gaps": [
+          {
+            "geom": "iw~FkqxwREsA@GJOMIIGM@YDG@IFKL_@OMCk@CQ?i@A_AAi@A",
+            "label": "exposed gap",
+            "len_m": 265.8,
+            "part_index": 0
+          },
+          {
+            "geom": "{t~FmrxwRmA`@",
+            "label": "exposed gap",
+            "len_m": 46.7,
+            "part_index": 1
+          },
+          {
+            "geom": "_b_GguxwRBM",
+            "label": "exposed gap",
+            "len_m": 7.6,
+            "part_index": 2
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGM@YDG@IFKL_@OMCk@CQ?i@A_AAi@A",
+              "is_covered": false,
+              "len_m": 266.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:17"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "_b_GguxwRBM",
+              "is_covered": false,
+              "len_m": 7.6,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGM@YDG@IFKL_@OMCk@CQ?i@A_AAi@A",
+              "is_covered": false,
+              "len_m": 266.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:17"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "_b_GguxwRBM",
+              "is_covered": false,
+              "len_m": 7.6,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "iw~FkqxwREsA@GJOMIIGM@YDG@IFKL_@OMCk@CQ?i@A_AAi@AbLxAmA`@uI{BBM",
+        "sheltered_parts": [
+          "iw~FkqxwREsA@GJOMIIGM@YDG@IFKL_@OMCk@CQ?i@A_AAi@A",
+          "{t~FmrxwRmA`@",
+          "_b_GguxwRBM"
+        ],
+        "shortest": "iw~FkqxwREsA@GJOMIIGM@YDG@IFKL_@OMCk@CQ?i@A_AAi@AbLxAmA`@uI{BBM",
+        "shortest_parts": [
+          "iw~FkqxwREsA@GJOMIIGM@YDG@IFKL_@OMCk@CQ?i@A_AAi@A",
+          "{t~FmrxwRmA`@",
+          "_b_GguxwRBM"
+        ]
+      },
+      "bus:23349": {
+        "exposure_gaps": [
+          {
+            "geom": "iw~FkqxwREsA@GJOMIIGEME[K@Y?K?s@AaCC",
+            "label": "exposed gap",
+            "len_m": 230.5,
+            "part_index": 0
+          },
+          {
+            "geom": "{t~FmrxwRmA`@",
+            "label": "exposed gap",
+            "len_m": 46.7,
+            "part_index": 1
+          },
+          {
+            "geom": "m__GwvxwRBG",
+            "label": "exposed gap",
+            "len_m": 5.2,
+            "part_index": 2
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGEME[K@Y?K?s@AaCC",
+              "is_covered": false,
+              "len_m": 231.2,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:12"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "m__GwvxwRBG",
+              "is_covered": false,
+              "len_m": 5.2,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGEME[K@Y?K?s@AaCC",
+              "is_covered": false,
+              "len_m": 231.2,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:12"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "m__GwvxwRBG",
+              "is_covered": false,
+              "len_m": 5.2,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "iw~FkqxwREsA@GJOMIIGEME[K@Y?K?s@AaCCpIhCmA`@cGkDBG",
+        "sheltered_parts": [
+          "iw~FkqxwREsA@GJOMIIGEME[K@Y?K?s@AaCC",
+          "{t~FmrxwRmA`@",
+          "m__GwvxwRBG"
+        ],
+        "shortest": "iw~FkqxwREsA@GJOMIIGEME[K@Y?K?s@AaCCpIhCmA`@cGkDBG",
+        "shortest_parts": [
+          "iw~FkqxwREsA@GJOMIIGEME[K@Y?K?s@AaCC",
+          "{t~FmrxwRmA`@",
+          "m__GwvxwRBG"
+        ]
+      }
+    },
+    "exposure_gaps": [
+      {
+        "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+        "label": "exposed gap near 1.30957, 103.67855",
+        "len_m": 198.3,
+        "part_index": 0
+      },
+      {
+        "geom": "{t~FmrxwRmA`@",
+        "label": "exposed gap near 1.30957, 103.67855",
+        "len_m": 46.7,
+        "part_index": 1
+      },
+      {
+        "geom": "ay~Fg{xwRYQ",
+        "label": "exposed gap near 1.30957, 103.67855",
+        "len_m": 17.1,
+        "part_index": 2
+      }
+    ],
+    "postal": "627727",
+    "route_options": {
+      "best_transit": {
+        "exposure_gaps": [
+          {
+            "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+            "label": "exposed gap near 1.30957, 103.67855",
+            "len_m": 198.3,
+            "part_index": 0
+          },
+          {
+            "geom": "{t~FmrxwRmA`@",
+            "label": "exposed gap near 1.30957, 103.67855",
+            "len_m": 46.7,
+            "part_index": 1
+          },
+          {
+            "geom": "ay~Fg{xwRYQ",
+            "label": "exposed gap near 1.30957, 103.67855",
+            "len_m": 17.1,
+            "part_index": 2
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+              "is_covered": false,
+              "len_m": 198.4,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:15"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "ay~Fg{xwRYQ",
+              "is_covered": false,
+              "len_m": 17.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+              "is_covered": false,
+              "len_m": 198.4,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:15"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "ay~Fg{xwRYQ",
+              "is_covered": false,
+              "len_m": 17.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@EdCxGmA`@w@{HYQ",
+        "sheltered_parts": [
+          "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+          "{t~FmrxwRmA`@",
+          "ay~Fg{xwRYQ"
+        ],
+        "shortest": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@EdCxGmA`@w@{HYQ",
+        "shortest_parts": [
+          "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+          "{t~FmrxwRmA`@",
+          "ay~Fg{xwRYQ"
+        ]
+      },
+      "bus": {
+        "exposure_gaps": [
+          {
+            "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+            "label": "exposed gap near 1.30957, 103.67855",
+            "len_m": 198.3,
+            "part_index": 0
+          },
+          {
+            "geom": "{t~FmrxwRmA`@",
+            "label": "exposed gap near 1.30957, 103.67855",
+            "len_m": 46.7,
+            "part_index": 1
+          },
+          {
+            "geom": "ay~Fg{xwRYQ",
+            "label": "exposed gap near 1.30957, 103.67855",
+            "len_m": 17.1,
+            "part_index": 2
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+              "is_covered": false,
+              "len_m": 198.4,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:15"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "ay~Fg{xwRYQ",
+              "is_covered": false,
+              "len_m": 17.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FmrxwRmA`@",
+              "is_covered": false,
+              "len_m": 46.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+              "is_covered": false,
+              "len_m": 198.4,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:15"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "ay~Fg{xwRYQ",
+              "is_covered": false,
+              "len_m": 17.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@EdCxGmA`@w@{HYQ",
+        "sheltered_parts": [
+          "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+          "{t~FmrxwRmA`@",
+          "ay~Fg{xwRYQ"
+        ],
+        "shortest": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@EdCxGmA`@w@{HYQ",
+        "shortest_parts": [
+          "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+          "{t~FmrxwRmA`@",
+          "ay~Fg{xwRYQ"
+        ]
+      }
+    },
+    "route_segments": {
+      "sheltered": [
+        {
+          "confidence": "inferred_endpoint_snap",
+          "geom": "{t~FmrxwRmA`@",
+          "is_covered": false,
+          "len_m": 46.7,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_layer": "origin_graph_snap_connector",
+          "source_summary": "exposed:1",
+          "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+        },
+        {
+          "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+          "is_covered": false,
+          "len_m": 198.4,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_summary": "exposed:15"
+        },
+        {
+          "confidence": "inferred_endpoint_snap",
+          "geom": "ay~Fg{xwRYQ",
+          "is_covered": false,
+          "len_m": 17.1,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_layer": "destination_graph_snap_connector",
+          "source_summary": "exposed:1",
+          "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+        }
+      ],
+      "shortest": [
+        {
+          "confidence": "inferred_endpoint_snap",
+          "geom": "{t~FmrxwRmA`@",
+          "is_covered": false,
+          "len_m": 46.7,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_layer": "origin_graph_snap_connector",
+          "source_summary": "exposed:1",
+          "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+        },
+        {
+          "geom": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+          "is_covered": false,
+          "len_m": 198.4,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_summary": "exposed:15"
+        },
+        {
+          "confidence": "inferred_endpoint_snap",
+          "geom": "ay~Fg{xwRYQ",
+          "is_covered": false,
+          "len_m": 17.1,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_layer": "destination_graph_snap_connector",
+          "source_summary": "exposed:1",
+          "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+        }
+      ]
+    },
+    "sheltered": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@EdCxGmA`@w@{HYQ",
+    "sheltered_parts": [
+      "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+      "{t~FmrxwRmA`@",
+      "ay~Fg{xwRYQ"
+    ],
+    "shortest": "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@EdCxGmA`@w@{HYQ",
+    "shortest_parts": [
+      "iw~FkqxwREsA@GJOMIIGEME[CGJQBCSUYs@CMFW@E",
+      "{t~FmrxwRmA`@",
+      "ay~Fg{xwRYQ"
+    ]
+  },
+  {
+    "candidates": {
+      "bus:23239": {
+        "exposure_gaps": [
+          {
+            "geom": "yr~Fc~wwRoAC",
+            "label": "exposed gap",
+            "len_m": 44.0,
+            "part_index": 0
+          },
+          {
+            "geom": "iu~Fg~wwRCm@PC?o@",
+            "label": "exposed gap",
+            "len_m": 62.7,
+            "part_index": 1
+          },
+          {
+            "geom": "{t~FiaxwRIJ",
+            "label": "exposed gap",
+            "len_m": 8.9,
+            "part_index": 2
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "yr~Fc~wwRoAC",
+              "is_covered": false,
+              "len_m": 44.0,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iu~Fg~wwRCm@PC?o@",
+              "is_covered": false,
+              "len_m": 62.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:3"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FiaxwRIJ",
+              "is_covered": false,
+              "len_m": 8.9,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "yr~Fc~wwRoAC",
+              "is_covered": false,
+              "len_m": 44.0,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iu~Fg~wwRCm@PC?o@",
+              "is_covered": false,
+              "len_m": 62.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:3"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FiaxwRIJ",
+              "is_covered": false,
+              "len_m": 8.9,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "yr~Fc~wwRoAC??Cm@PC?o@??IJ",
+        "sheltered_parts": [
+          "yr~Fc~wwRoAC",
+          "iu~Fg~wwRCm@PC?o@",
+          "{t~FiaxwRIJ"
+        ],
+        "shortest": "yr~Fc~wwRoAC??Cm@PC?o@??IJ",
+        "shortest_parts": [
+          "yr~Fc~wwRoAC",
+          "iu~Fg~wwRCm@PC?o@",
+          "{t~FiaxwRIJ"
+        ]
+      },
+      "bus:23331": {
+        "exposure_gaps": [
+          {
+            "geom": "yr~Fc~wwRoAC",
+            "label": "exposed gap",
+            "len_m": 44.0,
+            "part_index": 0
+          },
+          {
+            "geom": "iu~Fg~wwRCm@K{AJADACYlBMTAhF]j@C?F",
+            "label": "exposed gap",
+            "len_m": 334.9,
+            "part_index": 1
+          },
+          {
+            "geom": "qh~FydxwRn@E",
+            "label": "exposed gap",
+            "len_m": 26.1,
+            "part_index": 2
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "yr~Fc~wwRoAC",
+              "is_covered": false,
+              "len_m": 44.0,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iu~Fg~wwRCm@K{AJADACYlBMTAhF]j@C?F",
+              "is_covered": false,
+              "len_m": 336.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:10"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "qh~FydxwRn@E",
+              "is_covered": false,
+              "len_m": 26.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "yr~Fc~wwRoAC",
+              "is_covered": false,
+              "len_m": 44.0,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iu~Fg~wwRCm@K{AJADACYlBMTAhF]j@C?F",
+              "is_covered": false,
+              "len_m": 336.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:10"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "qh~FydxwRn@E",
+              "is_covered": false,
+              "len_m": 26.1,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "yr~Fc~wwRoAC??Cm@K{AJADACYlBMTAhF]j@C?F??n@E",
+        "sheltered_parts": [
+          "yr~Fc~wwRoAC",
+          "iu~Fg~wwRCm@K{AJADACYlBMTAhF]j@C?F",
+          "qh~FydxwRn@E"
+        ],
+        "shortest": "yr~Fc~wwRoAC??Cm@K{AJADACYlBMTAhF]j@C?F??n@E",
+        "shortest_parts": [
+          "yr~Fc~wwRoAC",
+          "iu~Fg~wwRCm@K{AJADACYlBMTAhF]j@C?F",
+          "qh~FydxwRn@E"
+        ]
+      }
+    },
+    "exposure_gaps": [
+      {
+        "geom": "yr~Fc~wwRoAC",
+        "label": "exposed gap near 1.30907, 103.67492",
+        "len_m": 44.0,
+        "part_index": 0
+      },
+      {
+        "geom": "iu~Fg~wwRCm@PC?o@",
+        "label": "exposed gap near 1.30907, 103.67492",
+        "len_m": 62.7,
+        "part_index": 1
+      },
+      {
+        "geom": "{t~FiaxwRIJ",
+        "label": "exposed gap near 1.30907, 103.67492",
+        "len_m": 8.9,
+        "part_index": 2
+      }
+    ],
+    "postal": "627793",
+    "route_options": {
+      "best_transit": {
+        "exposure_gaps": [
+          {
+            "geom": "yr~Fc~wwRoAC",
+            "label": "exposed gap near 1.30907, 103.67492",
+            "len_m": 44.0,
+            "part_index": 0
+          },
+          {
+            "geom": "iu~Fg~wwRCm@PC?o@",
+            "label": "exposed gap near 1.30907, 103.67492",
+            "len_m": 62.7,
+            "part_index": 1
+          },
+          {
+            "geom": "{t~FiaxwRIJ",
+            "label": "exposed gap near 1.30907, 103.67492",
+            "len_m": 8.9,
+            "part_index": 2
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "yr~Fc~wwRoAC",
+              "is_covered": false,
+              "len_m": 44.0,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iu~Fg~wwRCm@PC?o@",
+              "is_covered": false,
+              "len_m": 62.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:3"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FiaxwRIJ",
+              "is_covered": false,
+              "len_m": 8.9,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "yr~Fc~wwRoAC",
+              "is_covered": false,
+              "len_m": 44.0,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iu~Fg~wwRCm@PC?o@",
+              "is_covered": false,
+              "len_m": 62.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:3"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FiaxwRIJ",
+              "is_covered": false,
+              "len_m": 8.9,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "yr~Fc~wwRoAC??Cm@PC?o@??IJ",
+        "sheltered_parts": [
+          "yr~Fc~wwRoAC",
+          "iu~Fg~wwRCm@PC?o@",
+          "{t~FiaxwRIJ"
+        ],
+        "shortest": "yr~Fc~wwRoAC??Cm@PC?o@??IJ",
+        "shortest_parts": [
+          "yr~Fc~wwRoAC",
+          "iu~Fg~wwRCm@PC?o@",
+          "{t~FiaxwRIJ"
+        ]
+      },
+      "bus": {
+        "exposure_gaps": [
+          {
+            "geom": "yr~Fc~wwRoAC",
+            "label": "exposed gap near 1.30907, 103.67492",
+            "len_m": 44.0,
+            "part_index": 0
+          },
+          {
+            "geom": "iu~Fg~wwRCm@PC?o@",
+            "label": "exposed gap near 1.30907, 103.67492",
+            "len_m": 62.7,
+            "part_index": 1
+          },
+          {
+            "geom": "{t~FiaxwRIJ",
+            "label": "exposed gap near 1.30907, 103.67492",
+            "len_m": 8.9,
+            "part_index": 2
+          }
+        ],
+        "route_segments": {
+          "sheltered": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "yr~Fc~wwRoAC",
+              "is_covered": false,
+              "len_m": 44.0,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iu~Fg~wwRCm@PC?o@",
+              "is_covered": false,
+              "len_m": 62.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:3"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FiaxwRIJ",
+              "is_covered": false,
+              "len_m": 8.9,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ],
+          "shortest": [
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "yr~Fc~wwRoAC",
+              "is_covered": false,
+              "len_m": 44.0,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+            },
+            {
+              "geom": "iu~Fg~wwRCm@PC?o@",
+              "is_covered": false,
+              "len_m": 62.7,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_summary": "exposed:3"
+            },
+            {
+              "confidence": "inferred_endpoint_snap",
+              "geom": "{t~FiaxwRIJ",
+              "is_covered": false,
+              "len_m": 8.9,
+              "part_index": 0,
+              "source_class": "exposed",
+              "source_layer": "destination_graph_snap_connector",
+              "source_summary": "exposed:1",
+              "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+            }
+          ]
+        },
+        "sheltered": "yr~Fc~wwRoAC??Cm@PC?o@??IJ",
+        "sheltered_parts": [
+          "yr~Fc~wwRoAC",
+          "iu~Fg~wwRCm@PC?o@",
+          "{t~FiaxwRIJ"
+        ],
+        "shortest": "yr~Fc~wwRoAC??Cm@PC?o@??IJ",
+        "shortest_parts": [
+          "yr~Fc~wwRoAC",
+          "iu~Fg~wwRCm@PC?o@",
+          "{t~FiaxwRIJ"
+        ]
+      }
+    },
+    "route_segments": {
+      "sheltered": [
+        {
+          "confidence": "inferred_endpoint_snap",
+          "geom": "yr~Fc~wwRoAC",
+          "is_covered": false,
+          "len_m": 44.0,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_layer": "origin_graph_snap_connector",
+          "source_summary": "exposed:1",
+          "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+        },
+        {
+          "geom": "iu~Fg~wwRCm@PC?o@",
+          "is_covered": false,
+          "len_m": 62.7,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_summary": "exposed:3"
+        },
+        {
+          "confidence": "inferred_endpoint_snap",
+          "geom": "{t~FiaxwRIJ",
+          "is_covered": false,
+          "len_m": 8.9,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_layer": "destination_graph_snap_connector",
+          "source_summary": "exposed:1",
+          "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+        }
+      ],
+      "shortest": [
+        {
+          "confidence": "inferred_endpoint_snap",
+          "geom": "yr~Fc~wwRoAC",
+          "is_covered": false,
+          "len_m": 44.0,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_layer": "origin_graph_snap_connector",
+          "source_summary": "exposed:1",
+          "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR"
+        },
+        {
+          "geom": "iu~Fg~wwRCm@PC?o@",
+          "is_covered": false,
+          "len_m": 62.7,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_summary": "exposed:3"
+        },
+        {
+          "confidence": "inferred_endpoint_snap",
+          "geom": "{t~FiaxwRIJ",
+          "is_covered": false,
+          "len_m": 8.9,
+          "part_index": 0,
+          "source_class": "exposed",
+          "source_layer": "destination_graph_snap_connector",
+          "source_summary": "exposed:1",
+          "synth_class": "DESTINATION_GRAPH_SNAP_CONNECTOR"
+        }
+      ]
+    },
+    "sheltered": "yr~Fc~wwRoAC??Cm@PC?o@??IJ",
+    "sheltered_parts": [
+      "yr~Fc~wwRoAC",
+      "iu~Fg~wwRCm@PC?o@",
+      "{t~FiaxwRIJ"
+    ],
+    "shortest": "yr~Fc~wwRoAC??Cm@PC?o@??IJ",
+    "shortest_parts": [
+      "yr~Fc~wwRoAC",
+      "iu~Fg~wwRCm@PC?o@",
+      "{t~FiaxwRIJ"
+    ]
+  }
+]

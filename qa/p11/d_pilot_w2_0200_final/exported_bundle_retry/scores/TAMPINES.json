@@ -1,0 +1,480 @@
+[
+  {
+    "best_node": {
+      "exit": "76291",
+      "name": "Opp Blk 273",
+      "routed_m": 226.0,
+      "snap_distance_m": 0.8,
+      "station": "Opp Blk 273",
+      "straight_line_m": 160.7,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 160.7,
+        "geometry_ref": "052082_bus:76291",
+        "node_id": "bus:76291",
+        "node_name": "Opp Blk 273",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.683,
+          "detour_pct": 20.7,
+          "shade_ratio": 0.0,
+          "sheltered_m": 272.8,
+          "shortest_m": 226.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 205.4,
+        "geometry_ref": "052082_bus:76301",
+        "node_id": "bus:76301",
+        "node_name": "Blk 283",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.618,
+          "detour_pct": 12.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 279.1,
+          "shortest_m": 249.1
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 275.7,
+        "geometry_ref": "052082_bus:76099",
+        "node_id": "bus:76099",
+        "node_name": "Blk 285",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.645,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 389.8,
+          "shortest_m": 389.8
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 297.1,
+        "geometry_ref": "052082_bus:76329",
+        "node_id": "bus:76329",
+        "node_name": "Blk 125",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.827,
+          "detour_pct": 2.4,
+          "shade_ratio": 0.076,
+          "sheltered_m": 461.5,
+          "shortest_m": 450.7
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 594.3,
+        "geometry_ref": "052082_mrt:21173",
+        "node_id": "mrt:21173",
+        "node_name": "SIMEI MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.783,
+          "detour_pct": 4.9,
+          "shade_ratio": 0.047,
+          "sheltered_m": 1138.2,
+          "shortest_m": 1084.9
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.34784, 103.95223",
+        "len_m": 12.0,
+        "location": {
+          "lat": 1.347836,
+          "lon": 103.952232
+        }
+      },
+      {
+        "label": "exposed gap near 1.34800, 103.95126",
+        "len_m": 50.0,
+        "location": {
+          "lat": 1.347996,
+          "lon": 103.951265
+        }
+      },
+      {
+        "label": "exposed gap near 1.34865, 103.95112",
+        "len_m": 23.7,
+        "location": {
+          "lat": 1.348646,
+          "lon": 103.951122
+        }
+      },
+      {
+        "label": "exposed gap near 1.34883, 103.95120",
+        "len_m": 0.8,
+        "location": {
+          "lat": 1.348831,
+          "lon": 103.951205
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 186.2,
+      "covered_ratio": 0.683,
+      "destination_snap_connector_m": 0.8,
+      "detour_pct": 20.7,
+      "endpoint_snap_connector_m": 12.8,
+      "heat_comfort_m": 186.2,
+      "heat_comfort_ratio": 0.683,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 12.0,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 272.8,
+      "shortest_covered_ratio": 0.201,
+      "shortest_m": 226.0,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "052082",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 3.5,
+        "nearest_routed_m": 213.2,
+        "routed_stop_count": 2,
+        "service_count": 1,
+        "straight_line_stop_count": 4
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 3,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 2,
+        "skipped_ineligible_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 12.0,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 5,
+        "candidate_scores": 5,
+        "nearest_routed_m": 213.2,
+        "route_results": 5,
+        "routes_within_access_range": 5
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "faff1a44cfd0efaa2bf342c9",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 4,
+        "mrt_lrt_exit_candidates": 1
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "76291",
+          "name": "Opp Blk 273",
+          "routed_m": 226.0,
+          "snap_distance_m": 0.8,
+          "station": "Opp Blk 273",
+          "straight_line_m": 160.7,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.34784, 103.95223",
+            "len_m": 12.0,
+            "location": {
+              "lat": 1.347836,
+              "lon": 103.952232
+            }
+          },
+          {
+            "label": "exposed gap near 1.34800, 103.95126",
+            "len_m": 50.0,
+            "location": {
+              "lat": 1.347996,
+              "lon": 103.951265
+            }
+          },
+          {
+            "label": "exposed gap near 1.34865, 103.95112",
+            "len_m": 23.7,
+            "location": {
+              "lat": 1.348646,
+              "lon": 103.951122
+            }
+          },
+          {
+            "label": "exposed gap near 1.34883, 103.95120",
+            "len_m": 0.8,
+            "location": {
+              "lat": 1.348831,
+              "lon": 103.951205
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 186.2,
+          "covered_ratio": 0.683,
+          "destination_snap_connector_m": 0.8,
+          "detour_pct": 20.7,
+          "endpoint_snap_connector_m": 12.8,
+          "heat_comfort_m": 186.2,
+          "heat_comfort_ratio": 0.683,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 12.0,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 272.8,
+          "shortest_covered_ratio": 0.201,
+          "shortest_m": 226.0,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 88.5,
+          "crossing": 100.0,
+          "heat": 68.3,
+          "rain": 68.3
+        },
+        "total": 85.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "76291",
+          "name": "Opp Blk 273",
+          "routed_m": 226.0,
+          "snap_distance_m": 0.8,
+          "station": "Opp Blk 273",
+          "straight_line_m": 160.7,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.34784, 103.95223",
+            "len_m": 12.0,
+            "location": {
+              "lat": 1.347836,
+              "lon": 103.952232
+            }
+          },
+          {
+            "label": "exposed gap near 1.34800, 103.95126",
+            "len_m": 50.0,
+            "location": {
+              "lat": 1.347996,
+              "lon": 103.951265
+            }
+          },
+          {
+            "label": "exposed gap near 1.34865, 103.95112",
+            "len_m": 23.7,
+            "location": {
+              "lat": 1.348646,
+              "lon": 103.951122
+            }
+          },
+          {
+            "label": "exposed gap near 1.34883, 103.95120",
+            "len_m": 0.8,
+            "location": {
+              "lat": 1.348831,
+              "lon": 103.951205
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 186.2,
+          "covered_ratio": 0.683,
+          "destination_snap_connector_m": 0.8,
+          "detour_pct": 20.7,
+          "endpoint_snap_connector_m": 12.8,
+          "heat_comfort_m": 186.2,
+          "heat_comfort_ratio": 0.683,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 12.0,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 272.8,
+          "shortest_covered_ratio": 0.201,
+          "shortest_m": 226.0,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 88.5,
+          "crossing": 100.0,
+          "heat": 68.3,
+          "rain": 68.3
+        },
+        "total": 85.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "SIMEI MRT STATION Exit A",
+          "routed_m": 1084.9,
+          "snap_distance_m": 7.6,
+          "station": "SIMEI MRT STATION",
+          "straight_line_m": 594.3,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.34784, 103.95223",
+            "len_m": 12.0,
+            "location": {
+              "lat": 1.347836,
+              "lon": 103.952232
+            }
+          },
+          {
+            "label": "exposed gap near 1.34819, 103.95332",
+            "len_m": 108.8,
+            "location": {
+              "lat": 1.348189,
+              "lon": 103.953317
+            }
+          },
+          {
+            "label": "exposed gap near 1.34740, 103.95479",
+            "len_m": 9.2,
+            "location": {
+              "lat": 1.347396,
+              "lon": 103.95479
+            }
+          },
+          {
+            "label": "exposed gap near 1.34544, 103.95440",
+            "len_m": 6.9,
+            "location": {
+              "lat": 1.345441,
+              "lon": 103.954402
+            }
+          },
+          {
+            "label": "exposed gap near 1.34394, 103.95408",
+            "len_m": 27.6,
+            "location": {
+              "lat": 1.343939,
+              "lon": 103.954082
+            }
+          },
+          {
+            "label": "exposed gap near 1.34273, 103.95408",
+            "len_m": 39.9,
+            "location": {
+              "lat": 1.342729,
+              "lon": 103.954079
+            }
+          },
+          {
+            "label": "exposed gap near 1.34252, 103.95382",
+            "len_m": 34.6,
+            "location": {
+              "lat": 1.342521,
+              "lon": 103.953822
+            }
+          },
+          {
+            "label": "exposed gap near 1.34263, 103.95383",
+            "len_m": 7.6,
+            "location": {
+              "lat": 1.34263,
+              "lon": 103.953832
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 891.5,
+          "covered_ratio": 0.783,
+          "destination_snap_connector_m": 7.6,
+          "detour_pct": 4.9,
+          "endpoint_snap_connector_m": 19.6,
+          "heat_comfort_m": 918.4,
+          "heat_comfort_ratio": 0.807,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 12.0,
+          "routing_type": "sheltered",
+          "shade_m": 53.7,
+          "shade_ratio": 0.047,
+          "sheltered_m": 1138.2,
+          "shortest_covered_ratio": 0.723,
+          "shortest_m": 1084.9,
+          "shortest_shade_ratio": 0.05
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 11.5,
+          "bus": 88.5,
+          "crossing": 100.0,
+          "heat": 80.7,
+          "rain": 78.3
+        },
+        "total": 58.4
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 88.5,
+      "crossing": 100.0,
+      "heat": 68.3,
+      "rain": 68.3
+    },
+    "total": 85.0
+  }
+]

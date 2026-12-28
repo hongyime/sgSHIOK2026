@@ -1,0 +1,899 @@
+{
+  "root": "C:\\sgSHIOK2026",
+  "out": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\04",
+  "profile": "C:\\sgSHIOK2026\\tmp\\t01-production-capture-profile-20261011-04",
+  "startedAt": "2026-10-11T04:37:04.393Z",
+  "fetched": [
+    {
+      "path": "/sw.js?capture=t01-20261011",
+      "status": 200,
+      "bytes": 5496,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "path": "/maplibre/6.4.1/LICENSE.txt",
+      "status": 200,
+      "bytes": 5984,
+      "type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/maplibre/6.4.1/maplibre-gl-shared.mjs",
+      "status": 200,
+      "bytes": 482036,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "path": "/maplibre/6.4.1/maplibre-gl-worker.mjs",
+      "status": 200,
+      "bytes": 18592,
+      "type": "application/javascript; charset=utf-8"
+    }
+  ],
+  "requests": [
+    {
+      "id": "9C14FCBE281AF4A6680924C1E9580C0A",
+      "url": "https://sgshiok.hong-yi.me/?debugMap=1&postal=018956",
+      "type": "Document"
+    },
+    {
+      "id": "32432.2",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/e5ab9e3abb21f165.css",
+      "type": "Stylesheet"
+    },
+    {
+      "id": "32432.3",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/webpack-4c35f89b5c7bd9b8.js",
+      "type": "Script"
+    },
+    {
+      "id": "32432.4",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/4bd1b696-cd566323a07c169f.js",
+      "type": "Script"
+    },
+    {
+      "id": "32432.5",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/794-b926598c7e866b11.js",
+      "type": "Script"
+    },
+    {
+      "id": "32432.6",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/main-app-a537def0fb37d095.js",
+      "type": "Script"
+    },
+    {
+      "id": "32432.7",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/8ffc485e-4439d185f5f931f0.js",
+      "type": "Script"
+    },
+    {
+      "id": "32432.8",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/page-c6cda5bcd84afaa6.js",
+      "type": "Script"
+    },
+    {
+      "id": "32432.9",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/global-error-cee2e0dcec3eb4ab.js",
+      "type": "Script"
+    },
+    {
+      "id": "32432.20",
+      "url": "https://sgshiok.hong-yi.me/icon.svg",
+      "type": "Other"
+    },
+    {
+      "id": "32432.21",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/347.83c6c35daaa57f59.js",
+      "type": "Script"
+    },
+    {
+      "id": "32432.22",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/258.4b2ac12c221f9504.js",
+      "type": "Script"
+    },
+    {
+      "id": "32432.23",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/ca4dcb09.c18d9e917ac3752d.js",
+      "type": "Script"
+    },
+    {
+      "id": "32432.24",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/e919c1aa.79c05f133d391baf.js",
+      "type": "Script"
+    },
+    {
+      "id": "32432.25",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/postal-prefix/018.json.gz",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.26",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.27",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/9e82ff4a22ea7ae3.css",
+      "type": "Stylesheet"
+    },
+    {
+      "id": "32432.28",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.30",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.32",
+      "url": "https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png",
+      "type": "Image"
+    },
+    {
+      "id": "32432.33",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz",
+      "type": "Fetch"
+    },
+    {
+      "id": "2ED949FF83F32D0FC02C0A488B40295C",
+      "url": "https://sgshiok.hong-yi.me/maplibre/6.4.1/maplibre-gl-worker.mjs",
+      "type": "Script"
+    },
+    {
+      "id": "32432.35",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.36",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.42",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db03fffff.json.gz",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.43",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db07fffff.json.gz",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.44",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db15fffff.json.gz",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.45",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db31fffff.json.gz",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.46",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db39fffff.json.gz",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.47",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3bfffff.json.gz",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.48",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.56",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6459/4066.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.57",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6458/4066.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.58",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6459/4067.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.59",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6458/4067.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.60",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6459/4065.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.61",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6460/4066.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.62",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6458/4065.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.63",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6460/4067.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.64",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6457/4066.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.65",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6460/4065.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.66",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6457/4067.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.67",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6457/4065.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.68",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6461/4066.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.69",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6461/4067.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.70",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6461/4065.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.71",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/manifest.json",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.73",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130137.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.74",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130138.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.75",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130137.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.76",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130138.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.77",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130137.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.78",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130136.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.79",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130138.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.80",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130136.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.81",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130137.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.82",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130136.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.83",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130138.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.84",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130136.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.85",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130137.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.86",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130138.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.87",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130136.png",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.88",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db31fffff.json",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.89",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db39fffff.json",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.90",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db3bfffff.json",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.94",
+      "url": "https://sgshiok.hong-yi.me/sw.js?capture=t01-20261011",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.95",
+      "url": "https://sgshiok.hong-yi.me/maplibre/6.4.1/LICENSE.txt",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.96",
+      "url": "https://sgshiok.hong-yi.me/maplibre/6.4.1/maplibre-gl-shared.mjs",
+      "type": "Fetch"
+    },
+    {
+      "id": "32432.97",
+      "url": "https://sgshiok.hong-yi.me/maplibre/6.4.1/maplibre-gl-worker.mjs",
+      "type": "Fetch"
+    }
+  ],
+  "responses": [
+    {
+      "id": "9C14FCBE281AF4A6680924C1E9580C0A",
+      "url": "https://sgshiok.hong-yi.me/?debugMap=1&postal=018956",
+      "status": 200,
+      "type": "Document",
+      "mimeType": "text/html"
+    },
+    {
+      "id": "32432.3",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/webpack-4c35f89b5c7bd9b8.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.2",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/e5ab9e3abb21f165.css",
+      "status": 200,
+      "type": "Stylesheet",
+      "mimeType": "text/css"
+    },
+    {
+      "id": "32432.9",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/global-error-cee2e0dcec3eb4ab.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.6",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/main-app-a537def0fb37d095.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.7",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/8ffc485e-4439d185f5f931f0.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.8",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/page-c6cda5bcd84afaa6.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.5",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/794-b926598c7e866b11.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.4",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/4bd1b696-cd566323a07c169f.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.21",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/347.83c6c35daaa57f59.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.26",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz",
+      "status": 404,
+      "type": "Fetch",
+      "mimeType": "text/html"
+    },
+    {
+      "id": "32432.27",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/9e82ff4a22ea7ae3.css",
+      "status": 200,
+      "type": "Stylesheet",
+      "mimeType": "text/css"
+    },
+    {
+      "id": "32432.25",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/postal-prefix/018.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip"
+    },
+    {
+      "id": "32432.22",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/258.4b2ac12c221f9504.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.20",
+      "url": "https://sgshiok.hong-yi.me/icon.svg",
+      "status": 200,
+      "type": "Other",
+      "mimeType": "image/svg+xml"
+    },
+    {
+      "id": "32432.28",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json"
+    },
+    {
+      "id": "32432.24",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/e919c1aa.79c05f133d391baf.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.23",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/ca4dcb09.c18d9e917ac3752d.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.32",
+      "url": "https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png"
+    },
+    {
+      "id": "32432.30",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz",
+      "status": 404,
+      "type": "Fetch",
+      "mimeType": "text/html"
+    },
+    {
+      "id": "32432.33",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz",
+      "status": 404,
+      "type": "Fetch",
+      "mimeType": "text/html"
+    },
+    {
+      "id": "32432.35",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json"
+    },
+    {
+      "id": "32432.36",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json"
+    },
+    {
+      "id": "32432.42",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db03fffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip"
+    },
+    {
+      "id": "32432.43",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db07fffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip"
+    },
+    {
+      "id": "32432.45",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db31fffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip"
+    },
+    {
+      "id": "32432.44",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db15fffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip"
+    },
+    {
+      "id": "32432.46",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db39fffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip"
+    },
+    {
+      "id": "32432.47",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3bfffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip"
+    },
+    {
+      "id": "32432.48",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz",
+      "status": 404,
+      "type": "Fetch",
+      "mimeType": "text/html"
+    },
+    {
+      "id": "32432.56",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6459/4066.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.70",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6461/4065.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.69",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6461/4067.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.60",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6459/4065.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.65",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6460/4065.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.67",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6457/4065.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.66",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6457/4067.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.63",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6460/4067.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.64",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6457/4066.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.68",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6461/4066.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.61",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6460/4066.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.58",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6459/4067.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.59",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6458/4067.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.57",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6458/4066.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.62",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6458/4065.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.71",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/manifest.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json"
+    },
+    {
+      "id": "32432.73",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130137.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.74",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130138.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.75",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130137.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.76",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130138.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.77",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130137.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.78",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130136.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.79",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130138.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.80",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130136.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.81",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130137.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.83",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130138.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.84",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130136.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.82",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130136.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.85",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130137.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.86",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130138.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.87",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130136.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined"
+    },
+    {
+      "id": "32432.89",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db39fffff.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json"
+    },
+    {
+      "id": "32432.90",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db3bfffff.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json"
+    },
+    {
+      "id": "32432.88",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db31fffff.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json"
+    },
+    {
+      "id": "32432.96",
+      "url": "https://sgshiok.hong-yi.me/maplibre/6.4.1/maplibre-gl-shared.mjs",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.97",
+      "url": "https://sgshiok.hong-yi.me/maplibre/6.4.1/maplibre-gl-worker.mjs",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.94",
+      "url": "https://sgshiok.hong-yi.me/sw.js?capture=t01-20261011",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/javascript"
+    },
+    {
+      "id": "32432.95",
+      "url": "https://sgshiok.hong-yi.me/maplibre/6.4.1/LICENSE.txt",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "text/plain"
+    }
+  ],
+  "errors": [],
+  "files": [
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\04\\assets\\maplibre\\6.4.1\\maplibre-gl-shared.mjs",
+      "url": "https://sgshiok.hong-yi.me/maplibre/6.4.1/maplibre-gl-shared.mjs",
+      "status": 200,
+      "bytes": 482036,
+      "sha256": "fcf4d81450df235da0aea74897cc23926774b5228d38ae1de6a7d701c5905785"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\04\\assets\\maplibre\\6.4.1\\maplibre-gl-worker.mjs",
+      "url": "https://sgshiok.hong-yi.me/maplibre/6.4.1/maplibre-gl-worker.mjs",
+      "status": 200,
+      "bytes": 18592,
+      "sha256": "ce4957017fe705ac2f9ebef206cca966d08d8621756c39326a78cf09757e7d75"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\04\\assets\\sw.js",
+      "url": "https://sgshiok.hong-yi.me/sw.js?capture=t01-20261011",
+      "status": 200,
+      "bytes": 5496,
+      "sha256": "88e523a5d8b4f8dec18b0a741dfae056674552de9e0f5b67d96a82fd554500a4"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\04\\assets\\maplibre\\6.4.1\\LICENSE.txt",
+      "url": "https://sgshiok.hong-yi.me/maplibre/6.4.1/LICENSE.txt",
+      "status": 200,
+      "bytes": 5984,
+      "sha256": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2"
+    }
+  ],
+  "page": {
+    "url": "https://sgshiok.hong-yi.me/?debugMap=1&postal=018956&transit=bus",
+    "status": "ready",
+    "features": 4,
+    "controller": "https://sgshiok.hong-yi.me/sw.js"
+  },
+  "finishedAt": "2026-10-11T04:37:08.711Z",
+  "chromeExit": {
+    "code": null,
+    "signal": "SIGTERM"
+  }
+}

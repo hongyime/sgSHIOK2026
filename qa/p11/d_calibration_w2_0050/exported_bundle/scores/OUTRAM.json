@@ -1,0 +1,3709 @@
+[
+  {
+    "best_node": {
+      "exit": "Exit A",
+      "name": "TELOK AYER MRT STATION Exit A",
+      "routed_m": 47.4,
+      "snap_distance_m": 4.6,
+      "station": "TELOK AYER MRT STATION",
+      "straight_line_m": 25.6,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 25.6,
+        "geometry_ref": "048416_mrt:21643",
+        "node_id": "mrt:21643",
+        "node_name": "TELOK AYER MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 47.4,
+          "shortest_m": 47.4
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 29.4,
+        "geometry_ref": "048416_mrt:21443",
+        "node_id": "mrt:21443",
+        "node_name": "TELOK AYER MRT STATION Exit C",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 58.7,
+          "shortest_m": 58.7
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 43.7,
+        "geometry_ref": "048416_bus:03041",
+        "node_id": "bus:03041",
+        "node_name": "Telok Ayer Stn Exit A",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 85.0,
+          "shortest_m": 85.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 49.3,
+        "geometry_ref": "048416_mrt:21444",
+        "node_id": "mrt:21444",
+        "node_name": "TELOK AYER MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 64.9,
+          "shortest_m": 64.9
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 158.6,
+        "geometry_ref": "048416_bus:03021",
+        "node_id": "bus:03021",
+        "node_name": "Prudential Twr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.193,
+          "detour_pct": 4.8,
+          "shade_ratio": 0.0,
+          "sheltered_m": 277.4,
+          "shortest_m": 264.7
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28205, 103.84853",
+        "len_m": 47.4,
+        "location": {
+          "lat": 1.282051,
+          "lon": 103.848527
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 0.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 15.1,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 28.1,
+      "origin_snap_connector_m": 15.1,
+      "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 47.4,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 47.4,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048416",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 1.007,
+        "nearest_routed_m": 59.7,
+        "routed_stop_count": 2,
+        "service_count": 6,
+        "straight_line_stop_count": 5
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 4,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 4,
+        "skipped_ineligible_count": 4
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 1,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 28.1,
+            "direct_m": 25.6,
+            "exit": "Exit A",
+            "name": "TELOK AYER MRT STATION Exit A",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 47.4,
+            "station": "TELOK AYER MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 15.1,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 8,
+        "nearest_routed_m": 17.5,
+        "route_results": 7,
+        "routes_within_access_range": 7
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "f222a679eee23c36b9201a2f",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 5,
+        "mrt_lrt_exit_candidates": 3
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "TELOK AYER MRT STATION Exit A",
+          "routed_m": 47.4,
+          "snap_distance_m": 4.6,
+          "station": "TELOK AYER MRT STATION",
+          "straight_line_m": 25.6,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28205, 103.84853",
+            "len_m": 47.4,
+            "location": {
+              "lat": 1.282051,
+              "lon": 103.848527
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 15.1,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 28.1,
+          "origin_snap_connector_m": 15.1,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 47.4,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 47.4,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 59.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "03041",
+          "name": "Telok Ayer Stn Exit A",
+          "routed_m": 85.0,
+          "snap_distance_m": 10.1,
+          "station": "Telok Ayer Stn Exit A",
+          "straight_line_m": 43.7,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28199, 103.84875",
+            "len_m": 85.0,
+            "location": {
+              "lat": 1.281992,
+              "lon": 103.848753
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 10.1,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 25.2,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 15.1,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 85.0,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 85.0,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 59.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "TELOK AYER MRT STATION Exit A",
+          "routed_m": 47.4,
+          "snap_distance_m": 4.6,
+          "station": "TELOK AYER MRT STATION",
+          "straight_line_m": 25.6,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28205, 103.84853",
+            "len_m": 47.4,
+            "location": {
+              "lat": 1.282051,
+              "lon": 103.848527
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 15.1,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 28.1,
+          "origin_snap_connector_m": 15.1,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 47.4,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 47.4,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 59.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 80.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 59.0
+  },
+  {
+    "best_node": {
+      "exit": "D",
+      "name": "DT18 D",
+      "routed_m": 28.7,
+      "snap_distance_m": 5.0,
+      "station": "DT18",
+      "straight_line_m": 17.2,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 17.2,
+        "geometry_ref": "048417_mrt:21250",
+        "node_id": "mrt:21250",
+        "node_name": "DT18 D",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 28.7,
+          "shortest_m": 28.7
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 84.1,
+        "geometry_ref": "048417_mrt:21248",
+        "node_id": "mrt:21248",
+        "node_name": "DT18 E",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 97.7,
+          "shortest_m": 97.7
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 119.2,
+        "geometry_ref": "048417_bus:03041",
+        "node_id": "bus:03041",
+        "node_name": "Telok Ayer Stn Exit A",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 161.3,
+          "shortest_m": 161.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 193.5,
+        "geometry_ref": "048417_bus:03021",
+        "node_id": "bus:03021",
+        "node_name": "Prudential Twr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 307.3,
+          "shortest_m": 307.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 221.9,
+        "geometry_ref": "048417_bus:05319",
+        "node_id": "bus:05319",
+        "node_name": "OCBC Ctr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 402.6,
+          "shortest_m": 402.6
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28257, 103.84816",
+        "len_m": 28.7,
+        "location": {
+          "lat": 1.282569,
+          "lon": 103.848157
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 5.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 19.3,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 14.4,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 28.7,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 28.7,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048417",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 1.779,
+        "nearest_routed_m": 136.8,
+        "routed_stop_count": 1,
+        "service_count": 3,
+        "straight_line_stop_count": 5
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 3,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 3,
+        "skipped_ineligible_count": 4
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 14.4,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 7,
+        "nearest_routed_m": 9.3,
+        "route_results": 7,
+        "routes_within_access_range": 7
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "65e854f32789404586589357",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 5,
+        "mrt_lrt_exit_candidates": 2
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "D",
+          "name": "DT18 D",
+          "routed_m": 28.7,
+          "snap_distance_m": 5.0,
+          "station": "DT18",
+          "straight_line_m": 17.2,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28257, 103.84816",
+            "len_m": 28.7,
+            "location": {
+              "lat": 1.282569,
+              "lon": 103.848157
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 5.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 19.3,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 14.4,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 28.7,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 28.7,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "03041",
+          "name": "Telok Ayer Stn Exit A",
+          "routed_m": 161.3,
+          "snap_distance_m": 10.1,
+          "station": "Telok Ayer Stn Exit A",
+          "straight_line_m": 119.2,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28220, 103.84856",
+            "len_m": 161.3,
+            "location": {
+              "lat": 1.282204,
+              "lon": 103.848559
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 10.1,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 24.5,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 14.4,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 161.3,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 161.3,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 59.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "D",
+          "name": "DT18 D",
+          "routed_m": 28.7,
+          "snap_distance_m": 5.0,
+          "station": "DT18",
+          "straight_line_m": 17.2,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28257, 103.84816",
+            "len_m": 28.7,
+            "location": {
+              "lat": 1.282569,
+              "lon": 103.848157
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 5.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 19.3,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 14.4,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 28.7,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 28.7,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 60.0
+  },
+  {
+    "best_node": {
+      "exit": "Exit A",
+      "name": "TELOK AYER MRT STATION Exit A",
+      "routed_m": 48.9,
+      "snap_distance_m": 4.6,
+      "station": "TELOK AYER MRT STATION",
+      "straight_line_m": 39.3,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 24.7,
+        "geometry_ref": "048418_bus:03041",
+        "node_id": "bus:03041",
+        "node_name": "Telok Ayer Stn Exit A",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 52.5,
+          "shortest_m": 52.5
+        },
+        "route_trust": "graph_routed_bus_stop_with_access_connector",
+        "routing_type": "sheltered_with_bus_stop_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 39.3,
+        "geometry_ref": "048418_mrt:21643",
+        "node_id": "mrt:21643",
+        "node_name": "TELOK AYER MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 48.9,
+          "shortest_m": 48.9
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 67.4,
+        "geometry_ref": "048418_mrt:21443",
+        "node_id": "mrt:21443",
+        "node_name": "TELOK AYER MRT STATION Exit C",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 132.3,
+          "shortest_m": 132.3
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 94.1,
+        "geometry_ref": "048418_mrt:21444",
+        "node_id": "mrt:21444",
+        "node_name": "TELOK AYER MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 138.5,
+          "shortest_m": 138.5
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 169.2,
+        "geometry_ref": "048418_bus:03021",
+        "node_id": "bus:03021",
+        "node_name": "Prudential Twr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.152,
+          "detour_pct": 3.8,
+          "shade_ratio": 0.0,
+          "sheltered_m": 351.3,
+          "shortest_m": 338.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28179, 103.84862",
+        "len_m": 48.9,
+        "location": {
+          "lat": 1.281794,
+          "lon": 103.84862
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 4.6,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 17.9,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 13.3,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 48.9,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 48.9,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048418",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 1.779,
+        "nearest_routed_m": 135.5,
+        "routed_stop_count": 1,
+        "service_count": 3,
+        "straight_line_stop_count": 4
+      },
+      "bus_stop_access_connector": {
+        "candidate_count": 1,
+        "examples": [
+          {
+            "bus_stop_code": "03041",
+            "connector_m": 31.4,
+            "direct_m": 24.7,
+            "name": "Telok Ayer Stn Exit A",
+            "routed_m": 52.5
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_datamall_bus_stop",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 100.0,
+        "max_walk_m": 300.0,
+        "reason": "implausible_bus_stop_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "bus_stop_access_connector"
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 4,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 2,
+        "skipped_ineligible_count": 3
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 13.3,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 6,
+        "candidate_scores": 7,
+        "nearest_routed_m": 31.0,
+        "route_results": 6,
+        "routes_within_access_range": 6
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "f222a679eee23c36b9201a2f",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 4,
+        "mrt_lrt_exit_candidates": 3
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "TELOK AYER MRT STATION Exit A",
+          "routed_m": 48.9,
+          "snap_distance_m": 4.6,
+          "station": "TELOK AYER MRT STATION",
+          "straight_line_m": 39.3,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28179, 103.84862",
+            "len_m": 48.9,
+            "location": {
+              "lat": 1.281794,
+              "lon": 103.84862
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 4.6,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 17.9,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 13.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 48.9,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 48.9,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "03041",
+          "name": "Telok Ayer Stn Exit A",
+          "routed_m": 52.5,
+          "snap_distance_m": 10.1,
+          "station": "Telok Ayer Stn Exit A",
+          "straight_line_m": 24.7,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28177, 103.84876",
+            "len_m": 52.5,
+            "location": {
+              "lat": 1.281765,
+              "lon": 103.848761
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 31.4,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 13.3,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 13.3,
+          "routing_type": "sheltered_with_bus_stop_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 52.5,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 52.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "TELOK AYER MRT STATION Exit A",
+          "routed_m": 48.9,
+          "snap_distance_m": 4.6,
+          "station": "TELOK AYER MRT STATION",
+          "straight_line_m": 39.3,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28179, 103.84862",
+            "len_m": 48.9,
+            "location": {
+              "lat": 1.281794,
+              "lon": 103.84862
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 4.6,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 17.9,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 13.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 48.9,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 48.9,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 60.0
+  },
+  {
+    "best_node": {
+      "exit": "Exit F",
+      "name": "CHINATOWN MRT STATION Exit F",
+      "routed_m": 234.5,
+      "snap_distance_m": 8.5,
+      "station": "CHINATOWN MRT STATION",
+      "straight_line_m": 148.5,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 22.1,
+        "geometry_ref": "048421_bus:05199",
+        "node_id": "bus:05199",
+        "node_name": "Opp Hong Lim Cplx",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.74,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 25.9,
+          "shortest_m": 25.9
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 148.5,
+        "geometry_ref": "048421_mrt:21266",
+        "node_id": "mrt:21266",
+        "node_name": "CHINATOWN MRT STATION Exit F",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.941,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 234.5,
+          "shortest_m": 234.5
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 165.2,
+        "geometry_ref": "048421_bus:05131",
+        "node_id": "bus:05131",
+        "node_name": "Opp Chinatown Stn",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.939,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 240.4,
+          "shortest_m": 240.4
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 188.6,
+        "geometry_ref": "048421_bus:05129",
+        "node_id": "bus:05129",
+        "node_name": "Opp One Upp Pickering",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.139,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 270.1,
+          "shortest_m": 270.1
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 258.3,
+        "geometry_ref": "048421_bus:05319",
+        "node_id": "bus:05319",
+        "node_name": "OCBC Ctr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.455,
+          "detour_pct": 6.1,
+          "shade_ratio": 0.0,
+          "sheltered_m": 436.4,
+          "shortest_m": 411.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28439, 103.84680",
+        "len_m": 5.4,
+        "location": {
+          "lat": 1.284389,
+          "lon": 103.846803
+        }
+      },
+      {
+        "label": "exposed gap near 1.28424, 103.84546",
+        "len_m": 8.5,
+        "location": {
+          "lat": 1.284236,
+          "lon": 103.845464
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 220.6,
+      "covered_ratio": 0.941,
+      "destination_snap_connector_m": 8.5,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 13.9,
+      "heat_comfort_m": 220.6,
+      "heat_comfort_ratio": 0.941,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 5.4,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 234.5,
+      "shortest_covered_ratio": 0.941,
+      "shortest_m": 234.5,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048421",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.289,
+        "nearest_routed_m": 19.2,
+        "routed_stop_count": 3,
+        "service_count": 19,
+        "straight_line_stop_count": 7
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 7,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 5
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 5.4,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 13,
+        "candidate_scores": 12,
+        "nearest_routed_m": 19.2,
+        "route_results": 12,
+        "routes_within_access_range": 12
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "65e854f32789404586589357",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 7,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit F",
+          "name": "CHINATOWN MRT STATION Exit F",
+          "routed_m": 234.5,
+          "snap_distance_m": 8.5,
+          "station": "CHINATOWN MRT STATION",
+          "straight_line_m": 148.5,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28439, 103.84680",
+            "len_m": 5.4,
+            "location": {
+              "lat": 1.284389,
+              "lon": 103.846803
+            }
+          },
+          {
+            "label": "exposed gap near 1.28424, 103.84546",
+            "len_m": 8.5,
+            "location": {
+              "lat": 1.284236,
+              "lon": 103.845464
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 220.6,
+          "covered_ratio": 0.941,
+          "destination_snap_connector_m": 8.5,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 13.9,
+          "heat_comfort_m": 220.6,
+          "heat_comfort_ratio": 0.941,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 5.4,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 234.5,
+          "shortest_covered_ratio": 0.941,
+          "shortest_m": 234.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 94.1,
+          "rain": 94.1
+        },
+        "total": 96.6
+      },
+      "bus": {
+        "best_node": {
+          "exit": "05131",
+          "name": "Opp Chinatown Stn",
+          "routed_m": 240.4,
+          "snap_distance_m": 9.3,
+          "station": "Opp Chinatown Stn",
+          "straight_line_m": 165.2,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28439, 103.84680",
+            "len_m": 5.4,
+            "location": {
+              "lat": 1.284389,
+              "lon": 103.846803
+            }
+          },
+          {
+            "label": "exposed gap near 1.28409, 103.84537",
+            "len_m": 9.3,
+            "location": {
+              "lat": 1.284093,
+              "lon": 103.845375
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 225.7,
+          "covered_ratio": 0.939,
+          "destination_snap_connector_m": 9.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 14.7,
+          "heat_comfort_m": 225.7,
+          "heat_comfort_ratio": 0.939,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 5.4,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 240.4,
+          "shortest_covered_ratio": 0.939,
+          "shortest_m": 240.4,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 93.9,
+          "rain": 93.9
+        },
+        "total": 96.6
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit F",
+          "name": "CHINATOWN MRT STATION Exit F",
+          "routed_m": 234.5,
+          "snap_distance_m": 8.5,
+          "station": "CHINATOWN MRT STATION",
+          "straight_line_m": 148.5,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28439, 103.84680",
+            "len_m": 5.4,
+            "location": {
+              "lat": 1.284389,
+              "lon": 103.846803
+            }
+          },
+          {
+            "label": "exposed gap near 1.28424, 103.84546",
+            "len_m": 8.5,
+            "location": {
+              "lat": 1.284236,
+              "lon": 103.845464
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 220.6,
+          "covered_ratio": 0.941,
+          "destination_snap_connector_m": 8.5,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 13.9,
+          "heat_comfort_m": 220.6,
+          "heat_comfort_ratio": 0.941,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 5.4,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 234.5,
+          "shortest_covered_ratio": 0.941,
+          "shortest_m": 234.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 94.1,
+          "rain": 94.1
+        },
+        "total": 96.6
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 80.0,
+      "heat": 94.1,
+      "rain": 94.1
+    },
+    "total": 96.6
+  },
+  {
+    "best_node": {
+      "exit": "E",
+      "name": "DT18 E",
+      "routed_m": 198.2,
+      "snap_distance_m": 15.7,
+      "station": "DT18",
+      "straight_line_m": 118.7,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 117.8,
+        "geometry_ref": "048422_bus:05199",
+        "node_id": "bus:05199",
+        "node_name": "Opp Hong Lim Cplx",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 117.8,
+          "shortest_m": 117.8
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 118.7,
+        "geometry_ref": "048422_mrt:21248",
+        "node_id": "mrt:21248",
+        "node_name": "DT18 E",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 198.2,
+          "shortest_m": 198.2
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 150.0,
+        "geometry_ref": "048422_mrt:21250",
+        "node_id": "mrt:21250",
+        "node_name": "DT18 D",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 245.6,
+          "shortest_m": 245.6
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 202.6,
+        "geometry_ref": "048422_bus:05319",
+        "node_id": "bus:05319",
+        "node_name": "OCBC Ctr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 379.1,
+          "shortest_m": 379.1
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 233.9,
+        "geometry_ref": "048422_bus:05131",
+        "node_id": "bus:05131",
+        "node_name": "Opp Chinatown Stn",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.701,
+          "detour_pct": 15.4,
+          "shade_ratio": 0.0,
+          "sheltered_m": 521.5,
+          "shortest_m": 452.1
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28325, 103.84744",
+        "len_m": 198.2,
+        "location": {
+          "lat": 1.283254,
+          "lon": 103.847439
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 15.7,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 47.1,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 31.3,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 198.2,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 198.2,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048422",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 6
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 3,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 3,
+        "skipped_ineligible_count": 5
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 1.012,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 117.8,
+        "nearest_graph_routed_m": 327.0,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 31.3,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 8,
+        "candidate_scores": 8,
+        "nearest_routed_m": 151.1,
+        "route_results": 8,
+        "routes_within_access_range": 8
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "f222a679eee23c36b9201a2f",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 6,
+        "mrt_lrt_exit_candidates": 2
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "E",
+          "name": "DT18 E",
+          "routed_m": 198.2,
+          "snap_distance_m": 15.7,
+          "station": "DT18",
+          "straight_line_m": 118.7,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28325, 103.84744",
+            "len_m": 198.2,
+            "location": {
+              "lat": 1.283254,
+              "lon": 103.847439
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 15.7,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 47.1,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 31.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 198.2,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 198.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 40.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "05199",
+          "name": "Opp Hong Lim Cplx",
+          "routed_m": null,
+          "snap_distance_m": 1.4,
+          "station": "Opp Hong Lim Cplx",
+          "straight_line_m": 117.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 117.8,
+          "shortest_m": 117.8
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 55.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "E",
+          "name": "DT18 E",
+          "routed_m": 198.2,
+          "snap_distance_m": 15.7,
+          "station": "DT18",
+          "straight_line_m": 118.7,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28325, 103.84744",
+            "len_m": 198.2,
+            "location": {
+              "lat": 1.283254,
+              "lon": 103.847439
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 15.7,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 47.1,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 31.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 198.2,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 198.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 40.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 40.0
+  },
+  {
+    "best_node": {
+      "exit": "E",
+      "name": "DT18 E",
+      "routed_m": 175.9,
+      "snap_distance_m": 15.7,
+      "station": "DT18",
+      "straight_line_m": 84.1,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 84.1,
+        "geometry_ref": "048423_mrt:21248",
+        "node_id": "mrt:21248",
+        "node_name": "DT18 E",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.114,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 175.9,
+          "shortest_m": 175.9
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 136.5,
+        "geometry_ref": "048423_mrt:21250",
+        "node_id": "mrt:21250",
+        "node_name": "DT18 D",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.08,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 251.2,
+          "shortest_m": 251.2
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 137.4,
+        "geometry_ref": "048423_bus:05199",
+        "node_id": "bus:05199",
+        "node_name": "Opp Hong Lim Cplx",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 137.4,
+          "shortest_m": 137.4
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 215.2,
+        "geometry_ref": "048423_bus:05131",
+        "node_id": "bus:05131",
+        "node_name": "Opp Chinatown Stn",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 215.2,
+          "shortest_m": 215.2
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 249.2,
+        "geometry_ref": "048423_bus:05319",
+        "node_id": "bus:05319",
+        "node_name": "OCBC Ctr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.052,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 384.7,
+          "shortest_m": 384.7
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28341, 103.84710",
+        "len_m": 13.1,
+        "location": {
+          "lat": 1.283414,
+          "lon": 103.847102
+        }
+      },
+      {
+        "label": "exposed gap near 1.28326, 103.84745",
+        "len_m": 142.8,
+        "location": {
+          "lat": 1.283257,
+          "lon": 103.84745
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 20.0,
+      "covered_ratio": 0.114,
+      "destination_snap_connector_m": 0.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 13.1,
+      "heat_comfort_m": 20.0,
+      "heat_comfort_ratio": 0.114,
+      "mrt_lrt_exit_access_connector_m": 46.8,
+      "origin_snap_connector_m": 13.1,
+      "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 175.9,
+      "shortest_covered_ratio": 0.114,
+      "shortest_m": 175.9,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048423",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 5
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 4,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 3
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 0.54,
+        "candidate_count": 2,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 137.4,
+        "nearest_graph_routed_m": 332.6,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 2
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 1,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 46.8,
+            "direct_m": 84.1,
+            "exit": "E",
+            "name": "DT18 E",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 175.9,
+            "station": "DT18"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 13.1,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 7,
+        "nearest_routed_m": 174.9,
+        "route_results": 7,
+        "routes_within_access_range": 7
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "65e854f32789404586589357",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 5,
+        "mrt_lrt_exit_candidates": 2
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "E",
+          "name": "DT18 E",
+          "routed_m": 175.9,
+          "snap_distance_m": 15.7,
+          "station": "DT18",
+          "straight_line_m": 84.1,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28341, 103.84710",
+            "len_m": 13.1,
+            "location": {
+              "lat": 1.283414,
+              "lon": 103.847102
+            }
+          },
+          {
+            "label": "exposed gap near 1.28326, 103.84745",
+            "len_m": 142.8,
+            "location": {
+              "lat": 1.283257,
+              "lon": 103.84745
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 20.0,
+          "covered_ratio": 0.114,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 13.1,
+          "heat_comfort_m": 20.0,
+          "heat_comfort_ratio": 0.114,
+          "mrt_lrt_exit_access_connector_m": 46.8,
+          "origin_snap_connector_m": 13.1,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 175.9,
+          "shortest_covered_ratio": 0.114,
+          "shortest_m": 175.9,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 11.4,
+          "rain": 11.4
+        },
+        "total": 44.5
+      },
+      "bus": {
+        "best_node": {
+          "exit": "05199",
+          "name": "Opp Hong Lim Cplx",
+          "routed_m": null,
+          "snap_distance_m": 1.4,
+          "station": "Opp Hong Lim Cplx",
+          "straight_line_m": 137.4,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 137.4,
+          "shortest_m": 137.4
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 55.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "E",
+          "name": "DT18 E",
+          "routed_m": 175.9,
+          "snap_distance_m": 15.7,
+          "station": "DT18",
+          "straight_line_m": 84.1,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28341, 103.84710",
+            "len_m": 13.1,
+            "location": {
+              "lat": 1.283414,
+              "lon": 103.847102
+            }
+          },
+          {
+            "label": "exposed gap near 1.28326, 103.84745",
+            "len_m": 142.8,
+            "location": {
+              "lat": 1.283257,
+              "lon": 103.84745
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 20.0,
+          "covered_ratio": 0.114,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 13.1,
+          "heat_comfort_m": 20.0,
+          "heat_comfort_ratio": 0.114,
+          "mrt_lrt_exit_access_connector_m": 46.8,
+          "origin_snap_connector_m": 13.1,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 175.9,
+          "shortest_covered_ratio": 0.114,
+          "shortest_m": 175.9,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 11.4,
+          "rain": 11.4
+        },
+        "total": 44.5
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 11.4,
+      "rain": 11.4
+    },
+    "total": 44.5
+  },
+  {
+    "best_node": {
+      "exit": "Exit B",
+      "name": "TELOK AYER MRT STATION Exit B",
+      "routed_m": 125.5,
+      "snap_distance_m": 32.4,
+      "station": "TELOK AYER MRT STATION",
+      "straight_line_m": 60.5,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 60.5,
+        "geometry_ref": "048458_mrt:21444",
+        "node_id": "mrt:21444",
+        "node_name": "TELOK AYER MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 125.5,
+          "shortest_m": 125.5
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 88.7,
+        "geometry_ref": "048458_mrt:21443",
+        "node_id": "mrt:21443",
+        "node_name": "TELOK AYER MRT STATION Exit C",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 187.2,
+          "shortest_m": 187.2
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 128.0,
+        "geometry_ref": "048458_mrt:21643",
+        "node_id": "mrt:21643",
+        "node_name": "TELOK AYER MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 220.5,
+          "shortest_m": 220.5
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 140.1,
+        "geometry_ref": "048458_bus:03041",
+        "node_id": "bus:03041",
+        "node_name": "Telok Ayer Stn Exit A",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 248.8,
+          "shortest_m": 248.8
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 156.4,
+        "geometry_ref": "048458_bus:03021",
+        "node_id": "bus:03021",
+        "node_name": "Prudential Twr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 256.3,
+          "shortest_m": 256.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28294, 103.84889",
+        "len_m": 125.5,
+        "location": {
+          "lat": 1.282936,
+          "lon": 103.848888
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 0.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 34.5,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 39.1,
+      "origin_snap_connector_m": 34.5,
+      "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 125.5,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 125.5,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048458",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.618,
+        "nearest_routed_m": 204.2,
+        "routed_stop_count": 3,
+        "service_count": 9,
+        "straight_line_stop_count": 5
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 4,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 2,
+        "skipped_ineligible_count": 4
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 2,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 39.1,
+            "direct_m": 60.5,
+            "exit": "Exit B",
+            "name": "TELOK AYER MRT STATION Exit B",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 125.5,
+            "station": "TELOK AYER MRT STATION"
+          },
+          {
+            "connector_m": 29.5,
+            "direct_m": 88.7,
+            "exit": "Exit C",
+            "name": "TELOK AYER MRT STATION Exit C",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 187.2,
+            "station": "TELOK AYER MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 34.5,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 8,
+        "nearest_routed_m": 127.0,
+        "route_results": 7,
+        "routes_within_access_range": 7
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "f222a679eee23c36b9201a2f",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 5,
+        "mrt_lrt_exit_candidates": 3
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "TELOK AYER MRT STATION Exit B",
+          "routed_m": 125.5,
+          "snap_distance_m": 32.4,
+          "station": "TELOK AYER MRT STATION",
+          "straight_line_m": 60.5,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28294, 103.84889",
+            "len_m": 125.5,
+            "location": {
+              "lat": 1.282936,
+              "lon": 103.848888
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 34.5,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 39.1,
+          "origin_snap_connector_m": 34.5,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 125.5,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 125.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "03041",
+          "name": "Telok Ayer Stn Exit A",
+          "routed_m": 248.8,
+          "snap_distance_m": 10.1,
+          "station": "Telok Ayer Stn Exit A",
+          "straight_line_m": 140.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28253, 103.84880",
+            "len_m": 248.8,
+            "location": {
+              "lat": 1.282534,
+              "lon": 103.848798
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 10.1,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 44.6,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 34.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 248.8,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 248.8,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 59.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "TELOK AYER MRT STATION Exit B",
+          "routed_m": 125.5,
+          "snap_distance_m": 32.4,
+          "station": "TELOK AYER MRT STATION",
+          "straight_line_m": 60.5,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28294, 103.84889",
+            "len_m": 125.5,
+            "location": {
+              "lat": 1.282936,
+              "lon": 103.848888
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 34.5,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 39.1,
+          "origin_snap_connector_m": 34.5,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 125.5,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 125.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 60.0
+  },
+  {
+    "best_node": {
+      "exit": "03021",
+      "name": "Prudential Twr",
+      "routed_m": 184.5,
+      "snap_distance_m": 7.8,
+      "station": "Prudential Twr",
+      "straight_line_m": 132.8,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 50.5,
+        "geometry_ref": "048460_mrt:21444",
+        "node_id": "mrt:21444",
+        "node_name": "TELOK AYER MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 122.0,
+          "shortest_m": 122.0
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 76.9,
+        "geometry_ref": "048460_mrt:21443",
+        "node_id": "mrt:21443",
+        "node_name": "TELOK AYER MRT STATION Exit C",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 115.8,
+          "shortest_m": 115.8
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 123.5,
+        "geometry_ref": "048460_mrt:21643",
+        "node_id": "mrt:21643",
+        "node_name": "TELOK AYER MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 148.7,
+          "shortest_m": 148.7
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 127.5,
+        "geometry_ref": "048460_bus:03041",
+        "node_id": "bus:03041",
+        "node_name": "Telok Ayer Stn Exit A",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 176.9,
+          "shortest_m": 176.9
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 132.8,
+        "geometry_ref": "048460_bus:03021",
+        "node_id": "bus:03021",
+        "node_name": "Prudential Twr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 184.5,
+          "shortest_m": 184.5
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28254, 103.84949",
+        "len_m": 184.5,
+        "location": {
+          "lat": 1.282543,
+          "lon": 103.849492
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 7.8,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 22.4,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 14.5,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 184.5,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 184.5,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048460",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 1.007,
+        "nearest_routed_m": 152.3,
+        "routed_stop_count": 2,
+        "service_count": 6,
+        "straight_line_stop_count": 5
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 5,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 2,
+        "skipped_ineligible_count": 3
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 14.5,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 8,
+        "nearest_routed_m": 75.1,
+        "route_results": 7,
+        "routes_within_access_range": 7
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "65e854f32789404586589357",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 5,
+        "mrt_lrt_exit_candidates": 3
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "03021",
+          "name": "Prudential Twr",
+          "routed_m": 184.5,
+          "snap_distance_m": 7.8,
+          "station": "Prudential Twr",
+          "straight_line_m": 132.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28254, 103.84949",
+            "len_m": 184.5,
+            "location": {
+              "lat": 1.282543,
+              "lon": 103.849492
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 7.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 22.4,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 14.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 184.5,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 184.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "03021",
+          "name": "Prudential Twr",
+          "routed_m": 184.5,
+          "snap_distance_m": 7.8,
+          "station": "Prudential Twr",
+          "straight_line_m": 132.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28254, 103.84949",
+            "len_m": 184.5,
+            "location": {
+              "lat": 1.282543,
+              "lon": 103.849492
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 7.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 22.4,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 14.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 184.5,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 184.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit C",
+          "name": "TELOK AYER MRT STATION Exit C",
+          "routed_m": 115.8,
+          "snap_distance_m": 26.1,
+          "station": "TELOK AYER MRT STATION",
+          "straight_line_m": 76.9,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28252, 103.84875",
+            "len_m": 115.8,
+            "location": {
+              "lat": 1.282515,
+              "lon": 103.848752
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 26.1,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 40.6,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 14.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 115.8,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 115.8,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 59.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 60.0
+  },
+  {
+    "best_node": {
+      "exit": "Exit B",
+      "name": "TELOK AYER MRT STATION Exit B",
+      "routed_m": 110.7,
+      "snap_distance_m": 32.4,
+      "station": "TELOK AYER MRT STATION",
+      "straight_line_m": 74.4,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 74.4,
+        "geometry_ref": "048462_mrt:21444",
+        "node_id": "mrt:21444",
+        "node_name": "TELOK AYER MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 110.7,
+          "shortest_m": 110.7
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 102.1,
+        "geometry_ref": "048462_mrt:21443",
+        "node_id": "mrt:21443",
+        "node_name": "TELOK AYER MRT STATION Exit C",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 172.8,
+          "shortest_m": 172.8
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 144.5,
+        "geometry_ref": "048462_mrt:21643",
+        "node_id": "mrt:21643",
+        "node_name": "TELOK AYER MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 205.7,
+          "shortest_m": 205.7
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 145.7,
+        "geometry_ref": "048462_bus:05319",
+        "node_id": "bus:05319",
+        "node_name": "OCBC Ctr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 238.6,
+          "shortest_m": 238.6
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 153.3,
+        "geometry_ref": "048462_bus:03041",
+        "node_id": "bus:03041",
+        "node_name": "Telok Ayer Stn Exit A",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 234.0,
+          "shortest_m": 234.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28292, 103.84891",
+        "len_m": 110.7,
+        "location": {
+          "lat": 1.282923,
+          "lon": 103.848908
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 0.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 19.7,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 39.1,
+      "origin_snap_connector_m": 19.7,
+      "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 110.7,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 110.7,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048462",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.618,
+        "nearest_routed_m": 204.2,
+        "routed_stop_count": 3,
+        "service_count": 9,
+        "straight_line_stop_count": 5
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 6,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 2,
+        "skipped_ineligible_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 1,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 39.1,
+            "direct_m": 74.4,
+            "exit": "Exit B",
+            "name": "TELOK AYER MRT STATION Exit B",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 110.7,
+            "station": "TELOK AYER MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 19.7,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 8,
+        "nearest_routed_m": 127.0,
+        "route_results": 7,
+        "routes_within_access_range": 7
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "f222a679eee23c36b9201a2f",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 5,
+        "mrt_lrt_exit_candidates": 3
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "TELOK AYER MRT STATION Exit B",
+          "routed_m": 110.7,
+          "snap_distance_m": 32.4,
+          "station": "TELOK AYER MRT STATION",
+          "straight_line_m": 74.4,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28292, 103.84891",
+            "len_m": 110.7,
+            "location": {
+              "lat": 1.282923,
+              "lon": 103.848908
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 19.7,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 39.1,
+          "origin_snap_connector_m": 19.7,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 110.7,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 110.7,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "03021",
+          "name": "Prudential Twr",
+          "routed_m": 241.5,
+          "snap_distance_m": 7.8,
+          "station": "Prudential Twr",
+          "straight_line_m": 153.4,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28268, 103.84937",
+            "len_m": 241.5,
+            "location": {
+              "lat": 1.282678,
+              "lon": 103.849367
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 7.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 27.5,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 19.7,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 241.5,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 241.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "TELOK AYER MRT STATION Exit B",
+          "routed_m": 110.7,
+          "snap_distance_m": 32.4,
+          "station": "TELOK AYER MRT STATION",
+          "straight_line_m": 74.4,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28292, 103.84891",
+            "len_m": 110.7,
+            "location": {
+              "lat": 1.282923,
+              "lon": 103.848908
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 19.7,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 39.1,
+          "origin_snap_connector_m": 19.7,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 110.7,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 110.7,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 60.0
+  },
+  {
+    "best_node": {
+      "exit": "03021",
+      "name": "Prudential Twr",
+      "routed_m": 205.2,
+      "snap_distance_m": 7.8,
+      "station": "Prudential Twr",
+      "straight_line_m": 157.4,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 57.4,
+        "geometry_ref": "048464_mrt:21444",
+        "node_id": "mrt:21444",
+        "node_name": "TELOK AYER MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 139.6,
+          "shortest_m": 139.6
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 85.7,
+        "geometry_ref": "048464_mrt:21443",
+        "node_id": "mrt:21443",
+        "node_name": "TELOK AYER MRT STATION Exit C",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 136.5,
+          "shortest_m": 136.5
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 124.0,
+        "geometry_ref": "048464_mrt:21643",
+        "node_id": "mrt:21643",
+        "node_name": "TELOK AYER MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 169.4,
+          "shortest_m": 169.4
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 137.0,
+        "geometry_ref": "048464_bus:03041",
+        "node_id": "bus:03041",
+        "node_name": "Telok Ayer Stn Exit A",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 197.7,
+          "shortest_m": 197.7
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 157.4,
+        "geometry_ref": "048464_bus:03021",
+        "node_id": "bus:03021",
+        "node_name": "Prudential Twr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 205.2,
+          "shortest_m": 205.2
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28258, 103.84941",
+        "len_m": 205.2,
+        "location": {
+          "lat": 1.282583,
+          "lon": 103.849412
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 7.8,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 43.1,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 35.3,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 205.2,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 205.2,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048464",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 1.007,
+        "nearest_routed_m": 152.3,
+        "routed_stop_count": 2,
+        "service_count": 6,
+        "straight_line_stop_count": 5
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 5,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 2,
+        "skipped_ineligible_count": 3
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 1,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 32.9,
+            "direct_m": 57.4,
+            "exit": "Exit B",
+            "name": "TELOK AYER MRT STATION Exit B",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 139.6,
+            "station": "TELOK AYER MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 35.3,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 8,
+        "nearest_routed_m": 75.1,
+        "route_results": 7,
+        "routes_within_access_range": 7
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "65e854f32789404586589357",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 5,
+        "mrt_lrt_exit_candidates": 3
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "03021",
+          "name": "Prudential Twr",
+          "routed_m": 205.2,
+          "snap_distance_m": 7.8,
+          "station": "Prudential Twr",
+          "straight_line_m": 157.4,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28258, 103.84941",
+            "len_m": 205.2,
+            "location": {
+              "lat": 1.282583,
+              "lon": 103.849412
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 7.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 43.1,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 35.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 205.2,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 205.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "03021",
+          "name": "Prudential Twr",
+          "routed_m": 205.2,
+          "snap_distance_m": 7.8,
+          "station": "Prudential Twr",
+          "straight_line_m": 157.4,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28258, 103.84941",
+            "len_m": 205.2,
+            "location": {
+              "lat": 1.282583,
+              "lon": 103.849412
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 7.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 43.1,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 35.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 205.2,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 205.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit C",
+          "name": "TELOK AYER MRT STATION Exit C",
+          "routed_m": 136.5,
+          "snap_distance_m": 26.1,
+          "station": "TELOK AYER MRT STATION",
+          "straight_line_m": 85.7,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28258, 103.84874",
+            "len_m": 136.5,
+            "location": {
+              "lat": 1.282578,
+              "lon": 103.848744
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 26.1,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 61.4,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 35.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 136.5,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 136.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 59.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 60.0
+  }
+]

@@ -1,0 +1,327 @@
+{
+  "alternative_stop_routes": {
+    "117408": [
+      {
+        "direct_distance_m": 110.0,
+        "endpoint_offsets_m": {
+          "end_m": 0.1,
+          "reverse_end_m": 109.9,
+          "reverse_start_m": 40.4,
+          "start_m": 102.9
+        },
+        "node": "Sci Pk 2/The Gemini",
+        "node_id": "bus:15121",
+        "node_type": "bus_stop",
+        "onemap_walk_m": 3364.0,
+        "project_shortest_m": 158.5,
+        "response_status": 0,
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "source": "bounded_alternative_probe",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 135.1,
+        "endpoint_offsets_m": {
+          "end_m": 0.1,
+          "reverse_end_m": 135.1,
+          "reverse_start_m": 237.3,
+          "start_m": 102.9
+        },
+        "node": "Aries",
+        "node_id": "bus:16111",
+        "node_type": "bus_stop",
+        "onemap_walk_m": 2891.0,
+        "project_shortest_m": 219.3,
+        "response_status": 0,
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "source": "existing_validation_cache",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 145.6,
+        "endpoint_offsets_m": {
+          "end_m": 0.6,
+          "reverse_end_m": 145.2,
+          "reverse_start_m": 248.5,
+          "start_m": 102.9
+        },
+        "node": "Teletech Pk",
+        "node_id": "bus:16119",
+        "node_type": "bus_stop",
+        "onemap_walk_m": 3069.0,
+        "project_shortest_m": 246.8,
+        "response_status": 0,
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "source": "bounded_alternative_probe",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 150.1,
+        "endpoint_offsets_m": {
+          "end_m": 0.6,
+          "reverse_end_m": 150.6,
+          "reverse_start_m": 70.7,
+          "start_m": 102.9
+        },
+        "node": "Opp Sci Pk 2/The Gemini",
+        "node_id": "bus:15129",
+        "node_type": "bus_stop",
+        "onemap_walk_m": 75.0,
+        "project_shortest_m": 195.8,
+        "response_status": 0,
+        "route_trust": "graph_routed_bus_stop_with_access_connector",
+        "routing_type": "sheltered_with_bus_stop_access_connector",
+        "source": "bounded_alternative_probe",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 192.4,
+        "endpoint_offsets_m": {
+          "end_m": 0.2,
+          "reverse_end_m": 192.5,
+          "reverse_start_m": 284.6,
+          "start_m": 102.9
+        },
+        "node": "Galen",
+        "node_id": "bus:16121",
+        "node_type": "bus_stop",
+        "onemap_walk_m": 2980.0,
+        "project_shortest_m": 304.8,
+        "response_status": 0,
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "source": "bounded_alternative_probe",
+        "state": "SCORED"
+      }
+    ],
+    "506858": [
+      {
+        "direct_distance_m": 166.9,
+        "endpoint_offsets_m": {
+          "end_m": 2.4,
+          "reverse_end_m": 164.6,
+          "reverse_start_m": 311.5,
+          "start_m": 144.6
+        },
+        "node": "Parc Olympia",
+        "node_id": "bus:98299",
+        "node_type": "bus_stop",
+        "onemap_walk_m": 1677.0,
+        "project_shortest_m": 184.1,
+        "response_status": 0,
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "source": "existing_validation_cache",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 194.8,
+        "endpoint_offsets_m": {
+          "end_m": 3.0,
+          "reverse_end_m": 197.4,
+          "reverse_start_m": 325.1,
+          "start_m": 144.6
+        },
+        "node": "Opp Palm Isles",
+        "node_id": "bus:98291",
+        "node_type": "bus_stop",
+        "onemap_walk_m": 1736.0,
+        "project_shortest_m": 194.2,
+        "response_status": 0,
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "source": "bounded_alternative_probe",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 935.5,
+        "endpoint_offsets_m": {
+          "end_m": 2.8,
+          "reverse_end_m": 938.2,
+          "reverse_start_m": 798.6,
+          "start_m": 144.6
+        },
+        "node": "TAMPINES EAST MRT STATION Exit C",
+        "node_id": "mrt:21371",
+        "node_type": "mrt_lrt_exit",
+        "onemap_walk_m": 1112.0,
+        "project_shortest_m": 2130.7,
+        "response_status": 0,
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "source": "bounded_alternative_probe",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 946.8,
+        "endpoint_offsets_m": {
+          "end_m": 1.9,
+          "reverse_end_m": 948.6,
+          "reverse_start_m": 820.5,
+          "start_m": 144.6
+        },
+        "node": "TAMPINES EAST MRT STATION Exit D",
+        "node_id": "mrt:21154",
+        "node_type": "mrt_lrt_exit",
+        "onemap_walk_m": 1269.0,
+        "project_shortest_m": 2151.2,
+        "response_status": 0,
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "source": "bounded_alternative_probe",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 994.9,
+        "endpoint_offsets_m": {
+          "end_m": 1.1,
+          "reverse_end_m": 993.8,
+          "reverse_start_m": 858.2,
+          "start_m": 144.6
+        },
+        "node": "TAMPINES EAST MRT STATION Exit B",
+        "node_id": "mrt:21533",
+        "node_type": "mrt_lrt_exit",
+        "onemap_walk_m": 1211.0,
+        "project_shortest_m": 2225.8,
+        "response_status": 0,
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "source": "bounded_alternative_probe",
+        "state": "SCORED_PARTIAL"
+      }
+    ]
+  },
+  "artifacts": {
+    "alternative_probe_tmp": "tmp/onemap_alternative_stop_probe_20261010_01",
+    "mattar_probe_tmp": "tmp/onemap_mattar_route_probe_20261010_01",
+    "official_report": "qa\\revamp-r1\\post-rescore-20261001\\onemap_validation_cached_report_provenance_fixed_20261010.json"
+  },
+  "bundle": "generated_20261010_full_rescore_phase4_merged",
+  "created_at": "2026-10-10T09:56:38.167354+00:00",
+  "invalid_098138": {
+    "collapsed_geometry_point": [
+      1.26108,
+      103.82349
+    ],
+    "geometry_endpoint_offsets_m": {
+      "end_m": 567.8,
+      "reverse_end_m": 653.8,
+      "reverse_start_m": 567.8,
+      "start_m": 653.8
+    },
+    "geometry_point_count": 2,
+    "postal": "098138",
+    "reason": "missing_or_non_positive_distance",
+    "repeat_response_confirmed": true,
+    "response_status": 0,
+    "status_message": "Found route between points",
+    "total_distance_m": 0,
+    "total_time_s": 0
+  },
+  "mattar_exit_a_routes": [
+    {
+      "direct_distance_m": 706.3,
+      "onemap_walk_m": 907.0,
+      "postal": "348609",
+      "project_probe_estimate_range_m": [
+        912,
+        922
+      ],
+      "response_status": 0,
+      "target": "MATTAR MRT STATION Exit A"
+    },
+    {
+      "direct_distance_m": 701.7,
+      "onemap_walk_m": 914.0,
+      "postal": "348610",
+      "project_probe_estimate_range_m": [
+        912,
+        922
+      ],
+      "response_status": 0,
+      "target": "MATTAR MRT STATION Exit A"
+    },
+    {
+      "direct_distance_m": 698.1,
+      "onemap_walk_m": 920.0,
+      "postal": "348611",
+      "project_probe_estimate_range_m": [
+        912,
+        922
+      ],
+      "response_status": 0,
+      "target": "MATTAR MRT STATION Exit A"
+    },
+    {
+      "direct_distance_m": 694.3,
+      "onemap_walk_m": 926.0,
+      "postal": "348612",
+      "project_probe_estimate_range_m": [
+        912,
+        922
+      ],
+      "response_status": 0,
+      "target": "MATTAR MRT STATION Exit A"
+    }
+  ],
+  "official_gate": {
+    "filtered_rows": 1900,
+    "invalid_cache_results": 1,
+    "median_abs_pct_delta": 16.211,
+    "median_limit_pct": 12.0,
+    "p95_abs_pct_delta": 73.441,
+    "p95_limit_pct": 100.0,
+    "passed": false,
+    "positive_cached_results": 1999,
+    "sample_size": 2000
+  },
+  "policy_changes": {
+    "bundle_changed": false,
+    "gate_changed": false,
+    "pointer_changed": false,
+    "scores_changed": false,
+    "thresholds_changed": false
+  },
+  "purpose": "diagnostic_only_not_official_gate",
+  "route_geometry_coverage": {
+    "exact_gate_rows_with_geometry": 1900,
+    "max_endpoint_offset_threshold_counts": {
+      "10": {
+        "all_positive": 1201,
+        "gate_rows": 1108
+      },
+      "100": {
+        "all_positive": 30,
+        "gate_rows": 19
+      },
+      "25": {
+        "all_positive": 549,
+        "gate_rows": 467
+      },
+      "50": {
+        "all_positive": 195,
+        "gate_rows": 158
+      }
+    },
+    "positive_rows_with_geometry": 1999
+  },
+  "snap_compensation_diagnostic": {
+    "method": "add straight-line offsets from query coordinates to first/last OneMap route geometry points; diagnostic only",
+    "passes_official_gate": false,
+    "reapplied_existing_distance_sanity": {
+      "count": 1995,
+      "median_abs_pct_delta": 13.175,
+      "p95_abs_pct_delta": 70.207
+    },
+    "reapplied_gate_row_count": 1995,
+    "same_original_gate_rows": {
+      "count": 1900,
+      "median_abs_pct_delta": 13.099,
+      "p95_abs_pct_delta": 69.947
+    }
+  }
+}

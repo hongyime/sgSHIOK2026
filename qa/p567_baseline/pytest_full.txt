@@ -1,0 +1,56 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\sgSHIOK2026
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.14.2, hypothesis-6.161.5
+collected 437 items
+
+tests\test_agent_docs.py .                                               [  0%]
+tests\test_analysis_scripts.py .........                                 [  2%]
+tests\test_attribution.py .                                              [  2%]
+tests\test_audit_current_bundle.py ........                              [  4%]
+tests\test_audited_shelter_corrections.py ..                             [  4%]
+tests\test_batch_plan.py ..........                                      [  7%]
+tests\test_bus.py ...                                                    [  7%]
+tests\test_bus_arrivals.py .....                                         [  8%]
+tests\test_compare_targeted_scores.py ............                       [ 11%]
+tests\test_connector_candidates.py ....                                  [ 12%]
+tests\test_diagnose_bus_connectors.py .........                          [ 14%]
+tests\test_env.py ..                                                     [ 15%]
+tests\test_export.py ......................................              [ 23%]
+tests\test_fetch.py ......................                               [ 28%]
+tests\test_geocode_universe.py ......                                    [ 30%]
+tests\test_hdb_void_deck_inference.py .............                      [ 33%]
+tests\test_heat_presentation_analysis.py ....                            [ 34%]
+tests\test_lamp_overlay.py ....                                          [ 35%]
+tests\test_manifest_schema.py .                                          [ 35%]
+tests\test_mayflower_qa_summary.py ....                                  [ 36%]
+tests\test_network_preflight.py .....                                    [ 37%]
+tests\test_network_qa.py .....                                           [ 38%]
+tests\test_onemap_validation.py .........................                [ 44%]
+tests\test_osm_tags.py ....                                              [ 45%]
+tests\test_overture_addresses.py ......                                  [ 46%]
+tests\test_partial_resnap_rescore.py ....                                [ 47%]
+tests\test_postal_universe.py ................                           [ 51%]
+tests\test_production_readiness.py ..........................            [ 56%]
+tests\test_promote_audited_shelter_corrections.py ...                    [ 57%]
+tests\test_publish.py ....                                               [ 58%]
+tests\test_readme.py ....                                                [ 59%]
+tests\test_rebuild_network_debug.py ..                                   [ 59%]
+tests\test_replay_onemap_outliers.py ...........                         [ 62%]
+tests\test_repo_integrity.py .......                                     [ 64%]
+tests\test_route_feedback.py .....                                       [ 65%]
+tests\test_routing.py ........                                           [ 67%]
+tests\test_run.py ................                                       [ 70%]
+tests\test_score_batch.py .........                                      [ 72%]
+tests\test_scoring.py ............                                       [ 75%]
+tests\test_scoring_integration.py ...................................... [ 84%]
+.........................                                                [ 89%]
+tests\test_shade.py ......                                               [ 91%]
+tests\test_shelter_skeleton.py ..                                        [ 91%]
+tests\test_stub.py .                                                     [ 91%]
+tests\test_targeted_bundle_refresh.py ............                       [ 94%]
+tests\test_triage_onemap_outliers.py .......................             [100%]
+
+======================= 437 passed in 652.97s (0:10:52) =======================

@@ -1,0 +1,1943 @@
+[
+  {
+    "best_node": {
+      "exit": "Exit A",
+      "name": "RAFFLES PLACE MRT STATION Exit A",
+      "routed_m": 367.1,
+      "snap_distance_m": 4.3,
+      "station": "RAFFLES PLACE MRT STATION",
+      "straight_line_m": 250.6,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 181.8,
+        "geometry_ref": "048508_bus:05319",
+        "node_id": "bus:05319",
+        "node_name": "OCBC Ctr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 344.6,
+          "shortest_m": 344.6
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 191.3,
+        "geometry_ref": "048508_mrt:21527",
+        "node_id": "mrt:21527",
+        "node_name": "RAFFLES PLACE MRT STATION Exit G",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.039,
+          "sheltered_m": 272.4,
+          "shortest_m": 272.4
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 195.2,
+        "geometry_ref": "048508_mrt:21524",
+        "node_id": "mrt:21524",
+        "node_name": "RAFFLES PLACE MRT STATION Exit H",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 222.8,
+          "shortest_m": 222.8
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 216.7,
+        "geometry_ref": "048508_mrt:21526",
+        "node_id": "mrt:21526",
+        "node_name": "RAFFLES PLACE MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.044,
+          "sheltered_m": 304.0,
+          "shortest_m": 304.0
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 242.6,
+        "geometry_ref": "048508_bus:05029",
+        "node_id": "bus:05029",
+        "node_name": "Boat Quay",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 376.7,
+          "shortest_m": 376.7
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28505, 103.85065",
+        "len_m": 367.1,
+        "location": {
+          "lat": 1.285049,
+          "lon": 103.850652
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 4.3,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 16.3,
+      "heat_comfort_m": 48.8,
+      "heat_comfort_ratio": 0.133,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 11.9,
+      "routing_type": "sheltered",
+      "shade_m": 97.6,
+      "shade_ratio": 0.266,
+      "sheltered_m": 367.1,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 367.1,
+      "shortest_shade_ratio": 0.266
+    },
+    "postal": "048508",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 2
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 10,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 2,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 25.6,
+            "direct_m": 216.7,
+            "exit": "Exit B",
+            "name": "RAFFLES PLACE MRT STATION Exit B",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 304.0,
+            "station": "RAFFLES PLACE MRT STATION"
+          },
+          {
+            "connector_m": 44.7,
+            "direct_m": 195.2,
+            "exit": "Exit H",
+            "name": "RAFFLES PLACE MRT STATION Exit H",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 222.8,
+            "station": "RAFFLES PLACE MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 11.9,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 12,
+        "candidate_scores": 12,
+        "nearest_routed_m": 253.9,
+        "route_results": 12,
+        "routes_within_access_range": 12
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "f222a679eee23c36b9201a2f",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 10
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "RAFFLES PLACE MRT STATION Exit A",
+          "routed_m": 367.1,
+          "snap_distance_m": 4.3,
+          "station": "RAFFLES PLACE MRT STATION",
+          "straight_line_m": 250.6,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28505, 103.85065",
+            "len_m": 367.1,
+            "location": {
+              "lat": 1.285049,
+              "lon": 103.850652
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 4.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 16.3,
+          "heat_comfort_m": 48.8,
+          "heat_comfort_ratio": 0.133,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 11.9,
+          "routing_type": "sheltered",
+          "shade_m": 97.6,
+          "shade_ratio": 0.266,
+          "sheltered_m": 367.1,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 367.1,
+          "shortest_shade_ratio": 0.266
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 13.3,
+          "rain": 0.0
+        },
+        "total": 41.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "05319",
+          "name": "OCBC Ctr",
+          "routed_m": 344.6,
+          "snap_distance_m": 9.5,
+          "station": "OCBC Ctr",
+          "straight_line_m": 181.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28487, 103.84970",
+            "len_m": 344.6,
+            "location": {
+              "lat": 1.284866,
+              "lon": 103.849702
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 9.5,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 21.4,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 11.9,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 344.6,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 344.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 39.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "RAFFLES PLACE MRT STATION Exit A",
+          "routed_m": 367.1,
+          "snap_distance_m": 4.3,
+          "station": "RAFFLES PLACE MRT STATION",
+          "straight_line_m": 250.6,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28505, 103.85065",
+            "len_m": 367.1,
+            "location": {
+              "lat": 1.285049,
+              "lon": 103.850652
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 4.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 16.3,
+          "heat_comfort_m": 48.8,
+          "heat_comfort_ratio": 0.133,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 11.9,
+          "routing_type": "sheltered",
+          "shade_m": 97.6,
+          "shade_ratio": 0.266,
+          "sheltered_m": 367.1,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 367.1,
+          "shortest_shade_ratio": 0.266
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 13.3,
+          "rain": 0.0
+        },
+        "total": 41.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 0.0,
+      "crossing": 80.0,
+      "heat": 13.3,
+      "rain": 0.0
+    },
+    "total": 41.0
+  },
+  {
+    "best_node": {
+      "exit": "Exit A",
+      "name": "RAFFLES PLACE MRT STATION Exit A",
+      "routed_m": 404.0,
+      "snap_distance_m": 4.3,
+      "station": "RAFFLES PLACE MRT STATION",
+      "straight_line_m": 317.8,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 168.3,
+        "geometry_ref": "048815_bus:05319",
+        "node_id": "bus:05319",
+        "node_name": "OCBC Ctr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 168.3,
+          "shortest_m": 168.3
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 173.3,
+        "geometry_ref": "048815_bus:05029",
+        "node_id": "bus:05029",
+        "node_name": "Boat Quay",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 271.8,
+          "shortest_m": 271.8
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 270.3,
+        "geometry_ref": "048815_mrt:21527",
+        "node_id": "mrt:21527",
+        "node_name": "RAFFLES PLACE MRT STATION Exit G",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.033,
+          "sheltered_m": 320.5,
+          "shortest_m": 320.5
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 276.5,
+        "geometry_ref": "048815_mrt:21524",
+        "node_id": "mrt:21524",
+        "node_name": "RAFFLES PLACE MRT STATION Exit H",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 336.1,
+          "shortest_m": 336.1
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 290.9,
+        "geometry_ref": "048815_mrt:21526",
+        "node_id": "mrt:21526",
+        "node_name": "RAFFLES PLACE MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.039,
+          "sheltered_m": 340.9,
+          "shortest_m": 340.9
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28512, 103.85047",
+        "len_m": 404.0,
+        "location": {
+          "lat": 1.285116,
+          "lon": 103.85047
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 4.3,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 20.4,
+      "heat_comfort_m": 48.8,
+      "heat_comfort_ratio": 0.121,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 16.1,
+      "routing_type": "sheltered",
+      "shade_m": 97.6,
+      "shade_ratio": 0.242,
+      "sheltered_m": 404.0,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 404.0,
+      "shortest_shade_ratio": 0.242
+    },
+    "postal": "048815",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.387,
+        "nearest_routed_m": 249.7,
+        "routed_stop_count": 1,
+        "service_count": 14,
+        "straight_line_stop_count": 2
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 11,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 1.6,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 168.3,
+        "nearest_graph_routed_m": 374.6,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 2,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 25.6,
+            "direct_m": 290.9,
+            "exit": "Exit B",
+            "name": "RAFFLES PLACE MRT STATION Exit B",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 340.9,
+            "station": "RAFFLES PLACE MRT STATION"
+          },
+          {
+            "connector_m": 44.7,
+            "direct_m": 276.5,
+            "exit": "Exit H",
+            "name": "RAFFLES PLACE MRT STATION Exit H",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 336.1,
+            "station": "RAFFLES PLACE MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 16.1,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 12,
+        "candidate_scores": 12,
+        "nearest_routed_m": 249.7,
+        "route_results": 12,
+        "routes_within_access_range": 12
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "65e854f32789404586589357",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 10
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "RAFFLES PLACE MRT STATION Exit A",
+          "routed_m": 404.0,
+          "snap_distance_m": 4.3,
+          "station": "RAFFLES PLACE MRT STATION",
+          "straight_line_m": 317.8,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28512, 103.85047",
+            "len_m": 404.0,
+            "location": {
+              "lat": 1.285116,
+              "lon": 103.85047
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 4.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 20.4,
+          "heat_comfort_m": 48.8,
+          "heat_comfort_ratio": 0.121,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 16.1,
+          "routing_type": "sheltered",
+          "shade_m": 97.6,
+          "shade_ratio": 0.242,
+          "sheltered_m": 404.0,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 404.0,
+          "shortest_shade_ratio": 0.242
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 99.4,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 12.1,
+          "rain": 0.0
+        },
+        "total": 60.6
+      },
+      "bus": {
+        "best_node": {
+          "exit": "05319",
+          "name": "OCBC Ctr",
+          "routed_m": null,
+          "snap_distance_m": 9.5,
+          "station": "OCBC Ctr",
+          "straight_line_m": 168.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 168.3,
+          "shortest_m": 168.3
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 55.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "RAFFLES PLACE MRT STATION Exit A",
+          "routed_m": 404.0,
+          "snap_distance_m": 4.3,
+          "station": "RAFFLES PLACE MRT STATION",
+          "straight_line_m": 317.8,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28512, 103.85047",
+            "len_m": 404.0,
+            "location": {
+              "lat": 1.285116,
+              "lon": 103.85047
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 4.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 20.4,
+          "heat_comfort_m": 48.8,
+          "heat_comfort_ratio": 0.121,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 16.1,
+          "routing_type": "sheltered",
+          "shade_m": 97.6,
+          "shade_ratio": 0.242,
+          "sheltered_m": 404.0,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 404.0,
+          "shortest_shade_ratio": 0.242
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 99.4,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 12.1,
+          "rain": 0.0
+        },
+        "total": 60.6
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 99.4,
+      "bus": 100.0,
+      "crossing": 80.0,
+      "heat": 12.1,
+      "rain": 0.0
+    },
+    "total": 60.6
+  },
+  {
+    "best_node": {
+      "exit": "Exit A",
+      "name": "RAFFLES PLACE MRT STATION Exit A",
+      "routed_m": 404.0,
+      "snap_distance_m": 4.3,
+      "station": "RAFFLES PLACE MRT STATION",
+      "straight_line_m": 322.6,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 168.7,
+        "geometry_ref": "048816_bus:05029",
+        "node_id": "bus:05029",
+        "node_name": "Boat Quay",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 271.9,
+          "shortest_m": 271.9
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 170.4,
+        "geometry_ref": "048816_bus:05319",
+        "node_id": "bus:05319",
+        "node_name": "OCBC Ctr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 170.4,
+          "shortest_m": 170.4
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 275.1,
+        "geometry_ref": "048816_mrt:21527",
+        "node_id": "mrt:21527",
+        "node_name": "RAFFLES PLACE MRT STATION Exit G",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.033,
+          "sheltered_m": 320.6,
+          "shortest_m": 320.6
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 281.3,
+        "geometry_ref": "048816_mrt:21524",
+        "node_id": "mrt:21524",
+        "node_name": "RAFFLES PLACE MRT STATION Exit H",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 336.1,
+          "shortest_m": 336.1
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 295.7,
+        "geometry_ref": "048816_mrt:21526",
+        "node_id": "mrt:21526",
+        "node_name": "RAFFLES PLACE MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.039,
+          "sheltered_m": 341.0,
+          "shortest_m": 341.0
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28512, 103.85047",
+        "len_m": 404.0,
+        "location": {
+          "lat": 1.285117,
+          "lon": 103.850469
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 4.3,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 20.5,
+      "heat_comfort_m": 48.8,
+      "heat_comfort_ratio": 0.121,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 16.1,
+      "routing_type": "sheltered",
+      "shade_m": 97.6,
+      "shade_ratio": 0.242,
+      "sheltered_m": 404.0,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 404.0,
+      "shortest_shade_ratio": 0.242
+    },
+    "postal": "048816",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.387,
+        "nearest_routed_m": 249.7,
+        "routed_stop_count": 1,
+        "service_count": 14,
+        "straight_line_stop_count": 2
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 11,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 1.6,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 170.4,
+        "nearest_graph_routed_m": 374.6,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 2,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 25.6,
+            "direct_m": 295.7,
+            "exit": "Exit B",
+            "name": "RAFFLES PLACE MRT STATION Exit B",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 341.0,
+            "station": "RAFFLES PLACE MRT STATION"
+          },
+          {
+            "connector_m": 44.7,
+            "direct_m": 281.3,
+            "exit": "Exit H",
+            "name": "RAFFLES PLACE MRT STATION Exit H",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 336.1,
+            "station": "RAFFLES PLACE MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 16.1,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 12,
+        "candidate_scores": 12,
+        "nearest_routed_m": 249.7,
+        "route_results": 12,
+        "routes_within_access_range": 12
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "f222a679eee23c36b9201a2f",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 10
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "RAFFLES PLACE MRT STATION Exit A",
+          "routed_m": 404.0,
+          "snap_distance_m": 4.3,
+          "station": "RAFFLES PLACE MRT STATION",
+          "straight_line_m": 322.6,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28512, 103.85047",
+            "len_m": 404.0,
+            "location": {
+              "lat": 1.285117,
+              "lon": 103.850469
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 4.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 20.5,
+          "heat_comfort_m": 48.8,
+          "heat_comfort_ratio": 0.121,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 16.1,
+          "routing_type": "sheltered",
+          "shade_m": 97.6,
+          "shade_ratio": 0.242,
+          "sheltered_m": 404.0,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 404.0,
+          "shortest_shade_ratio": 0.242
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 99.4,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 12.1,
+          "rain": 0.0
+        },
+        "total": 60.6
+      },
+      "bus": {
+        "best_node": {
+          "exit": "05319",
+          "name": "OCBC Ctr",
+          "routed_m": null,
+          "snap_distance_m": 9.5,
+          "station": "OCBC Ctr",
+          "straight_line_m": 170.4,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 170.4,
+          "shortest_m": 170.4
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 55.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "RAFFLES PLACE MRT STATION Exit A",
+          "routed_m": 404.0,
+          "snap_distance_m": 4.3,
+          "station": "RAFFLES PLACE MRT STATION",
+          "straight_line_m": 322.6,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28512, 103.85047",
+            "len_m": 404.0,
+            "location": {
+              "lat": 1.285117,
+              "lon": 103.850469
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 4.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 20.5,
+          "heat_comfort_m": 48.8,
+          "heat_comfort_ratio": 0.121,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 16.1,
+          "routing_type": "sheltered",
+          "shade_m": 97.6,
+          "shade_ratio": 0.242,
+          "sheltered_m": 404.0,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 404.0,
+          "shortest_shade_ratio": 0.242
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 99.4,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 12.1,
+          "rain": 0.0
+        },
+        "total": 60.6
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 99.4,
+      "bus": 100.0,
+      "crossing": 80.0,
+      "heat": 12.1,
+      "rain": 0.0
+    },
+    "total": 60.6
+  },
+  {
+    "best_node": {
+      "exit": "Exit H",
+      "name": "RAFFLES PLACE MRT STATION Exit H",
+      "routed_m": 356.9,
+      "snap_distance_m": 8.0,
+      "station": "RAFFLES PLACE MRT STATION",
+      "straight_line_m": 285.6,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 163.6,
+        "geometry_ref": "048817_bus:05029",
+        "node_id": "bus:05029",
+        "node_name": "Boat Quay",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 253.9,
+          "shortest_m": 253.9
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 174.0,
+        "geometry_ref": "048817_bus:05319",
+        "node_id": "bus:05319",
+        "node_name": "OCBC Ctr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 174.0,
+          "shortest_m": 174.0
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 279.7,
+        "geometry_ref": "048817_mrt:21527",
+        "node_id": "mrt:21527",
+        "node_name": "RAFFLES PLACE MRT STATION Exit G",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.031,
+          "sheltered_m": 341.3,
+          "shortest_m": 341.3
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 285.6,
+        "geometry_ref": "048817_mrt:21524",
+        "node_id": "mrt:21524",
+        "node_name": "RAFFLES PLACE MRT STATION Exit H",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 356.9,
+          "shortest_m": 356.9
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 300.6,
+        "geometry_ref": "048817_mrt:21526",
+        "node_id": "mrt:21526",
+        "node_name": "RAFFLES PLACE MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.037,
+          "sheltered_m": 361.7,
+          "shortest_m": 361.7
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28570, 103.85033",
+        "len_m": 356.9,
+        "location": {
+          "lat": 1.285704,
+          "lon": 103.850332
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 0.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 14.8,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 44.7,
+      "origin_snap_connector_m": 14.8,
+      "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 356.9,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 356.9,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048817",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.387,
+        "nearest_routed_m": 233.0,
+        "routed_stop_count": 1,
+        "service_count": 14,
+        "straight_line_stop_count": 2
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 11,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 1.6,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 174.0,
+        "nearest_graph_routed_m": 395.4,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 2,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 25.6,
+            "direct_m": 300.6,
+            "exit": "Exit B",
+            "name": "RAFFLES PLACE MRT STATION Exit B",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 361.7,
+            "station": "RAFFLES PLACE MRT STATION"
+          },
+          {
+            "connector_m": 44.7,
+            "direct_m": 285.6,
+            "exit": "Exit H",
+            "name": "RAFFLES PLACE MRT STATION Exit H",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 356.9,
+            "station": "RAFFLES PLACE MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 14.8,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 12,
+        "candidate_scores": 12,
+        "nearest_routed_m": 233.0,
+        "route_results": 12,
+        "routes_within_access_range": 12
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "65e854f32789404586589357",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 10
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit H",
+          "name": "RAFFLES PLACE MRT STATION Exit H",
+          "routed_m": 356.9,
+          "snap_distance_m": 8.0,
+          "station": "RAFFLES PLACE MRT STATION",
+          "straight_line_m": 285.6,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28570, 103.85033",
+            "len_m": 356.9,
+            "location": {
+              "lat": 1.285704,
+              "lon": 103.850332
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 14.8,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 44.7,
+          "origin_snap_connector_m": 14.8,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 356.9,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 356.9,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "05319",
+          "name": "OCBC Ctr",
+          "routed_m": null,
+          "snap_distance_m": 9.5,
+          "station": "OCBC Ctr",
+          "straight_line_m": 174.0,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 174.0,
+          "shortest_m": 174.0
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 55.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit H",
+          "name": "RAFFLES PLACE MRT STATION Exit H",
+          "routed_m": 356.9,
+          "snap_distance_m": 8.0,
+          "station": "RAFFLES PLACE MRT STATION",
+          "straight_line_m": 285.6,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28570, 103.85033",
+            "len_m": 356.9,
+            "location": {
+              "lat": 1.285704,
+              "lon": 103.850332
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 14.8,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 44.7,
+          "origin_snap_connector_m": 14.8,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 356.9,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 356.9,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 60.0
+  },
+  {
+    "best_node": {
+      "exit": "Exit H",
+      "name": "RAFFLES PLACE MRT STATION Exit H",
+      "routed_m": 351.2,
+      "snap_distance_m": 8.0,
+      "station": "RAFFLES PLACE MRT STATION",
+      "straight_line_m": 295.3,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 154.9,
+        "geometry_ref": "048818_bus:05029",
+        "node_id": "bus:05029",
+        "node_name": "Boat Quay",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 248.2,
+          "shortest_m": 248.2
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 177.7,
+        "geometry_ref": "048818_bus:05319",
+        "node_id": "bus:05319",
+        "node_name": "OCBC Ctr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 177.7,
+          "shortest_m": 177.7
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 289.4,
+        "geometry_ref": "048818_mrt:21527",
+        "node_id": "mrt:21527",
+        "node_name": "RAFFLES PLACE MRT STATION Exit G",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.032,
+          "sheltered_m": 335.6,
+          "shortest_m": 335.6
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 295.3,
+        "geometry_ref": "048818_mrt:21524",
+        "node_id": "mrt:21524",
+        "node_name": "RAFFLES PLACE MRT STATION Exit H",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 351.2,
+          "shortest_m": 351.2
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 304.9,
+        "geometry_ref": "048818_bus:05129",
+        "node_id": "bus:05129",
+        "node_name": "Opp One Upp Pickering",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 406.8,
+          "shortest_m": 406.8
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.28570, 103.85035",
+        "len_m": 351.2,
+        "location": {
+          "lat": 1.2857,
+          "lon": 103.85035
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 0.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 9.2,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 44.7,
+      "origin_snap_connector_m": 9.2,
+      "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 351.2,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 351.2,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "048818",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.387,
+        "nearest_routed_m": 233.0,
+        "routed_stop_count": 1,
+        "service_count": 14,
+        "straight_line_stop_count": 3
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 12,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 1.6,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 177.7,
+        "nearest_graph_routed_m": 389.7,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 2,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 25.6,
+            "direct_m": 310.2,
+            "exit": "Exit B",
+            "name": "RAFFLES PLACE MRT STATION Exit B",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 356.0,
+            "station": "RAFFLES PLACE MRT STATION"
+          },
+          {
+            "connector_m": 44.7,
+            "direct_m": 295.3,
+            "exit": "Exit H",
+            "name": "RAFFLES PLACE MRT STATION Exit H",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 351.2,
+            "station": "RAFFLES PLACE MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 9.2,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 13,
+        "candidate_scores": 13,
+        "nearest_routed_m": 233.0,
+        "route_results": 13,
+        "routes_within_access_range": 13
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "f222a679eee23c36b9201a2f",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 10
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit H",
+          "name": "RAFFLES PLACE MRT STATION Exit H",
+          "routed_m": 351.2,
+          "snap_distance_m": 8.0,
+          "station": "RAFFLES PLACE MRT STATION",
+          "straight_line_m": 295.3,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28570, 103.85035",
+            "len_m": 351.2,
+            "location": {
+              "lat": 1.2857,
+              "lon": 103.85035
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 9.2,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 44.7,
+          "origin_snap_connector_m": 9.2,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 351.2,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 351.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "05029",
+          "name": "Boat Quay",
+          "routed_m": 248.2,
+          "snap_distance_m": 6.0,
+          "station": "Boat Quay",
+          "straight_line_m": 154.9,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28646, 103.84829",
+            "len_m": 248.2,
+            "location": {
+              "lat": 1.286458,
+              "lon": 103.848294
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 6.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 15.2,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 9.2,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 248.2,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 248.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 59.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit H",
+          "name": "RAFFLES PLACE MRT STATION Exit H",
+          "routed_m": 351.2,
+          "snap_distance_m": 8.0,
+          "station": "RAFFLES PLACE MRT STATION",
+          "straight_line_m": 295.3,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.28570, 103.85035",
+            "len_m": 351.2,
+            "location": {
+              "lat": 1.2857,
+              "lon": 103.85035
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 9.2,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 44.7,
+          "origin_snap_connector_m": 9.2,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 351.2,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 351.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 60.0
+  }
+]

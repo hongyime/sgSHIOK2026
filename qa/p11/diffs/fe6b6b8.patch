@@ -1,0 +1,158 @@
+commit fe6b6b8e82bbb1053f1998044bf2cc14917355f9
+Author:     b <66017805+bryanseah234@users.noreply.github.com>
+AuthorDate: Fri Aug 14 18:11:08 2026 +0800
+Commit:     b <66017805+bryanseah234@users.noreply.github.com>
+CommitDate: Fri Aug 14 18:11:08 2026 +0800
+
+    fix: summarize failed OneMap readiness criteria
+
+diff --git a/scripts/production_readiness.py b/scripts/production_readiness.py
+index 1d7257e..7f65aaf 100644
+--- a/scripts/production_readiness.py
++++ b/scripts/production_readiness.py
+@@ -274,6 +274,60 @@ def onemap_subset_status(report: dict[str, Any]) -> dict[str, Any]:
+     }
+ 
+ 
++def onemap_failure_summary(
++    report: dict[str, Any],
++    *,
++    median: Any,
++    p95: Any,
++    median_max: Any,
++    p95_max: Any,
++    failing_subsets: list[dict[str, Any]],
++) -> str:
++    if report.get("gate_passed") is True:
++        return ""
++
++    failing_criteria: list[str] = []
++    complete_cache_coverage = report.get("complete_cache_coverage")
++    if not isinstance(complete_cache_coverage, bool):
++        sample_size = report.get("sample_size")
++        cached_results = report.get("cached_results")
++        missing_results = report.get("missing_cache_results", 0)
++        invalid_results = report.get("invalid_cache_results", 0)
++        retryable_results = report.get("retryable_cache_results", 0)
++        if isinstance(sample_size, int) and isinstance(cached_results, int):
++            complete_cache_coverage = (
++                cached_results == sample_size
++                and missing_results == 0
++                and invalid_results == 0
++                and retryable_results == 0
++            )
++    if complete_cache_coverage is False:
++        failing_criteria.append("complete cache coverage")
++    if (
++        isinstance(median, int | float)
++        and isinstance(median_max, int | float)
++        and float(median) > float(median_max)
++    ):
++        failing_criteria.append("median abs delta threshold")
++    if (
++        isinstance(p95, int | float)
++        and isinstance(p95_max, int | float)
++        and float(p95) > float(p95_max)
++    ):
++        failing_criteria.append("p95 abs delta threshold")
++    if failing_subsets:
++        failing_criteria.append("subset thresholds")
++
++    if not failing_criteria:
++        return ""
++
++    details = f"; failing criteria: {', '.join(failing_criteria)}"
++    if failing_subsets:
++        subset_names = ", ".join(str(item["subset"]) for item in failing_subsets)
++        details += f"; failing subsets: {subset_names}"
++    return details
++
++
+ def onemap_validation_status(
+     qa_dir: Path,
+     *,
+@@ -379,6 +433,14 @@ def onemap_validation_status(
+         f", missing cache results {report.get('missing_cache_results')}, "
+         f"invalid cache results {report.get('invalid_cache_results')}"
+     )
++    summary += onemap_failure_summary(
++        report,
++        median=median,
++        p95=p95,
++        median_max=median_max,
++        p95_max=p95_max,
++        failing_subsets=subset_status["failing_subset_order"],
++    )
+ 
+     return {
+         "state": state,
+diff --git a/tests/test_production_readiness.py b/tests/test_production_readiness.py
+index 67b3e2b..29c02c7 100644
+--- a/tests/test_production_readiness.py
++++ b/tests/test_production_readiness.py
+@@ -245,7 +245,7 @@ def test_build_readiness_report_summarizes_failed_onemap_gate(tmp_path: Path):
+             "p95_abs_pct_delta": 94.037,
+             "thresholds": {
+                 "median_abs_pct_delta_max": 10.0,
+-                "p95_abs_pct_delta_max": 25.0,
++                "p95_abs_pct_delta_max": 100.0,
+             },
+             "subset_summary": {
+                 "graph_routed_mrt_lrt": {
+@@ -254,16 +254,24 @@ def test_build_readiness_report_summarizes_failed_onemap_gate(tmp_path: Path):
+                     "p95_abs_pct_delta": 59.114,
+                     "median_abs_delta_m": 42.5,
+                     "p95_abs_delta_m": 351.5,
+-                    "thresholds_passed": False,
++                    "thresholds_passed": True,
+                 },
+                 "endpoint_connector": {
+                     "count": 19,
+                     "median_abs_pct_delta": 77.358,
+-                    "p95_abs_pct_delta": 202.379,
++                    "p95_abs_pct_delta": 80.206,
+                     "median_abs_delta_m": 271.4,
+                     "p95_abs_delta_m": 1161.4,
+                     "thresholds_passed": False,
+                 },
++                "graph_routed_bus_stop": {
++                    "count": 123,
++                    "median_abs_pct_delta": 15.988,
++                    "p95_abs_pct_delta": 76.321,
++                    "median_abs_delta_m": 91.2,
++                    "p95_abs_delta_m": 812.0,
++                    "thresholds_passed": False,
++                },
+                 "unused_passed_subset": {
+                     "count": 1,
+                     "median_abs_pct_delta": 1.0,
+@@ -303,7 +311,7 @@ def test_build_readiness_report_summarizes_failed_onemap_gate(tmp_path: Path):
+     assert gate["subset_summary"]["graph_routed_mrt_lrt"]["p95_abs_pct_delta"] == 59.114
+     assert [item["subset"] for item in gate["failing_subset_order"]] == [
+         "endpoint_connector",
+-        "graph_routed_mrt_lrt",
++        "graph_routed_bus_stop",
+     ]
+     assert gate["failing_subset_order"][0]["p95_abs_delta_m"] == 1161.4
+     assert "failed" in report["features"]["not_incorporated"]["onemap_walk_validation_gate"]
+@@ -311,6 +319,12 @@ def test_build_readiness_report_summarizes_failed_onemap_gate(tmp_path: Path):
+         report["features"]["not_incorporated"]["onemap_walk_validation_gate"]
+     )
+     assert "11.458%" in report["features"]["not_incorporated"]["onemap_walk_validation_gate"]
++    assert "failing criteria: complete cache coverage, median abs delta threshold" in (
++        gate["summary"]
++    )
++    assert "subset thresholds" in gate["summary"]
++    assert "p95 abs delta threshold" not in gate["summary"]
++    assert "failing subsets: endpoint_connector, graph_routed_bus_stop" in gate["summary"]
+ 
+ 
+ def test_build_readiness_report_reads_nested_release_onemap_reports(tmp_path: Path):
+@@ -413,6 +427,7 @@ def test_build_readiness_report_reads_nested_release_onemap_reports(tmp_path: Pa
+     assert gate["fresh_for_active_bundle"] is True
+     assert gate["cached_results"] == 95095
+     assert gate["invalid_cache_results"] == 62
++    assert gate["summary"].endswith("failing criteria: complete cache coverage")
+     assert report["release_gate_summary"]["checks"]["onemap_validation_same_bundle_fresh"] is False
+     assert report["release_gate_summary"]["checks"]["onemap_validation_waived"] is False
+     assert report["release_gate_summary"]["required_owner_approvals"] == ["production_deploy"]

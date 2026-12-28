@@ -1,0 +1,248 @@
+{
+  "created_at": "2026-10-10T10:38:23.077466+00:00",
+  "purpose": "Read-only follow-up on two Bukit Timah bus-route delta clusters in the Phase 4 merged candidate.",
+  "bundle": "generated_20261010_full_rescore_phase4_merged",
+  "validation_source": "qa/revamp-r1/post-rescore-20261001/onemap_validation_cached_report_provenance_fixed_20261010.json",
+  "method": {
+    "route_type": "walk",
+    "coordinate_order": "latitude,longitude",
+    "live_request_pacing_sec": 2.0,
+    "selection": "candidate bundle bus stops for the exact validation postal origin"
+  },
+  "cohort_metrics": {
+    "area": "BUKIT_TIMAH",
+    "eligible_bus_rows": 46,
+    "median_abs_pct_delta": 75.477,
+    "project_shorter_than_onemap_rows": 33,
+    "regent_villa_rows": 19,
+    "regent_villa_all_project_shorter": true,
+    "regent_villa_candidate_walk_m_range": [
+      181.9,
+      241.6
+    ],
+    "regent_villa_onemap_walk_m_range": [
+      992,
+      1095
+    ]
+  },
+  "route_comparisons": [
+    {
+      "postal": "266270",
+      "origin": {
+        "lat": 1.32121,
+        "lon": 103.791545
+      },
+      "stop_id": "bus:11311",
+      "stop_name": "Hse No. 532",
+      "destination": {
+        "lat": 1.31989639,
+        "lon": 103.78918694
+      },
+      "candidate_walk_m": 481.4,
+      "onemap_walk_m": 1367,
+      "onemap_source": "live API this turn"
+    },
+    {
+      "postal": "266270",
+      "origin": {
+        "lat": 1.32121,
+        "lon": 103.791545
+      },
+      "stop_id": "bus:11319",
+      "stop_name": "Opp Hse No. 516",
+      "destination": {
+        "lat": 1.32030638,
+        "lon": 103.78959971
+      },
+      "candidate_walk_m": 438.6,
+      "onemap_walk_m": 1287,
+      "onemap_source": "live API this turn"
+    },
+    {
+      "postal": "266270",
+      "origin": {
+        "lat": 1.32121,
+        "lon": 103.791545
+      },
+      "stop_id": "bus:11321",
+      "stop_name": "Opp Regent Villa",
+      "destination": {
+        "lat": 1.32123139,
+        "lon": 103.79010361
+      },
+      "candidate_walk_m": 305.4,
+      "onemap_walk_m": 1187,
+      "onemap_source": "live API this turn"
+    },
+    {
+      "postal": "266270",
+      "origin": {
+        "lat": 1.32121,
+        "lon": 103.791545
+      },
+      "stop_id": "bus:11329",
+      "stop_name": "Regent Villa",
+      "destination": {
+        "lat": 1.322361,
+        "lon": 103.790981
+      },
+      "candidate_walk_m": 181.9,
+      "onemap_walk_m": 1017,
+      "onemap_source": "candidate validation cache",
+      "onemap_endpoint_snap_m": {
+        "start": 33.4,
+        "end": 0.2
+      }
+    },
+    {
+      "postal": "266270",
+      "origin": {
+        "lat": 1.32121,
+        "lon": 103.791545
+      },
+      "stop_id": "bus:11331",
+      "stop_name": "Opp Dynasty Gdn II",
+      "destination": {
+        "lat": 1.32320919,
+        "lon": 103.79144669
+      },
+      "candidate_walk_m": 268.4,
+      "onemap_walk_m": 922,
+      "onemap_source": "live API this turn"
+    },
+    {
+      "postal": "266759",
+      "origin": {
+        "lat": 1.319871,
+        "lon": 103.808373
+      },
+      "stop_id": "bus:11111",
+      "stop_name": "Farrer Rd Stn Exit B",
+      "destination": {
+        "lat": 1.31780157,
+        "lon": 103.80771867
+      },
+      "candidate_walk_m": 240.2,
+      "onemap_walk_m": 596,
+      "onemap_source": "live API this turn"
+    },
+    {
+      "postal": "266759",
+      "origin": {
+        "lat": 1.319871,
+        "lon": 103.808373
+      },
+      "stop_id": "bus:11119",
+      "stop_name": "Farrer Rd Stn Exit A",
+      "destination": {
+        "lat": 1.31747833,
+        "lon": 103.80785607
+      },
+      "candidate_walk_m": 270.8,
+      "onemap_walk_m": 622,
+      "onemap_source": "live API this turn"
+    },
+    {
+      "postal": "266759",
+      "origin": {
+        "lat": 1.319871,
+        "lon": 103.808373
+      },
+      "stop_id": "bus:41101",
+      "stop_name": "St. Margaret's Sec Sch",
+      "destination": {
+        "lat": 1.31908139,
+        "lon": 103.80921733
+      },
+      "candidate_walk_m": 157.5,
+      "onemap_walk_m": 785,
+      "onemap_source": "candidate validation cache",
+      "onemap_endpoint_snap_m": {
+        "start": 17.2,
+        "end": 0.4
+      }
+    },
+    {
+      "postal": "266759",
+      "origin": {
+        "lat": 1.319871,
+        "lon": 103.808373
+      },
+      "stop_id": "bus:41109",
+      "stop_name": "Opp St. Margaret's Sec Sch",
+      "destination": {
+        "lat": 1.31944667,
+        "lon": 103.81052861
+      },
+      "candidate_walk_m": 244.4,
+      "onemap_walk_m": 852,
+      "onemap_source": "live API this turn"
+    }
+  ],
+  "live_osm_way_checks": [
+    {
+      "way_id": 853620040,
+      "http_status": 200,
+      "tags": {
+        "highway": "footway"
+      }
+    },
+    {
+      "way_id": 853628623,
+      "http_status": 200,
+      "tags": {
+        "highway": "footway"
+      }
+    },
+    {
+      "way_id": 464960746,
+      "http_status": 200,
+      "tags": {
+        "highway": "residential",
+        "name": "Jalan Lim Tai See",
+        "sidewalk:both": "separate"
+      }
+    },
+    {
+      "way_id": 1433562285,
+      "http_status": 200,
+      "tags": {
+        "highway": "footway"
+      }
+    },
+    {
+      "way_id": 540456753,
+      "http_status": 200,
+      "tags": {
+        "highway": "service",
+        "sidewalk": "right",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "way_id": 540456760,
+      "http_status": 200,
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "way_id": 1328569887,
+      "http_status": 200,
+      "tags": {
+        "highway": "footway"
+      },
+      "observed_crossing_nodes": 6
+    },
+    {
+      "way_id": 746517607,
+      "http_status": 200,
+      "tags": {
+        "highway": "footway",
+        "covered": "yes"
+      },
+      "observed_bus_stop_ref": "41101"
+    }
+  ],
+  "interpretation": "The mismatch spans alternative stops at both local clusters; it is not explained by the single selected stop or large OneMap endpoint snap alone. The matched OSM ways exist and are mapped as footways, residential roads, or service roads; this verifies local map objects but does not prove ground-level access or which routing graph is correct. No evidence-backed scoring correction is established."
+}

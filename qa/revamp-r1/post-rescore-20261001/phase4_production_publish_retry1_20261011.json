@@ -1,0 +1,38 @@
+{
+  "bundle": "generated_20261010_full_rescore_phase4_merged",
+  "checks": {
+    "remote_configuration": {
+      "ok": true,
+      "outputDirectory": null,
+      "production_variable_keys_checked": [],
+      "project": {
+        "accountId": "team_ARK7HKobyCMp0PCArQTLxbz6",
+        "framework": "nextjs",
+        "id": "prj_y6GIQUdEyXXmtg3UTWkcJECKHdEE",
+        "name": "sgshiok",
+        "rootDirectory": "web"
+      }
+    },
+    "test_source_identity": {
+      "ok": true,
+      "revision": "643c862bd8b69157605952b2b2d9bde788401462",
+      "untrackedSources": []
+    }
+  },
+  "deploy_executed": false,
+  "errors": [
+    "UNSAFE_PATH: qa\\frontend-assets\\active-production-20261011-dpl_23q7z37TL8w4azb1kCJG22jq9GDW"
+  ],
+  "failed_step": "staging",
+  "mode": "production",
+  "ok": false,
+  "overlay": "lamp_posts_v1",
+  "production_smoke_verified": false,
+  "ready_to_submit": false,
+  "source_revision": "643c862bd8b69157605952b2b2d9bde788401462",
+  "state": "blocked_before_submission",
+  "target": {
+    "project": "sgshiok",
+    "scope": "theprawnvercel"
+  }
+}

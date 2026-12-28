@@ -1,0 +1,470 @@
+[
+  {
+    "best_node": {
+      "exit": "Exit B",
+      "name": "SOMERSET MRT STATION Exit B",
+      "routed_m": 150.6,
+      "snap_distance_m": 16.4,
+      "station": "SOMERSET MRT STATION",
+      "straight_line_m": 88.5,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 77.3,
+        "geometry_ref": "089665_mrt:21336",
+        "node_id": "mrt:21336",
+        "node_name": "SOMERSET MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 132.5,
+          "shortest_m": 132.5
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 88.5,
+        "geometry_ref": "089665_mrt:21508",
+        "node_id": "mrt:21508",
+        "node_name": "SOMERSET MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.42,
+          "detour_pct": 4.6,
+          "shade_ratio": 0.0,
+          "sheltered_m": 157.5,
+          "shortest_m": 150.6
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 109.9,
+        "geometry_ref": "089665_mrt:21261",
+        "node_id": "mrt:21261",
+        "node_name": "SOMERSET MRT STATION Exit C",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.186,
+          "detour_pct": 6.2,
+          "shade_ratio": 0.0,
+          "sheltered_m": 141.4,
+          "shortest_m": 133.2
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 155.9,
+        "geometry_ref": "089665_bus:09038",
+        "node_id": "bus:09038",
+        "node_name": "Opp Somerset Stn",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.468,
+          "detour_pct": 2.4,
+          "shade_ratio": 0.0,
+          "sheltered_m": 297.1,
+          "shortest_m": 290.1
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 172.1,
+        "geometry_ref": "089665_bus:09059",
+        "node_id": "bus:09059",
+        "node_name": "Somerset Youth Pk",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 231.1,
+          "shortest_m": 231.1
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.30052, 103.83797",
+        "len_m": 68.8,
+        "location": {
+          "lat": 1.300516,
+          "lon": 103.837973
+        }
+      },
+      {
+        "label": "exposed gap near 1.30057, 103.83841",
+        "len_m": 6.1,
+        "location": {
+          "lat": 1.300566,
+          "lon": 103.838409
+        }
+      },
+      {
+        "label": "exposed gap near 1.30084, 103.83848",
+        "len_m": 16.4,
+        "location": {
+          "lat": 1.300839,
+          "lon": 103.838477
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 66.1,
+      "covered_ratio": 0.42,
+      "destination_snap_connector_m": 16.4,
+      "detour_pct": 4.6,
+      "endpoint_snap_connector_m": 44.3,
+      "heat_comfort_m": 66.1,
+      "heat_comfort_ratio": 0.42,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 27.9,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 157.5,
+      "shortest_covered_ratio": 0.264,
+      "shortest_m": 150.6,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "089665",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.251,
+        "nearest_routed_m": 85.6,
+        "routed_stop_count": 2,
+        "service_count": 23,
+        "straight_line_stop_count": 4
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 6,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 2,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 0.32,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 236.4,
+        "nearest_graph_routed_m": 572.0,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 1,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 48.0,
+            "direct_m": 77.3,
+            "exit": "Exit A",
+            "name": "SOMERSET MRT STATION Exit A",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 132.5,
+            "station": "SOMERSET MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 27.9,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 8,
+        "candidate_scores": 7,
+        "nearest_routed_m": 85.6,
+        "route_results": 8,
+        "routes_within_access_range": 8
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "c414a291814de303e1cae20a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 4,
+        "mrt_lrt_exit_candidates": 4
+      },
+      "untrusted_bus_routes": {
+        "access_connector_trust_max_m": 40.0,
+        "access_connector_trust_min_ratio": 0.2,
+        "candidate_count": 1,
+        "endpoint_snap_guard_min_m": 25.0,
+        "endpoint_snap_guard_min_ratio": 0.6,
+        "examples": [
+          {
+            "bus_stop_code": "08121",
+            "direct_m": 111.0,
+            "name": "Somerset Stn",
+            "routed_m": 134.0,
+            "routing_type": "sheltered"
+          }
+        ],
+        "policy": "skipped_from_routed_scoring; long-detour bus candidates may still use partial direct fallback",
+        "reason_counts": {
+          "low_trust_bus_stop_road_centerline_route": 1
+        },
+        "road_centerline_guard_max_pedestrian_m": 25.0,
+        "road_centerline_guard_min_m": 50.0,
+        "road_centerline_guard_min_ratio": 0.5
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "SOMERSET MRT STATION Exit B",
+          "routed_m": 150.6,
+          "snap_distance_m": 16.4,
+          "station": "SOMERSET MRT STATION",
+          "straight_line_m": 88.5,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.30052, 103.83797",
+            "len_m": 68.8,
+            "location": {
+              "lat": 1.300516,
+              "lon": 103.837973
+            }
+          },
+          {
+            "label": "exposed gap near 1.30057, 103.83841",
+            "len_m": 6.1,
+            "location": {
+              "lat": 1.300566,
+              "lon": 103.838409
+            }
+          },
+          {
+            "label": "exposed gap near 1.30084, 103.83848",
+            "len_m": 16.4,
+            "location": {
+              "lat": 1.300839,
+              "lon": 103.838477
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 66.1,
+          "covered_ratio": 0.42,
+          "destination_snap_connector_m": 16.4,
+          "detour_pct": 4.6,
+          "endpoint_snap_connector_m": 44.3,
+          "heat_comfort_m": 66.1,
+          "heat_comfort_ratio": 0.42,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 27.9,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 157.5,
+          "shortest_covered_ratio": 0.264,
+          "shortest_m": 150.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 42.0,
+          "rain": 42.0
+        },
+        "total": 76.8
+      },
+      "bus": {
+        "best_node": {
+          "exit": "09059",
+          "name": "Somerset Youth Pk",
+          "routed_m": 231.1,
+          "snap_distance_m": 5.1,
+          "station": "Somerset Youth Pk",
+          "straight_line_m": 172.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.30063, 103.83712",
+            "len_m": 231.1,
+            "location": {
+              "lat": 1.300629,
+              "lon": 103.837124
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 5.1,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 33.0,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 27.9,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 231.1,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 231.1,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 59.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "SOMERSET MRT STATION Exit B",
+          "routed_m": 150.6,
+          "snap_distance_m": 16.4,
+          "station": "SOMERSET MRT STATION",
+          "straight_line_m": 88.5,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.30052, 103.83797",
+            "len_m": 68.8,
+            "location": {
+              "lat": 1.300516,
+              "lon": 103.837973
+            }
+          },
+          {
+            "label": "exposed gap near 1.30057, 103.83841",
+            "len_m": 6.1,
+            "location": {
+              "lat": 1.300566,
+              "lon": 103.838409
+            }
+          },
+          {
+            "label": "exposed gap near 1.30084, 103.83848",
+            "len_m": 16.4,
+            "location": {
+              "lat": 1.300839,
+              "lon": 103.838477
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 66.1,
+          "covered_ratio": 0.42,
+          "destination_snap_connector_m": 16.4,
+          "detour_pct": 4.6,
+          "endpoint_snap_connector_m": 44.3,
+          "heat_comfort_m": 66.1,
+          "heat_comfort_ratio": 0.42,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 27.9,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 157.5,
+          "shortest_covered_ratio": 0.264,
+          "shortest_m": 150.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 42.0,
+          "rain": 42.0
+        },
+        "total": 76.8
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 100.0,
+      "heat": 42.0,
+      "rain": 42.0
+    },
+    "total": 76.8
+  }
+]

@@ -1,0 +1,677 @@
+{
+  "startedAt": "2026-10-11T12:19:30.737Z",
+  "deployment": "dpl_7mLqLdZmsEaPE9mcKjrqh8pUZmZz",
+  "url": "https://sgshiok-4x5z2q430-theprawnvercel.vercel.app/",
+  "checks": [
+    {
+      "name": "temporary access bootstrap reached candidate host",
+      "passed": true,
+      "detail": "sgshiok-4x5z2q430-theprawnvercel.vercel.app"
+    },
+    {
+      "name": "candidate HTML identity and application shell",
+      "passed": true,
+      "detail": {
+        "host": "sgshiok-4x5z2q430-theprawnvercel.vercel.app",
+        "title": "S.H.I.O.K. Shelter Map",
+        "ready": "complete",
+        "input": true
+      }
+    },
+    {
+      "name": "postal input accepts 018956",
+      "passed": true,
+      "detail": "018956"
+    },
+    {
+      "name": "T01 selected route renders for 018956",
+      "passed": true,
+      "detail": {
+        "host": "sgshiok-4x5z2q430-theprawnvercel.vercel.app",
+        "url": "/?postal=018956&transit=bus",
+        "postal": "018956",
+        "status": "ready",
+        "routeKey": "3:shiokest:primary",
+        "routeFeatures": 4,
+        "mapMoving": false,
+        "scrollWidth": 1440,
+        "width": 1440,
+        "height": 950,
+        "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\nLoading lamp-post points for this map view.\n\nShelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 mapped exposed sections, and 7 MRT or LRT stations, 34 exits, and 27 bus stops. Loading lamp-post points for this map view.\n\nSHIOK.\n\nMap ready\n\nPostal 018956\n\nWalk to bus stop\nBayfront Stn Exit B/MBS\n\n81 m\nWalk distance\n55%\nCovered\n37 m\nUncovered\n20 m\nLongest gap\nMRT/LRT exits\nBus stops\nWalk details"
+      }
+    },
+    {
+      "name": "layout fits 390x844",
+      "passed": true,
+      "detail": {
+        "scrollWidth": 390,
+        "width": 390
+      }
+    },
+    {
+      "name": "layout fits 390x667",
+      "passed": true,
+      "detail": {
+        "scrollWidth": 390,
+        "width": 390
+      }
+    },
+    {
+      "name": "layout fits 320x667",
+      "passed": true,
+      "detail": {
+        "scrollWidth": 320,
+        "width": 320
+      }
+    },
+    {
+      "name": "postal input accepts 238801",
+      "passed": true,
+      "detail": "238801"
+    },
+    {
+      "name": "T02 warm data navigation renders 238801",
+      "passed": true,
+      "detail": {
+        "host": "sgshiok-4x5z2q430-theprawnvercel.vercel.app",
+        "url": "/?postal=238801&transit=bus&stop=bus%3A09059",
+        "postal": "238801",
+        "status": "ready",
+        "routeKey": "5:shiokest:primary",
+        "routeFeatures": 4,
+        "mapMoving": false,
+        "scrollWidth": 1440,
+        "width": 1440,
+        "height": 950,
+        "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\n1283 lamp-post points in view.\n\nShelter-map view for Postal 238801. Showing 3 sheltered-walk segments, 3 mapped exposed sections, and 4 MRT or LRT stations, 24 exits, and 59 bus stops. 1283 lamp-post points in view.\n\nSHIOK.\n\nMap ready\n\nPostal 238801\n\nWalk to bus stop\nSomerset Youth Pk\n\n301 m\nWalk distance\n0%\nCovered\nUnavailable\nUncovered\nUnavailable\nLongest gap\nMRT/LRT exits\nBus stops\nWalk details"
+      }
+    },
+    {
+      "name": "T02 gzip manifest returned 200",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 12223,
+        "contentType": "application/gzip"
+      }
+    },
+    {
+      "name": "T02 main gzip shards loaded",
+      "passed": true,
+      "detail": {
+        "count": 23,
+        "missingOptional": [
+          "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz",
+          "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d951fffff.json.gz"
+        ]
+      }
+    },
+    {
+      "name": "T02 no plain JSON fallback requests for main bundle",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "T02 plain main manifest is absent",
+      "passed": true,
+      "detail": {
+        "status": 404,
+        "bytes": 8173,
+        "contentType": "text/html; charset=utf-8"
+      }
+    },
+    {
+      "name": "T29 no MapLibre 6.1.0 asset requested",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "route-018956-desktop-1440x950.png",
+      "bytes": 581643,
+      "width": 1440,
+      "height": 950,
+      "postal": "018956"
+    },
+    {
+      "file": "route-018956-390x844.png",
+      "bytes": 187015,
+      "width": 390,
+      "height": 844,
+      "postal": "018956"
+    },
+    {
+      "file": "route-018956-390x667.png",
+      "bytes": 143630,
+      "width": 390,
+      "height": 667,
+      "postal": "018956"
+    },
+    {
+      "file": "route-018956-320x667.png",
+      "bytes": 111802,
+      "width": 320,
+      "height": 667,
+      "postal": "018956"
+    }
+  ],
+  "dataRequests": [
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/geom/postal-prefix/018.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db03fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db07fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db15fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db31fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db39fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3bfffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz",
+      "method": "GET",
+      "status": 404,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/manifest.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520db31fffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520db33fffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520db39fffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520db3bfffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/geom/postal-prefix/238.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/MUSEUM.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/NEWTON_PART_002.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/geom/h3/896520d9533ffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/ORCHARD.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d825fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d82dfffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d919fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d951fffff.json.gz",
+      "method": "GET",
+      "status": 404,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d953fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d957fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d95bfffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520d82dfffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520d951fffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520d953fffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520d95bfffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/manifest.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/manifest.json",
+      "method": "GET",
+      "status": 404,
+      "encodedBytes": 0,
+      "failure": null
+    }
+  ],
+  "errors": [],
+  "initial": {
+    "host": "sgshiok-4x5z2q430-theprawnvercel.vercel.app",
+    "title": "S.H.I.O.K. Shelter Map",
+    "ready": "complete",
+    "input": true
+  },
+  "routes": [
+    {
+      "postal": "018956",
+      "host": "sgshiok-4x5z2q430-theprawnvercel.vercel.app",
+      "url": "/?postal=018956&transit=bus",
+      "status": "ready",
+      "routeKey": "3:shiokest:primary",
+      "routeFeatures": 4,
+      "mapMoving": false,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "height": 950,
+      "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\nLoading lamp-post points for this map view.\n\nShelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 mapped exposed sections, and 7 MRT or LRT stations, 34 exits, and 27 bus stops. Loading lamp-post points for this map view.\n\nSHIOK.\n\nMap ready\n\nPostal 018956\n\nWalk to bus stop\nBayfront Stn Exit B/MBS\n\n81 m\nWalk distance\n55%\nCovered\n37 m\nUncovered\n20 m\nLongest gap\nMRT/LRT exits\nBus stops\nWalk details"
+    },
+    {
+      "postal": "238801",
+      "host": "sgshiok-4x5z2q430-theprawnvercel.vercel.app",
+      "url": "/?postal=238801&transit=bus&stop=bus%3A09059",
+      "status": "ready",
+      "routeKey": "5:shiokest:primary",
+      "routeFeatures": 4,
+      "mapMoving": false,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "height": 950,
+      "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\n1283 lamp-post points in view.\n\nShelter-map view for Postal 238801. Showing 3 sheltered-walk segments, 3 mapped exposed sections, and 4 MRT or LRT stations, 24 exits, and 59 bus stops. 1283 lamp-post points in view.\n\nSHIOK.\n\nMap ready\n\nPostal 238801\n\nWalk to bus stop\nSomerset Youth Pk\n\n301 m\nWalk distance\n0%\nCovered\nUnavailable\nUncovered\nUnavailable\nLongest gap\nMRT/LRT exits\nBus stops\nWalk details"
+    }
+  ],
+  "appDataRequests": [
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/geom/postal-prefix/018.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db03fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db07fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db15fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db31fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db39fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3bfffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz",
+      "method": "GET",
+      "status": 404,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/manifest.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520db31fffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520db33fffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520db39fffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520db3bfffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/geom/postal-prefix/238.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/MUSEUM.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/NEWTON_PART_002.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/geom/h3/896520d9533ffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/ORCHARD.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d825fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d82dfffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d919fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d951fffff.json.gz",
+      "method": "GET",
+      "status": 404,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d953fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d957fffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520d95bfffff.json.gz",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520d82dfffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520d951fffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520d953fffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    },
+    {
+      "path": "/data/lamp_posts_v1/tiles/886520d95bfffff.json",
+      "method": "GET",
+      "status": 200,
+      "encodedBytes": 0,
+      "failure": null
+    }
+  ],
+  "manifestProbe": {
+    "gzip": {
+      "status": 200,
+      "bytes": 12223,
+      "contentType": "application/gzip"
+    },
+    "plain": {
+      "status": 404,
+      "bytes": 8173,
+      "contentType": "text/html; charset=utf-8"
+    }
+  },
+  "elapsedMs": 12834,
+  "completedAt": "2026-10-11T12:19:43.572Z",
+  "passCount": 14,
+  "checkCount": 14,
+  "passed": true
+}

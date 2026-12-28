@@ -1,0 +1,36 @@
+{
+  "decision_boundary": "Use these cached measurements to size the frozen-v1 address-universe gap before building postal-universe v2. They do not approve a v2 promotion, scoring, export, or input mutation.",
+  "measurements": {
+    "osm_addr_postcode_coverage": {
+      "cache_status_command": "uv run python run.py p125-osm-status",
+      "measurement": "P125 20 Aug 2026 Overpass addr:postcode coverage cross-check",
+      "osm_coverage_of_v1_pct": 20.791045,
+      "osm_valid_distinct_postcodes": 25879,
+      "osm_valid_in_v1": 25873,
+      "osm_valid_not_in_v1": 6,
+      "osm_valid_not_in_v1_as_share_of_v1_pct": 0.004821,
+      "registry_policy": "not the address registry",
+      "source_role": "geometry evidence and coverage cross-check",
+      "v1_distinct_postals": 124443,
+      "verdict": "not sufficient as primary Singapore address registry",
+      "will_call_apis": false,
+      "will_write_files": false
+    },
+    "recent_public_source_gap_sample": {
+      "cache_status_command": "uv run python run.py p19-gap-status",
+      "confirmed_missing_address_row_rate_pct": 0.614754,
+      "confirmed_missing_address_rows": 6,
+      "measurement": "16 Aug 2026 public-source sample",
+      "missing_or_source_quality_warning_row_rate_pct": 0.819672,
+      "sample_rows_with_postal": 976,
+      "source_quality_warning_rows": 2,
+      "status": "sample_classified",
+      "summary": "6 coordinate-backed HDB missing rows confirmed as address-universe gaps; 2 MCST proxy rows remain source-quality warnings",
+      "will_call_apis": false,
+      "will_write_files": false
+    }
+  },
+  "mode": "universe_measurement_status",
+  "will_call_apis": false,
+  "will_write_files": false
+}

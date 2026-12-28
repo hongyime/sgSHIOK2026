@@ -1,0 +1,575 @@
+{
+  "root": "C:\\sgSHIOK2026",
+  "pid": 32704,
+  "origin": "http://127.0.0.1:4472",
+  "directory": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\serve-5",
+  "buildA": "bld_6ji4ku2ks",
+  "buildB": "fyMYuQzDPWC_Qlxu228Rs",
+  "sourceB": "C:\\sgSHIOK2026\\tmp\\vercel_source_current_active_a_20261011",
+  "bPort": 4481,
+  "workerHashes": {
+    "A": "88e523a5d8b4f8dec18b0a741dfae056674552de9e0f5b67d96a82fd554500a4",
+    "B": "f78883b7c1db04f8a7bcdeb4118bc0e14fddd1913f6f5b472e2a2b60734e41ec"
+  },
+  "target": "/_next/static/chunks/ca4dcb09.c18d9e917ac3752d.js",
+  "targetBytes": 568783,
+  "targetSha256": "a7803c242e356b85fd28aaaade62b43dcf3bf410828aa03d7c1d6c2b545f5e3b",
+  "oldHtmlSha256": "b24c63f07e56ea54ece8062672d24b10a3ce54382c87b2ca58d751c12f7ddc16",
+  "currentPageChunk": "/_next/static/chunks/app/page-e9b9fdfc03543d8d.js",
+  "retention": {
+    "manifestSha256": "a42e42663d58992d9a502fade97304414e5d112f8c68a7013002a713997333ed",
+    "buildId": "fyMYuQzDPWC_Qlxu228Rs",
+    "retainedBuildIds": [
+      "bld_403kn1yag",
+      "bld_6ji4ku2ks"
+    ],
+    "files": 24,
+    "bytes": 3249731
+  },
+  "deploymentIdentityVerified": false,
+  "oldServing": "Exact captured current-production HTML, worker, and archived static assets; B is the verified local stage.",
+  "nextPid": 31156,
+  "candidateDirectStatus": 200,
+  "candidateDirectBytes": 568783,
+  "candidateDirectSha256": "a7803c242e356b85fd28aaaade62b43dcf3bf410828aa03d7c1d6c2b545f5e3b",
+  "candidateRetainedStatus": 200,
+  "candidateRetainedBytes": 568783,
+  "candidateFallback": "Next fallback rewrite; original path absent from .next build output and both URLs return the pinned archived body.",
+  "active": "B",
+  "requests": [
+    {
+      "at": "2026-10-11T05:45:07.844Z",
+      "method": "GET",
+      "path": "/__qa/seed",
+      "active": "A",
+      "status": 200,
+      "fixture": true
+    },
+    {
+      "at": "2026-10-11T05:45:07.914Z",
+      "method": "GET",
+      "path": "/favicon.ico",
+      "active": "A",
+      "status": 404,
+      "oldStatic": true
+    },
+    {
+      "at": "2026-10-11T05:45:07.924Z",
+      "method": "GET",
+      "path": "/sw.js",
+      "active": "A",
+      "status": 200,
+      "workerSha256": "88e523a5d8b4f8dec18b0a741dfae056674552de9e0f5b67d96a82fd554500a4"
+    },
+    {
+      "at": "2026-10-11T05:45:08.042Z",
+      "method": "GET",
+      "path": "/?debugMap=1&postal=018956",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "b24c63f07e56ea54ece8062672d24b10a3ce54382c87b2ca58d751c12f7ddc16"
+    },
+    {
+      "at": "2026-10-11T05:45:08.084Z",
+      "method": "GET",
+      "path": "/_next/static/css/e5ab9e3abb21f165.css",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "2e09138fde97c0af66c7344cfd0440ed64419fbcb4fd39fb4784ff73039457cf"
+    },
+    {
+      "at": "2026-10-11T05:45:08.088Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/webpack-4c35f89b5c7bd9b8.js",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "c732239f3aa17e28b54449d41e60e94a1091bff8560e2648a652cf240a63358e"
+    },
+    {
+      "at": "2026-10-11T05:45:08.091Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/4bd1b696-cd566323a07c169f.js",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "7d5ccf185a6f85ab38ce400a7f10aa0a3496eb4e9aee1e500a85e01c4222fcec"
+    },
+    {
+      "at": "2026-10-11T05:45:08.097Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/794-b926598c7e866b11.js",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "0dc21a19d3b557b90c3baaf5199d63b727cea3b1e084db730dfb886905eef732"
+    },
+    {
+      "at": "2026-10-11T05:45:08.101Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/main-app-a537def0fb37d095.js",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "349990e46eb8dd3c7e250d400f1ca977c1bc253173deae4f65ee8a54368823c4"
+    },
+    {
+      "at": "2026-10-11T05:45:08.107Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/8ffc485e-4439d185f5f931f0.js",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "1027a019159d1f2df0ef5868be990fd58cd5bc3c46fb2740883bad01ae122cd1"
+    },
+    {
+      "at": "2026-10-11T05:45:08.110Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/app/page-c6cda5bcd84afaa6.js",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "8d1a2322cecbfc7602d98024f4ef4945b0b0af4794c95a7d1fdf9f8157575429"
+    },
+    {
+      "at": "2026-10-11T05:45:08.111Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/app/global-error-cee2e0dcec3eb4ab.js",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "09fec3cf633900b87efbce04a32a2743269ca7b10917b9488d125b169602d213"
+    },
+    {
+      "at": "2026-10-11T05:45:08.450Z",
+      "method": "GET",
+      "path": "/icon.svg",
+      "active": "A",
+      "status": 404,
+      "oldStatic": true
+    },
+    {
+      "at": "2026-10-11T05:45:08.474Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/347.83c6c35daaa57f59.js",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "36928805a56fbf1abd953528a896c0e4e66e1959af53220cc25c767e4466cc32"
+    },
+    {
+      "at": "2026-10-11T05:45:08.477Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/258.4b2ac12c221f9504.js",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "688026954859fa318a5b4caeea2557b7189d22e6390c2f4ec3c8f00ec003ce25"
+    },
+    {
+      "at": "2026-10-11T05:45:08.484Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/e919c1aa.79c05f133d391baf.js",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "cfafb7689fc2b2ff23a0e53c59177c17ce3aa44c266b04ce760b083539ff7f67"
+    },
+    {
+      "at": "2026-10-11T05:45:08.505Z",
+      "method": "GET",
+      "path": "/_next/static/css/9e82ff4a22ea7ae3.css",
+      "active": "A",
+      "status": 200,
+      "oldStatic": true,
+      "sha256": "9866db9a4e866fe7992a420675bdfce633e8e8341d43814d7aa032ecf677a532"
+    },
+    {
+      "at": "2026-10-11T05:45:08.626Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/geom/postal-prefix/018.json.gz",
+      "active": "A",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:08.665Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz",
+      "active": "A",
+      "status": 404,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:08.667Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz",
+      "active": "A",
+      "status": 404,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:08.686Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json",
+      "active": "A",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:08.687Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json",
+      "active": "A",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:08.772Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz",
+      "active": "A",
+      "status": 404,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:08.791Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json",
+      "active": "A",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:09.282Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db07fffff.json.gz",
+      "active": "A",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:09.284Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db03fffff.json.gz",
+      "active": "A",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:09.286Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db15fffff.json.gz",
+      "active": "A",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:09.299Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz",
+      "active": "A",
+      "status": 404,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:09.300Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db31fffff.json.gz",
+      "active": "A",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:09.301Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db39fffff.json.gz",
+      "active": "A",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:09.305Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3bfffff.json.gz",
+      "active": "A",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "A"
+    },
+    {
+      "at": "2026-10-11T05:45:10.060Z",
+      "method": "POST",
+      "path": "/__qa/switch",
+      "active": "B",
+      "status": 204,
+      "control": true
+    },
+    {
+      "at": "2026-10-11T05:45:10.373Z",
+      "method": "GET",
+      "path": "/sw.js",
+      "active": "B",
+      "status": 200,
+      "workerSha256": "f78883b7c1db04f8a7bcdeb4118bc0e14fddd1913f6f5b472e2a2b60734e41ec"
+    },
+    {
+      "at": "2026-10-11T05:45:11.442Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/ca4dcb09.c18d9e917ac3752d.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:11.659Z",
+      "method": "GET",
+      "path": "/maplibre/6.4.1/maplibre-gl-worker.mjs",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:11.827Z",
+      "method": "GET",
+      "path": "/maplibre/6.4.1/maplibre-gl-shared.mjs",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:12.402Z",
+      "method": "GET",
+      "path": "/data/lamp_posts_v1/manifest.json",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:13.023Z",
+      "method": "GET",
+      "path": "/data/lamp_posts_v1/tiles/886520db31fffff.json",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:13.025Z",
+      "method": "GET",
+      "path": "/data/lamp_posts_v1/tiles/886520db39fffff.json",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:13.027Z",
+      "method": "GET",
+      "path": "/data/lamp_posts_v1/tiles/886520db3bfffff.json",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:14.554Z",
+      "method": "GET",
+      "path": "/data/lamp_posts_v1/tiles/886520db33fffff.json",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:15.681Z",
+      "method": "GET",
+      "path": "/sw.js",
+      "active": "B",
+      "status": 200,
+      "workerSha256": "f78883b7c1db04f8a7bcdeb4118bc0e14fddd1913f6f5b472e2a2b60734e41ec"
+    },
+    {
+      "at": "2026-10-11T05:45:17.468Z",
+      "method": "GET",
+      "path": "/?debugMap=1&postal=018956&transit=bus",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:17.514Z",
+      "method": "GET",
+      "path": "/_next/static/css/483d7ed5e16347c2.css",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:17.590Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/main-app-0bd81854cfb3eb52.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:17.676Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/webpack-eed8d35f09e6de15.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:17.712Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/app/page-e9b9fdfc03543d8d.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:17.713Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/app/global-error-cf0ed936c1ac9c89.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:17.769Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/674-5bcde10d5d522965.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:17.798Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/3e2e8746-56d66dccb22de34f.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:17.871Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/3ee94874-565725a67e9aa4d4.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:18.108Z",
+      "method": "GET",
+      "path": "/sw.js",
+      "active": "B",
+      "status": 200,
+      "workerSha256": "f78883b7c1db04f8a7bcdeb4118bc0e14fddd1913f6f5b472e2a2b60734e41ec"
+    },
+    {
+      "at": "2026-10-11T05:45:18.130Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/622.0bd359008d77f354.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:18.134Z",
+      "method": "GET",
+      "path": "/_next/static/css/5ee1addf310df4fd.css",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:18.182Z",
+      "method": "GET",
+      "path": "/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz",
+      "active": "B",
+      "status": 404,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:18.184Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/353.4c2de0f103a07d41.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:18.414Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/07c26a32.5506a73827284272.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:18.414Z",
+      "method": "GET",
+      "path": "/_next/static/chunks/9de79198.9c1dd9854de50a92.js",
+      "active": "B",
+      "status": 200,
+      "upstream": 4481,
+      "activeAtStart": "B"
+    },
+    {
+      "at": "2026-10-11T05:45:22.254Z",
+      "method": "GET",
+      "path": "/sw.js",
+      "active": "B",
+      "status": 200,
+      "workerSha256": "f78883b7c1db04f8a7bcdeb4118bc0e14fddd1913f6f5b472e2a2b60734e41ec"
+    },
+    {
+      "at": "2026-10-11T05:45:24.218Z",
+      "method": "POST",
+      "path": "/__qa/stop",
+      "active": "B",
+      "status": 204,
+      "control": true
+    }
+  ],
+  "childExit": {
+    "code": null,
+    "signal": "SIGTERM"
+  }
+}

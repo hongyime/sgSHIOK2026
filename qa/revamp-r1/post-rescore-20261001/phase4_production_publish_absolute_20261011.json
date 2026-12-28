@@ -1,0 +1,33 @@
+{
+  "bundle": "generated_20261010_full_rescore_phase4_merged",
+  "checks": {
+    "remote_configuration": {
+      "ok": true,
+      "outputDirectory": null,
+      "production_variable_keys_checked": [],
+      "project": {
+        "accountId": "team_ARK7HKobyCMp0PCArQTLxbz6",
+        "framework": "nextjs",
+        "id": "prj_y6GIQUdEyXXmtg3UTWkcJECKHdEE",
+        "name": "sgshiok",
+        "rootDirectory": "web"
+      }
+    }
+  },
+  "deploy_executed": false,
+  "errors": [
+    "MISSING_REQUIRED_FILE: C:\\sgSHIOK2026\\web\\public\\data\\generated_20261010_full_rescore_phase4_merged\\geom\\postal-prefix\\000.json"
+  ],
+  "failed_step": "staging",
+  "mode": "production",
+  "ok": false,
+  "overlay": "lamp_posts_v1",
+  "production_smoke_verified": false,
+  "ready_to_submit": false,
+  "source_revision": "f6a0376ac30de1ef4a90cf13f42f8c815333c99c",
+  "state": "blocked_before_submission",
+  "target": {
+    "project": "sgshiok",
+    "scope": "theprawnvercel"
+  }
+}

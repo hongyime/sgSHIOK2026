@@ -1,0 +1,90 @@
+{
+  "root": "C:\\sgSHIOK2026",
+  "out": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011",
+  "profile": "C:\\sgSHIOK2026\\tmp\\t01-production-capture-profile-20261011",
+  "startedAt": "2026-10-11T04:27:07.740Z",
+  "url": "https://sgshiok.hong-yi.me/?debugMap=1&postal=018956",
+  "requests": [
+    {
+      "id": "EEE1AD0C2A6735778977E455EF65AAB1",
+      "url": "https://sgshiok.hong-yi.me/?debugMap=1&postal=018956",
+      "method": "GET",
+      "type": "Document",
+      "initiator": "other"
+    },
+    {
+      "id": "32592.2",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/e5ab9e3abb21f165.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "initiator": "parser"
+    },
+    {
+      "id": "32592.3",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/webpack-4c35f89b5c7bd9b8.js",
+      "method": "GET",
+      "type": "Script",
+      "initiator": "parser"
+    },
+    {
+      "id": "32592.4",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/4bd1b696-cd566323a07c169f.js",
+      "method": "GET",
+      "type": "Script",
+      "initiator": "parser"
+    },
+    {
+      "id": "32592.5",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/794-b926598c7e866b11.js",
+      "method": "GET",
+      "type": "Script",
+      "initiator": "parser"
+    },
+    {
+      "id": "32592.6",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/main-app-a537def0fb37d095.js",
+      "method": "GET",
+      "type": "Script",
+      "initiator": "parser"
+    },
+    {
+      "id": "32592.7",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/8ffc485e-4439d185f5f931f0.js",
+      "method": "GET",
+      "type": "Script",
+      "initiator": "parser"
+    },
+    {
+      "id": "32592.8",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/page-c6cda5bcd84afaa6.js",
+      "method": "GET",
+      "type": "Script",
+      "initiator": "parser"
+    },
+    {
+      "id": "32592.9",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/global-error-cee2e0dcec3eb4ab.js",
+      "method": "GET",
+      "type": "Script",
+      "initiator": "parser"
+    }
+  ],
+  "responses": [
+    {
+      "id": "EEE1AD0C2A6735778977E455EF65AAB1",
+      "url": "https://sgshiok.hong-yi.me/?debugMap=1&postal=018956",
+      "status": 200,
+      "type": "Document",
+      "mimeType": "text/html",
+      "fromServiceWorker": false
+    }
+  ],
+  "errors": [],
+  "files": [],
+  "failure": "Error: SyntaxError: Invalid regular expression flags\n    at evaluate (file:///C:/sgSHIOK2026/qa/revamp-r1/t01-candidate-local-preflight-20261011/capture.mjs:15:152)\n    at async waitFor (file:///C:/sgSHIOK2026/qa/revamp-r1/t01-candidate-local-preflight-20261011/capture.mjs:16:126)\n    at async file:///C:/sgSHIOK2026/qa/revamp-r1/t01-candidate-local-preflight-20261011/capture.mjs:29:14",
+  "finishedAt": "2026-10-11T04:27:10.678Z",
+  "chromeExit": {
+    "code": null,
+    "signal": "SIGTERM"
+  }
+}\n

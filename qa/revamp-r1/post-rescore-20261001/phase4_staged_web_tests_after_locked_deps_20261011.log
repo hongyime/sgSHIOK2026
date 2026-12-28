@@ -1,0 +1,312 @@
+installed_dependencies=ok
+✔ test entry refuses the real MapLibre 6.4.1 lock versus 6.1.0 install shape before Vitest (227.7228ms)
+✔ matching versions may launch the test entry (818.2895ms)
+✔ a failing native guard contract suite prevents Vitest from starting (526.4552ms)
+✔ build entry refuses stale dependencies before even the preparation double (299.6724ms)
+✔ matching build reaches only the refusing preparation double, never Next (381.8194ms)
+✔ release CLI checks dependencies before retention/build with installed 6.1.0 (210.2051ms)
+✔ release CLI checks dependencies before retention/build with installed 6.4.1 (198.2855ms)
+✔ reports exact resolved versions for runtime and development dependencies (33.685ms)
+✔ development dependency drift also fails (42.2631ms)
+✔ a manifest edit without matching lock-root metadata is not accepted (42.6268ms)
+✔ refuses invalid JSON in package.json (47.7628ms)
+✔ refuses null in package.json (28.9931ms)
+✔ refuses [] in package.json (27.7341ms)
+✔ refuses invalid JSON in package-lock.json (27.9818ms)
+✔ refuses null in package-lock.json (24.9063ms)
+✔ refuses [] in package-lock.json (26.2506ms)
+✔ refuses invalid JSON in node_modules/maplibre-gl/package.json (28.0117ms)
+✔ refuses null in node_modules/maplibre-gl/package.json (37.3005ms)
+✔ refuses [] in node_modules/maplibre-gl/package.json (37.1258ms)
+✔ refuses malformed dependencies (48.8165ms)
+✔ refuses malformed devDependencies (47.8938ms)
+✔ unsupported lock format 1 fails closed (45.0591ms)
+✔ unsupported lock format 4 fails closed (49.792ms)
+✔ unsupported lock format "3" fails closed (46.9615ms)
+✔ unsupported lock format null fails closed (47.8985ms)
+✔ lock v2 resolved-package metadata is supported (49.1079ms)
+✔ refuses unresolved lock entry null (52.381ms)
+✔ refuses unresolved lock entry {} (44.712ms)
+✔ refuses unresolved lock entry {"link":true,"version":"6.4.1"} (48.2611ms)
+✔ refuses unresolved lock entry {"version":""} (50.1212ms)
+✔ missing installed package is reported without loading or executing it (58.7803ms)
+✔ refuses unsafe dependency name ../escape (51.4925ms)
+✔ refuses unsafe dependency name @scope/../../escape (48.1518ms)
+✔ refuses unsafe dependency name C:\escape (49.4158ms)
+✔ refuses unsafe dependency name /escape (50.5606ms)
+✔ refuses unsafe dependency name @scope\escape (51.4638ms)
+✔ refuses unsafe dependency name .hidden (53.089ms)
+✔ scoped packages and a dependency listed in both sections are checked once (57.8967ms)
+✔ empty dependency metadata cannot authorize a vacuous success (50.7703ms)
+✔ matching null dependencies sections are invalid, not absent (54.9537ms)
+✔ matching null devDependencies sections are invalid, not absent (56.3748ms)
+✔ package executable exports are never imported by the version check (45.9916ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4491.1866
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v4.1.11 C:/sgSHIOK2026/tmp/vercel_source_0e4e47e80825498596b96d18e21adbb2/web
+
+ ❯ lib/__tests__/deployment.test.ts (34 tests | 11 failed) 793ms
+     × uploads the active generated data bundle to Vercel 25ms
+     × skips Vercel builds for commits outside the web project 6ms
+     × compiles the MapLibre module with Next's pure-selector plugin 699ms
+     × rejects the inherited global-only MapLibre module selector 3ms
+     × compiles every app and component CSS module in pure mode 4ms
+     × keeps the service worker as tracked deployment source 2ms
+     × keeps retired data-bundle release plan-only and rejects execution flags 1ms
+     × keeps frontend deployment on existing dependencies behind explicit confirmation 1ms
+     × keeps retired bundle activation from modifying pointer or ignore files 1ms
+     × keeps launch check local-only and broad enough for release rehearsal 1ms
+     × keeps postal universe prep bounded and non-deploying 1ms
+ ❯ lib/__tests__/source-freshness.test.ts (43 tests | 1 failed) 94ms
+     × pins the historical manifest-only check and does not manufacture a release timestamp 16ms
+ ❯ lib/__tests__/accessibility-render.test.tsx (0 test)
+ ❯ lib/__tests__/data-base.test.ts (5 tests | 1 failed) 30ms
+     × keeps pinned first-load metadata aligned with the recorded manifest fixture 17ms
+ ❯ lib/__tests__/onemap-api-security.test.ts (0 test)
+ ❯ lib/__tests__/onemap-deadline.test.ts (0 test)
+ ❯ lib/__tests__/page-entry.test.ts (2 tests | 2 failed) 304ms
+     × exports only the Home route component 292ms
+     × routes to the tested Home implementation 1ms
+ ❯ lib/__tests__/rank-payload.test.ts (0 test)
+ ❯ lib/__tests__/score-card-copy.test.ts (23 tests | 1 failed) 151ms
+     × shows four display rows without changing the locked weights 20ms
+ ❯ lib/__tests__/walk-real-records.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  lib/__tests__/accessibility-render.test.tsx [ lib/__tests__/accessibility-render.test.tsx ]
+ FAIL  lib/__tests__/rank-payload.test.ts [ lib/__tests__/rank-payload.test.ts ]
+Error: Cannot find module '@swc/helpers/_/_interop_require_default'
+Require stack:
+- C:\sgSHIOK2026\tmp\next_16_4_0_verified_20261011\package\dist\shared\lib\dynamic.js
+- C:\sgSHIOK2026\tmp\next_16_4_0_verified_20261011\package\dynamic.js
+ ❯ Object.<anonymous> ../../next_16_4_0_verified_20261011/package/dist/shared/lib/dynamic.js:28:34
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/21]⎯
+
+ FAIL  lib/__tests__/onemap-api-security.test.ts [ lib/__tests__/onemap-api-security.test.ts ]
+ FAIL  lib/__tests__/onemap-deadline.test.ts [ lib/__tests__/onemap-deadline.test.ts ]
+Error: Cannot find module 'next/dist/server/web/spec-extension/request'
+Require stack:
+- C:\sgSHIOK2026\tmp\next_16_4_0_verified_20261011\package\server.js
+ ❯ ../../next_16_4_0_verified_20261011/package/server.js:2:16
+      1| const serverExports = {
+      2|   NextRequest: require('next/dist/server/web/spec-extension/request')
+       |                ^
+      3|     .NextRequest,
+      4|   NextResponse: require('next/dist/server/web/spec-extension/response')
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/21]⎯
+
+ FAIL  lib/__tests__/walk-real-records.test.ts [ lib/__tests__/walk-real-records.test.ts ]
+Error: Cannot find module '@swc/helpers/_/_interop_require_wildcard'
+Require stack:
+- C:\sgSHIOK2026\tmp\next_16_4_0_verified_20261011\package\dist\client\components\navigation.js
+- C:\sgSHIOK2026\tmp\next_16_4_0_verified_20261011\package\navigation.js
+ ❯ Object.<anonymous> ../../next_16_4_0_verified_20261011/package/dist/client/components/navigation.js:85:35
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/21]⎯
+
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 16 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  lib/__tests__/data-base.test.ts > normalizeDataBase > keeps pinned first-load metadata aligned with the recorded manifest fixture
+AssertionError: expected 'generated_20261010_full_rescore_phase…' to be 'generated_20261002_full_rescore_bus_r…' // Object.is equality
+
+Expected: "generated_20261002_full_rescore_bus_remodel_network_repair"
+Received: "generated_20261010_full_rescore_phase4_merged"
+
+ ❯ lib/__tests__/data-base.test.ts:33:31
+     31|     const fixtureBytes = readFileSync(join(__dirname, "fixtures/publis…
+     32|
+     33|     expect(dataBundle.bundle).toBe(fixtureProvenance.bundle);
+       |                               ^
+     34|     expect(dataBundle.bundle).toBe(manifestFixture.bundle);
+     35|     expect(createHash("sha256").update(fixtureBytes).digest("hex")).to…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/21]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > uploads the active generated data bundle to Vercel
+AssertionError: expected '.env*\n.vercel/\nnode_modules/\n.next…' to contain 'public/data/generated_*/'
+
+- Expected
++ Received
+
+- public/data/generated_*/
++ .env*
++ .vercel/
++ node_modules/
++ .next/
++ web/.env*
++ web/.vercel/
++ web/node_modules/
++ web/.next/
++
+
+ ❯ lib/__tests__/deployment.test.ts:18:23
+     16|     const activeBundle = String(dataBundle.bundle);
+     17|
+     18|     expect(webIgnore).toContain("public/data/generated_*/");
+       |                       ^
+     19|     expect(webIgnore).toContain(`!public/data/${activeBundle}/`);
+     20|     expect(webIgnore).toContain(`!public/data/${activeBundle}/**`);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/21]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > skips Vercel builds for commits outside the web project
+AssertionError: expected undefined to be 'node scripts/ignore-build.mjs' // Object.is equality
+
+- Expected:
+"node scripts/ignore-build.mjs"
+
++ Received:
+undefined
+
+ ❯ lib/__tests__/deployment.test.ts:29:34
+     27|     const config = JSON.parse(readFileSync(join(__dirname, "../../verc…
+     28|
+     29|     expect(config.ignoreCommand).toBe("node scripts/ignore-build.mjs");
+       |                                  ^
+     30|   });
+     31|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/21]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > compiles the MapLibre module with Next's pure-selector plugin
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > rejects the inherited global-only MapLibre module selector
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > compiles every app and component CSS module in pure mode
+Error: Cannot find module 'next/dist/compiled/postcss-value-parser'
+Require stack:
+- C:\sgSHIOK2026\tmp\next_16_4_0_verified_20261011\package\dist\compiled\postcss-modules-local-by-default\index.js
+- C:\sgSHIOK2026\tmp\vercel_source_0e4e47e80825498596b96d18e21adbb2\web\lib\__tests__\deployment.test.ts
+ ❯ Object.527 ../../next_16_4_0_verified_20261011/package/dist/compiled/postcss-modules-local-by-default/index.js:2:72128
+ ❯ __nccwpck_require__ ../../next_16_4_0_verified_20261011/package/dist/compiled/postcss-modules-local-by-default/index.js:2:72358
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/21]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps the service worker as tracked deployment source
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_0e4e47e80825498596b96d18e21adbb2\.gitignore'
+ ❯ lib/__tests__/deployment.test.ts:127:24
+    125|
+    126|   it("keeps the service worker as tracked deployment source", () => {
+    127|     const rootIgnore = readFileSync(join(__dirname, "../../../.gitigno…
+       |                        ^
+    128|
+    129|     expect(rootIgnore).not.toContain("web/public/sw.js");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/21]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps retired data-bundle release plan-only and rejects execution flags
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_0e4e47e80825498596b96d18e21adbb2\scripts\release-data-bundle.ps1'
+ ❯ lib/__tests__/deployment.test.ts:427:20
+    425|
+    426|   it("keeps retired data-bundle release plan-only and rejects executio…
+    427|     const script = readFileSync(join(__dirname, "../../../scripts/rele…
+       |                    ^
+    428|
+    429|     expect(script).toContain("plan_only=true");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/21]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps frontend deployment on existing dependencies behind explicit confirmation
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_0e4e47e80825498596b96d18e21adbb2\scripts\deploy-production.ps1'
+ ❯ lib/__tests__/deployment.test.ts:442:20
+    440|
+    441|   it("keeps frontend deployment on existing dependencies behind explic…
+    442|     const script = readFileSync(join(__dirname, "../../../scripts/depl…
+       |                    ^
+    443|
+    444|     expect(script).toContain("confirm_production_not_set");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/21]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps retired bundle activation from modifying pointer or ignore files
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_0e4e47e80825498596b96d18e21adbb2\scripts\activate-data-bundle.ps1'
+ ❯ lib/__tests__/deployment.test.ts:460:20
+    458|
+    459|   it("keeps retired bundle activation from modifying pointer or ignore…
+    460|     const script = readFileSync(join(__dirname, "../../../scripts/acti…
+       |                    ^
+    461|
+    462|     expect(script).toContain("activation=not_started");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/21]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps launch check local-only and broad enough for release rehearsal
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_0e4e47e80825498596b96d18e21adbb2\scripts\launch-check.ps1'
+ ❯ lib/__tests__/deployment.test.ts:473:20
+    471|
+    472|   it("keeps launch check local-only and broad enough for release rehea…
+    473|     const script = readFileSync(join(__dirname, "../../../scripts/laun…
+       |                    ^
+    474|
+    475|     expect(script).toContain("deploy=false");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/21]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps postal universe prep bounded and non-deploying
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_0e4e47e80825498596b96d18e21adbb2\scripts\prepare-postal-universe.ps1'
+ ❯ lib/__tests__/deployment.test.ts:496:20
+    494|
+    495|   it("keeps postal universe prep bounded and non-deploying", () => {
+    496|     const script = readFileSync(
+       |                    ^
+    497|       join(__dirname, "../../../scripts/prepare-postal-universe.ps1"),
+    498|       "utf-8",
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/21]⎯
+
+ FAIL  lib/__tests__/page-entry.test.ts > Home route entry > exports only the Home route component
+ FAIL  lib/__tests__/page-entry.test.ts > Home route entry > routes to the tested Home implementation
+Error: Cannot find module '@swc/helpers/_/_interop_require_wildcard'
+Require stack:
+- C:\sgSHIOK2026\tmp\next_16_4_0_verified_20261011\package\dist\client\components\navigation.js
+- C:\sgSHIOK2026\tmp\next_16_4_0_verified_20261011\package\navigation.js
+ ❯ Object.<anonymous> ../../next_16_4_0_verified_20261011/package/dist/client/components/navigation.js:85:35
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/21]⎯
+
+ FAIL  lib/__tests__/score-card-copy.test.ts > score card copy > shows four display rows without changing the locked weights
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_0e4e47e80825498596b96d18e21adbb2\pipeline\config\weights.yaml'
+ ❯ lib/__tests__/score-card-copy.test.ts:709:25
+    707|     const source = readFileSync(join(__dirname, "../../app/home.tsx"),…
+    708|     const proposalSource = readFileSync(join(__dirname, "../../section…
+    709|     const weightsYaml = readFileSync(join(__dirname, "../../../pipelin…
+       |                         ^
+    710|
+    711|     expect(source).toContain("Shelter-map evidence and locked score");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[15/21]⎯
+
+ FAIL  lib/__tests__/source-freshness.test.ts > currently recorded metadata, not a new freshness baseline > pins the historical manifest-only check and does not manufacture a release timestamp
+AssertionError: expected 'generated_20261002_full_rescore_bus_r…' to be 'generated_20261010_full_rescore_phase…' // Object.is equality
+
+Expected: "generated_20261010_full_rescore_phase4_merged"
+Received: "generated_20261002_full_rescore_bus_remodel_network_repair"
+
+ ❯ lib/__tests__/source-freshness.test.ts:98:46
+     96| describe('currently recorded metadata, not a new freshness baseline', …
+     97|   it('pins the historical manifest-only check and does not manufacture…
+     98|     expect(RECORDED_SOURCE_FRESHNESS.bundle).toBe(bundle.bundle);
+       |                                              ^
+     99|     expect(RECORDED_SOURCE_FRESHNESS.checkedAt).toBe('2026-08-29T17:23…
+    100|     expect(RECORDED_SOURCE_FRESHNESS.checkKind).toBe('manifest-only');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[16/21]⎯
+
+
+ Test Files  10 failed | 76 passed (86)
+      Tests  16 failed | 3252 passed (3268)
+   Start at  03:01:31
+   Duration  103.59s (transform 9.21s, setup 0ms, import 16.33s, tests 30.02s, environment 35ms)
+

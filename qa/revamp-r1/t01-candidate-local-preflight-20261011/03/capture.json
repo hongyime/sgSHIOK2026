@@ -1,0 +1,1165 @@
+{
+  "root": "C:\\sgSHIOK2026",
+  "out": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03",
+  "profile": "C:\\sgSHIOK2026\\tmp\\t01-production-capture-profile-20261011-03",
+  "startedAt": "2026-10-11T04:35:05.268Z",
+  "urls": [
+    "https://sgshiok.hong-yi.me/?debugMap=1&postal=018956",
+    "https://sgshiok.hong-yi.me/moderation"
+  ],
+  "pages": [
+    {
+      "name": "home",
+      "url": "https://sgshiok.hong-yi.me/?debugMap=1&postal=018956&transit=bus",
+      "status": "ready",
+      "key": "3:shiokest:primary",
+      "features": 4,
+      "controller": "https://sgshiok.hong-yi.me/sw.js"
+    },
+    {
+      "name": "moderation"
+    }
+  ],
+  "requests": [
+    {
+      "id": "EAEF5DA87E9A9CFF7D4B6B3692FA8EFB",
+      "url": "https://sgshiok.hong-yi.me/?debugMap=1&postal=018956",
+      "method": "GET",
+      "type": "Document"
+    },
+    {
+      "id": "28168.2",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/e5ab9e3abb21f165.css",
+      "method": "GET",
+      "type": "Stylesheet"
+    },
+    {
+      "id": "28168.3",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/webpack-4c35f89b5c7bd9b8.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.4",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/4bd1b696-cd566323a07c169f.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.5",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/794-b926598c7e866b11.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.6",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/main-app-a537def0fb37d095.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.7",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/8ffc485e-4439d185f5f931f0.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.8",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/page-c6cda5bcd84afaa6.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.9",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/global-error-cee2e0dcec3eb4ab.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.20",
+      "url": "https://sgshiok.hong-yi.me/icon.svg",
+      "method": "GET",
+      "type": "Other"
+    },
+    {
+      "id": "28168.21",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/347.83c6c35daaa57f59.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.22",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/258.4b2ac12c221f9504.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.23",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/ca4dcb09.c18d9e917ac3752d.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.24",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/e919c1aa.79c05f133d391baf.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.25",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/postal-prefix/018.json.gz",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.26",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.27",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/9e82ff4a22ea7ae3.css",
+      "method": "GET",
+      "type": "Stylesheet"
+    },
+    {
+      "id": "28168.28",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.30",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.31",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.32",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.33",
+      "url": "https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png",
+      "method": "GET",
+      "type": "Image"
+    },
+    {
+      "id": "28168.34",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "3544278A05F0C4714FAAF433D3A4BC2E",
+      "url": "https://sgshiok.hong-yi.me/maplibre/6.4.1/maplibre-gl-worker.mjs",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.37",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db03fffff.json.gz",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.38",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db07fffff.json.gz",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.39",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db15fffff.json.gz",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.40",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db31fffff.json.gz",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.41",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db39fffff.json.gz",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.43",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3bfffff.json.gz",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.44",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.54",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6459/4066.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.55",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6458/4066.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.56",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6459/4067.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.57",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6458/4067.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.58",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6459/4065.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.59",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6460/4066.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.60",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6458/4065.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.61",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6460/4067.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.62",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6457/4066.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.63",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6460/4065.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.64",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6457/4067.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.65",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6457/4065.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.66",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6461/4066.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.67",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6461/4067.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.68",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/13/6461/4065.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.69",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/manifest.json",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.71",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130137.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.72",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130138.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.73",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130137.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.74",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130138.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.75",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130137.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.76",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130136.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.77",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130138.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.78",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130136.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.79",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130137.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.80",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130136.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.81",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130138.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.82",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130136.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.83",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130137.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.84",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130138.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.85",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130136.png",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.86",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db31fffff.json",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.87",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db39fffff.json",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "28168.88",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db3bfffff.json",
+      "method": "GET",
+      "type": "Fetch"
+    },
+    {
+      "id": "3BC4181BAC63DD1938171ECC44C22626",
+      "url": "https://sgshiok.hong-yi.me/moderation",
+      "method": "GET",
+      "type": "Document"
+    },
+    {
+      "id": "28168.93",
+      "url": "https://sgshiok.hong-yi.me/icon.svg",
+      "method": "GET",
+      "type": "Image"
+    },
+    {
+      "id": "28168.94",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/0ade78d5dc1c4566.css",
+      "method": "GET",
+      "type": "Stylesheet"
+    },
+    {
+      "id": "28168.95",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/webpack-4c35f89b5c7bd9b8.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.96",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/4bd1b696-cd566323a07c169f.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.97",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/794-b926598c7e866b11.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.98",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/main-app-a537def0fb37d095.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.99",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/moderation/page-5c5962cc3f574579.js",
+      "method": "GET",
+      "type": "Script"
+    },
+    {
+      "id": "28168.100",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/global-error-cee2e0dcec3eb4ab.js",
+      "method": "GET",
+      "type": "Script"
+    }
+  ],
+  "responses": [
+    {
+      "id": "EAEF5DA87E9A9CFF7D4B6B3692FA8EFB",
+      "url": "https://sgshiok.hong-yi.me/?debugMap=1&postal=018956",
+      "status": 200,
+      "type": "Document",
+      "mimeType": "text/html",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.2",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/e5ab9e3abb21f165.css",
+      "status": 200,
+      "type": "Stylesheet",
+      "mimeType": "text/css",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.3",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/webpack-4c35f89b5c7bd9b8.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.5",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/794-b926598c7e866b11.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.8",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/page-c6cda5bcd84afaa6.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.6",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/main-app-a537def0fb37d095.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.9",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/global-error-cee2e0dcec3eb4ab.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.4",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/4bd1b696-cd566323a07c169f.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.7",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/8ffc485e-4439d185f5f931f0.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.20",
+      "url": "https://sgshiok.hong-yi.me/icon.svg",
+      "status": 200,
+      "type": "Other",
+      "mimeType": "image/svg+xml",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.21",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/347.83c6c35daaa57f59.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.22",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/258.4b2ac12c221f9504.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.25",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/postal-prefix/018.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.26",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz",
+      "status": 404,
+      "type": "Fetch",
+      "mimeType": "text/html",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.27",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/9e82ff4a22ea7ae3.css",
+      "status": 200,
+      "type": "Stylesheet",
+      "mimeType": "text/css",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.28",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.30",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz",
+      "status": 404,
+      "type": "Fetch",
+      "mimeType": "text/html",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.24",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/e919c1aa.79c05f133d391baf.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.31",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz",
+      "status": 404,
+      "type": "Fetch",
+      "mimeType": "text/html",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.32",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.34",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.23",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/ca4dcb09.c18d9e917ac3752d.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.33",
+      "url": "https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.40",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db31fffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.38",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db07fffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.43",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3bfffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.37",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db03fffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.39",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db15fffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.41",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db39fffff.json.gz",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/gzip",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.44",
+      "url": "https://sgshiok.hong-yi.me/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz",
+      "status": 404,
+      "type": "Fetch",
+      "mimeType": "text/html",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.71",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130137.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.72",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130138.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.73",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130137.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.74",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130138.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.75",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130137.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.76",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206699/130136.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.77",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130138.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.69",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/manifest.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.78",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206700/130136.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.79",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130137.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.80",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206698/130136.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.81",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130138.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.82",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206701/130136.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.83",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130137.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.84",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130138.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.85",
+      "url": "https://www.onemap.gov.sg/maps/tiles/Grey_HD/18/206697/130136.png",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "image/undefined",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.88",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db3bfffff.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.86",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db31fffff.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.87",
+      "url": "https://sgshiok.hong-yi.me/data/lamp_posts_v1/tiles/886520db39fffff.json",
+      "status": 200,
+      "type": "Fetch",
+      "mimeType": "application/json",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "3BC4181BAC63DD1938171ECC44C22626",
+      "url": "https://sgshiok.hong-yi.me/moderation",
+      "status": 200,
+      "type": "Document",
+      "mimeType": "text/html",
+      "fromServiceWorker": false
+    },
+    {
+      "id": "28168.93",
+      "url": "https://sgshiok.hong-yi.me/icon.svg",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/svg+xml",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.95",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/webpack-4c35f89b5c7bd9b8.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.100",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/global-error-cee2e0dcec3eb4ab.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.98",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/main-app-a537def0fb37d095.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.96",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/4bd1b696-cd566323a07c169f.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.97",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/794-b926598c7e866b11.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.94",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/0ade78d5dc1c4566.css",
+      "status": 200,
+      "type": "Stylesheet",
+      "mimeType": "text/css",
+      "fromServiceWorker": true
+    },
+    {
+      "id": "28168.99",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/moderation/page-5c5962cc3f574579.js",
+      "status": 200,
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "fromServiceWorker": true
+    }
+  ],
+  "errors": [
+    {
+      "id": "28168.54",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.55",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.56",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.57",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.58",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.59",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.60",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.61",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.62",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.63",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.64",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.65",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.66",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.67",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "id": "28168.68",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "page": "moderation",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/webpack-4c35f89b5c7bd9b8.js",
+      "error": "asset body: EEXIST: file already exists, open 'C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\webpack-4c35f89b5c7bd9b8.js'"
+    },
+    {
+      "page": "moderation",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/global-error-cee2e0dcec3eb4ab.js",
+      "error": "asset body: EEXIST: file already exists, open 'C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\app\\global-error-cee2e0dcec3eb4ab.js'"
+    },
+    {
+      "page": "moderation",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/main-app-a537def0fb37d095.js",
+      "error": "asset body: EEXIST: file already exists, open 'C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\main-app-a537def0fb37d095.js'"
+    },
+    {
+      "page": "moderation",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/4bd1b696-cd566323a07c169f.js",
+      "error": "asset body: EEXIST: file already exists, open 'C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\4bd1b696-cd566323a07c169f.js'"
+    },
+    {
+      "page": "moderation",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/794-b926598c7e866b11.js",
+      "error": "asset body: EEXIST: file already exists, open 'C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\794-b926598c7e866b11.js'"
+    }
+  ],
+  "files": [
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\css\\e5ab9e3abb21f165.css",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/e5ab9e3abb21f165.css",
+      "status": 200,
+      "bytes": 37031,
+      "sha256": "2e09138fde97c0af66c7344cfd0440ed64419fbcb4fd39fb4784ff73039457cf",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\webpack-4c35f89b5c7bd9b8.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/webpack-4c35f89b5c7bd9b8.js",
+      "status": 200,
+      "bytes": 4729,
+      "sha256": "c732239f3aa17e28b54449d41e60e94a1091bff8560e2648a652cf240a63358e",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\794-b926598c7e866b11.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/794-b926598c7e866b11.js",
+      "status": 200,
+      "bytes": 242379,
+      "sha256": "0dc21a19d3b557b90c3baaf5199d63b727cea3b1e084db730dfb886905eef732",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\app\\page-c6cda5bcd84afaa6.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/page-c6cda5bcd84afaa6.js",
+      "status": 200,
+      "bytes": 109198,
+      "sha256": "8d1a2322cecbfc7602d98024f4ef4945b0b0af4794c95a7d1fdf9f8157575429",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\main-app-a537def0fb37d095.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/main-app-a537def0fb37d095.js",
+      "status": 200,
+      "bytes": 469,
+      "sha256": "349990e46eb8dd3c7e250d400f1ca977c1bc253173deae4f65ee8a54368823c4",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\app\\global-error-cee2e0dcec3eb4ab.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/global-error-cee2e0dcec3eb4ab.js",
+      "status": 200,
+      "bytes": 1129,
+      "sha256": "09fec3cf633900b87efbce04a32a2743269ca7b10917b9488d125b169602d213",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\4bd1b696-cd566323a07c169f.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/4bd1b696-cd566323a07c169f.js",
+      "status": 200,
+      "bytes": 203721,
+      "sha256": "7d5ccf185a6f85ab38ce400a7f10aa0a3496eb4e9aee1e500a85e01c4222fcec",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\8ffc485e-4439d185f5f931f0.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/8ffc485e-4439d185f5f931f0.js",
+      "status": 200,
+      "bytes": 201845,
+      "sha256": "1027a019159d1f2df0ef5868be990fd58cd5bc3c46fb2740883bad01ae122cd1",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\347.83c6c35daaa57f59.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/347.83c6c35daaa57f59.js",
+      "status": 200,
+      "bytes": 7808,
+      "sha256": "36928805a56fbf1abd953528a896c0e4e66e1959af53220cc25c767e4466cc32",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\258.4b2ac12c221f9504.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/258.4b2ac12c221f9504.js",
+      "status": 200,
+      "bytes": 37748,
+      "sha256": "688026954859fa318a5b4caeea2557b7189d22e6390c2f4ec3c8f00ec003ce25",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\css\\9e82ff4a22ea7ae3.css",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/9e82ff4a22ea7ae3.css",
+      "status": 200,
+      "bytes": 5343,
+      "sha256": "9866db9a4e866fe7992a420675bdfce633e8e8341d43814d7aa032ecf677a532",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\e919c1aa.79c05f133d391baf.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/e919c1aa.79c05f133d391baf.js",
+      "status": 200,
+      "bytes": 412554,
+      "sha256": "cfafb7689fc2b2ff23a0e53c59177c17ce3aa44c266b04ce760b083539ff7f67",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\ca4dcb09.c18d9e917ac3752d.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/ca4dcb09.c18d9e917ac3752d.js",
+      "status": 200,
+      "bytes": 568783,
+      "sha256": "a7803c242e356b85fd28aaaade62b43dcf3bf410828aa03d7c1d6c2b545f5e3b",
+      "kind": "asset",
+      "page": "home"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\css\\0ade78d5dc1c4566.css",
+      "url": "https://sgshiok.hong-yi.me/_next/static/css/0ade78d5dc1c4566.css",
+      "status": 200,
+      "bytes": 5700,
+      "sha256": "c902e2b3bb3cd3ca19c847fc40fc74331a4defa7fff4f241a0c51d86451d2ab7",
+      "kind": "asset",
+      "page": "moderation"
+    },
+    {
+      "path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\t01-candidate-local-preflight-20261011\\03\\assets\\_next\\static\\chunks\\app\\moderation\\page-5c5962cc3f574579.js",
+      "url": "https://sgshiok.hong-yi.me/_next/static/chunks/app/moderation/page-5c5962cc3f574579.js",
+      "status": 200,
+      "bytes": 35185,
+      "sha256": "710a5223e0896706ffee69b5ff96a6752591286e6062f75e79839551e9b86873",
+      "kind": "asset",
+      "page": "moderation"
+    }
+  ],
+  "capturedAt": "2026-10-11T04:35:17.687Z",
+  "finishedAt": "2026-10-11T04:35:17.687Z",
+  "chromeExit": {
+    "code": null,
+    "signal": "SIGTERM"
+  }
+}

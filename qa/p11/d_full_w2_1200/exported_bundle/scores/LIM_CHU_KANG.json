@@ -1,0 +1,2887 @@
+[
+  {
+    "best_node": null,
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": null,
+    "paths": null,
+    "postal": "709654",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 4.0,
+        "nearest_routed_m": 42.4,
+        "routed_stop_count": 2,
+        "service_count": 1,
+        "straight_line_stop_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 57.1,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "reason": "all_numeric_transit_candidates_rejected_by_bus_route_trust_gate",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 9,
+        "candidate_scores": 6,
+        "nearest_routed_m": 42.4,
+        "route_results": 8,
+        "routes_within_access_range": 2
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 8
+      },
+      "untrusted_bus_routes": {
+        "access_connector_trust_max_m": 40.0,
+        "access_connector_trust_min_ratio": 0.2,
+        "candidate_count": 2,
+        "endpoint_snap_guard_min_m": 25.0,
+        "endpoint_snap_guard_min_ratio": 0.6,
+        "examples": [
+          {
+            "bus_stop_code": "34009",
+            "direct_m": 69.7,
+            "name": "Police Coast Guard",
+            "routed_m": 110.3,
+            "routing_type": "sheltered"
+          },
+          {
+            "bus_stop_code": "34051",
+            "direct_m": 279.2,
+            "name": "Aft Lim Chu Kang Lane 8",
+            "routed_m": 341.1,
+            "routing_type": "sheltered"
+          }
+        ],
+        "policy": "skipped_from_routed_scoring; long-detour bus candidates may still use partial direct fallback",
+        "reason_counts": {
+          "dominant_unrouted_bus_endpoint_snap": 1,
+          "low_trust_bus_stop_road_centerline_route": 1
+        },
+        "road_centerline_guard_max_pedestrian_m": 25.0,
+        "road_centerline_guard_min_m": 50.0,
+        "road_centerline_guard_min_ratio": 0.5
+      }
+    },
+    "state": "NO_TRANSIT_IN_RANGE",
+    "subscores": null,
+    "total": null
+  },
+  {
+    "best_node": {
+      "exit": "33021",
+      "name": "Opp Neo Tiew Rd",
+      "routed_m": null,
+      "snap_distance_m": 20.0,
+      "station": "Opp Neo Tiew Rd",
+      "straight_line_m": 148.6,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 148.6,
+        "geometry_ref": "710004_bus:33021",
+        "node_id": "bus:33021",
+        "node_name": "Opp Neo Tiew Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 148.6,
+          "shortest_m": 148.6
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 212.2,
+        "geometry_ref": "710004_bus:33029",
+        "node_id": "bus:33029",
+        "node_name": "Aft Neo Tiew Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 380.7,
+          "shortest_m": 380.7
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [],
+    "paths": {
+      "detour_pct": 0.0,
+      "routing_type": "direct_bus_fallback_unrouted",
+      "sheltered_m": 148.6,
+      "shortest_m": 148.6
+    },
+    "postal": "710004",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 4.0,
+        "nearest_routed_m": 215.1,
+        "routed_stop_count": 1,
+        "service_count": 1,
+        "straight_line_stop_count": 4
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 1,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 2,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 3.21,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 148.6,
+        "nearest_graph_routed_m": 239.0,
+        "radius_m": 300.0,
+        "reason": "low_trust_bus_stop_road_centerline_route",
+        "reason_counts": {
+          "low_trust_bus_stop_road_centerline_route": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 18.0,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 13,
+        "candidate_scores": 11,
+        "nearest_routed_m": 215.1,
+        "route_results": 11,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 4,
+        "mrt_lrt_exit_candidates": 11
+      },
+      "untrusted_bus_routes": {
+        "access_connector_trust_max_m": 40.0,
+        "access_connector_trust_min_ratio": 0.2,
+        "candidate_count": 2,
+        "endpoint_snap_guard_min_m": 25.0,
+        "endpoint_snap_guard_min_ratio": 0.6,
+        "examples": [
+          {
+            "bus_stop_code": "33021",
+            "direct_m": 148.6,
+            "name": "Opp Neo Tiew Rd",
+            "routed_m": 239.0,
+            "routing_type": "sheltered_with_bus_stop_access_connector"
+          },
+          {
+            "bus_stop_code": "33039",
+            "direct_m": 179.5,
+            "name": "Opp Jln Bahtera",
+            "routed_m": 244.2,
+            "routing_type": "sheltered"
+          }
+        ],
+        "policy": "skipped_from_routed_scoring; long-detour bus candidates may still use partial direct fallback",
+        "reason_counts": {
+          "low_trust_bus_stop_road_centerline_route": 2
+        },
+        "road_centerline_guard_max_pedestrian_m": 25.0,
+        "road_centerline_guard_min_m": 50.0,
+        "road_centerline_guard_min_ratio": 0.5
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "33021",
+          "name": "Opp Neo Tiew Rd",
+          "routed_m": null,
+          "snap_distance_m": 20.0,
+          "station": "Opp Neo Tiew Rd",
+          "straight_line_m": 148.6,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 148.6,
+          "shortest_m": 148.6
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 53.1
+      },
+      "bus": {
+        "best_node": {
+          "exit": "33021",
+          "name": "Opp Neo Tiew Rd",
+          "routed_m": null,
+          "snap_distance_m": 20.0,
+          "station": "Opp Neo Tiew Rd",
+          "straight_line_m": 148.6,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 148.6,
+          "shortest_m": 148.6
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 53.1
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED_PARTIAL",
+    "subscores": {
+      "access": 100.0,
+      "bus": 90.7,
+      "crossing": null,
+      "heat": null,
+      "rain": null
+    },
+    "total": 53.1
+  },
+  {
+    "best_node": {
+      "exit": "33021",
+      "name": "Opp Neo Tiew Rd",
+      "routed_m": null,
+      "snap_distance_m": 20.0,
+      "station": "Opp Neo Tiew Rd",
+      "straight_line_m": 88.9,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 88.9,
+        "geometry_ref": "710005_bus:33021",
+        "node_id": "bus:33021",
+        "node_name": "Opp Neo Tiew Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 88.9,
+          "shortest_m": 88.9
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 138.4,
+        "geometry_ref": "710005_bus:33039",
+        "node_id": "bus:33039",
+        "node_name": "Opp Jln Bahtera",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 138.4,
+          "shortest_m": 138.4
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 182.6,
+        "geometry_ref": "710005_bus:33029",
+        "node_id": "bus:33029",
+        "node_name": "Aft Neo Tiew Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 182.6,
+          "shortest_m": 182.6
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [],
+    "paths": {
+      "detour_pct": 0.0,
+      "routing_type": "direct_bus_fallback_unrouted",
+      "sheltered_m": 88.9,
+      "shortest_m": 88.9
+    },
+    "postal": "710005",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 4
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 3.21,
+        "candidate_count": 3,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 88.9,
+        "nearest_graph_routed_m": 90.3,
+        "radius_m": 300.0,
+        "reason": "multiple_implausible_graph_routes_to_datamall_bus_stops_within_direct_radius",
+        "reason_counts": {
+          "dominant_unrouted_bus_endpoint_and_access_connectors": 1,
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 2
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 32.3,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 13,
+        "candidate_scores": 12,
+        "nearest_routed_m": 436.2,
+        "route_results": 11,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 4,
+        "mrt_lrt_exit_candidates": 11
+      },
+      "untrusted_bus_routes": {
+        "access_connector_trust_max_m": 40.0,
+        "access_connector_trust_min_ratio": 0.2,
+        "candidate_count": 1,
+        "endpoint_snap_guard_min_m": 25.0,
+        "endpoint_snap_guard_min_ratio": 0.6,
+        "examples": [
+          {
+            "bus_stop_code": "33021",
+            "direct_m": 88.9,
+            "name": "Opp Neo Tiew Rd",
+            "routed_m": 90.3,
+            "routing_type": "sheltered_with_bus_stop_access_connector"
+          }
+        ],
+        "policy": "skipped_from_routed_scoring; long-detour bus candidates may still use partial direct fallback",
+        "reason_counts": {
+          "dominant_unrouted_bus_endpoint_and_access_connectors": 1
+        },
+        "road_centerline_guard_max_pedestrian_m": 25.0,
+        "road_centerline_guard_min_m": 50.0,
+        "road_centerline_guard_min_ratio": 0.5
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "33021",
+          "name": "Opp Neo Tiew Rd",
+          "routed_m": null,
+          "snap_distance_m": 20.0,
+          "station": "Opp Neo Tiew Rd",
+          "straight_line_m": 88.9,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 88.9,
+          "shortest_m": 88.9
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 53.1
+      },
+      "bus": {
+        "best_node": {
+          "exit": "33021",
+          "name": "Opp Neo Tiew Rd",
+          "routed_m": null,
+          "snap_distance_m": 20.0,
+          "station": "Opp Neo Tiew Rd",
+          "straight_line_m": 88.9,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 88.9,
+          "shortest_m": 88.9
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 53.1
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED_PARTIAL",
+    "subscores": {
+      "access": 100.0,
+      "bus": 90.7,
+      "crossing": null,
+      "heat": null,
+      "rain": null
+    },
+    "total": 53.1
+  },
+  {
+    "best_node": null,
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": null,
+    "paths": null,
+    "postal": "718767",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 5.25,
+        "nearest_routed_m": 146.3,
+        "routed_stop_count": 1,
+        "service_count": 1,
+        "straight_line_stop_count": 1
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 40.5,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "reason": "all_numeric_transit_candidates_rejected_by_bus_route_trust_gate",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 8,
+        "candidate_scores": 6,
+        "nearest_routed_m": 146.3,
+        "route_results": 7,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 8
+      },
+      "untrusted_bus_routes": {
+        "access_connector_trust_max_m": 40.0,
+        "access_connector_trust_min_ratio": 0.2,
+        "candidate_count": 1,
+        "endpoint_snap_guard_min_m": 25.0,
+        "endpoint_snap_guard_min_ratio": 0.6,
+        "examples": [
+          {
+            "bus_stop_code": "49249",
+            "direct_m": 117.2,
+            "name": "Aft Neo Tiew Rd",
+            "routed_m": 193.2,
+            "routing_type": "sheltered"
+          }
+        ],
+        "policy": "skipped_from_routed_scoring; long-detour bus candidates may still use partial direct fallback",
+        "reason_counts": {
+          "low_trust_bus_stop_road_centerline_route": 1
+        },
+        "road_centerline_guard_max_pedestrian_m": 25.0,
+        "road_centerline_guard_min_m": 50.0,
+        "road_centerline_guard_min_ratio": 0.5
+      }
+    },
+    "state": "NO_TRANSIT_IN_RANGE",
+    "subscores": null,
+    "total": null
+  },
+  {
+    "best_node": {
+      "exit": "49249",
+      "name": "Aft Neo Tiew Rd",
+      "routed_m": null,
+      "snap_distance_m": 6.4,
+      "station": "Aft Neo Tiew Rd",
+      "straight_line_m": 121.1,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 121.1,
+        "geometry_ref": "718772_bus:49249",
+        "node_id": "bus:49249",
+        "node_name": "Aft Neo Tiew Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 121.1,
+          "shortest_m": 121.1
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [],
+    "paths": {
+      "detour_pct": 0.0,
+      "routing_type": "direct_bus_fallback_unrouted",
+      "sheltered_m": 121.1,
+      "shortest_m": 121.1
+    },
+    "postal": "718772",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 5.25,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 121.1,
+        "nearest_graph_routed_m": 455.6,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 52.1,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 8,
+        "candidate_scores": 7,
+        "nearest_routed_m": 397.1,
+        "route_results": 7,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 8
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "49249",
+          "name": "Aft Neo Tiew Rd",
+          "routed_m": null,
+          "snap_distance_m": 6.4,
+          "station": "Aft Neo Tiew Rd",
+          "straight_line_m": 121.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 121.1,
+          "shortest_m": 121.1
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 75.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 50.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "49249",
+          "name": "Aft Neo Tiew Rd",
+          "routed_m": null,
+          "snap_distance_m": 6.4,
+          "station": "Aft Neo Tiew Rd",
+          "straight_line_m": 121.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 121.1,
+          "shortest_m": 121.1
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 75.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 50.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED_PARTIAL",
+    "subscores": {
+      "access": 100.0,
+      "bus": 75.0,
+      "crossing": null,
+      "heat": null,
+      "rain": null
+    },
+    "total": 50.0
+  },
+  {
+    "best_node": null,
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": null,
+    "paths": null,
+    "postal": "718778",
+    "provenance": {
+      "access_zero_credit_m": 1200.0,
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 0
+      },
+      "manifest": "raw/manifest.json",
+      "nearest_routed_m": 9739.0,
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 40.3,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "reason": "all_routed_transit_candidates_beyond_access_range",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 4,
+        "candidate_scores": 4,
+        "nearest_routed_m": 9739.0,
+        "route_results": 4,
+        "routes_within_access_range": 0
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 0,
+        "mrt_lrt_exit_candidates": 4
+      }
+    },
+    "state": "NO_TRANSIT_IN_RANGE",
+    "subscores": null,
+    "total": null
+  },
+  {
+    "best_node": {
+      "exit": "33041",
+      "name": "Opp Lim Chu Kang Lane 3",
+      "routed_m": 199.2,
+      "snap_distance_m": 11.0,
+      "station": "Opp Lim Chu Kang Lane 3",
+      "straight_line_m": 127.1,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 127.1,
+        "geometry_ref": "718794_bus:33041",
+        "node_id": "bus:33041",
+        "node_name": "Opp Lim Chu Kang Lane 3",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 199.2,
+          "shortest_m": 199.2
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 134.5,
+        "geometry_ref": "718794_bus:33049",
+        "node_id": "bus:33049",
+        "node_name": "Aft Lim Chu Kang Lane 3",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 262.1,
+          "shortest_m": 262.1
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 303.2,
+        "geometry_ref": "718794_bus:33059",
+        "node_id": "bus:33059",
+        "node_name": "Aft Lim Chu Kang Lane 3A",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 498.2,
+          "shortest_m": 498.2
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.42743, 103.70542",
+        "len_m": 199.2,
+        "location": {
+          "lat": 1.427429,
+          "lon": 103.70542
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 11.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 37.5,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 26.5,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 199.2,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 199.2,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "718794",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 3.21,
+        "nearest_routed_m": 161.7,
+        "routed_stop_count": 2,
+        "service_count": 2,
+        "straight_line_stop_count": 3
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 1,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 26.5,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 10,
+        "candidate_scores": 9,
+        "nearest_routed_m": 161.7,
+        "route_results": 9,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 8
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "33041",
+          "name": "Opp Lim Chu Kang Lane 3",
+          "routed_m": 199.2,
+          "snap_distance_m": 11.0,
+          "station": "Opp Lim Chu Kang Lane 3",
+          "straight_line_m": 127.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.42743, 103.70542",
+            "len_m": 199.2,
+            "location": {
+              "lat": 1.427429,
+              "lon": 103.70542
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 11.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 37.5,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 26.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 199.2,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 199.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 58.1
+      },
+      "bus": {
+        "best_node": {
+          "exit": "33041",
+          "name": "Opp Lim Chu Kang Lane 3",
+          "routed_m": 199.2,
+          "snap_distance_m": 11.0,
+          "station": "Opp Lim Chu Kang Lane 3",
+          "straight_line_m": 127.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.42743, 103.70542",
+            "len_m": 199.2,
+            "location": {
+              "lat": 1.427429,
+              "lon": 103.70542
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 11.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 37.5,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 26.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 199.2,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 199.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 58.1
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 90.7,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 58.1
+  },
+  {
+    "best_node": {
+      "exit": "49239",
+      "name": "Opp Nyee Phoe Group",
+      "routed_m": null,
+      "snap_distance_m": 39.6,
+      "station": "Opp Nyee Phoe Group",
+      "straight_line_m": 102.4,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 102.4,
+        "geometry_ref": "718819_bus:49239",
+        "node_id": "bus:49239",
+        "node_name": "Opp Nyee Phoe Group",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 102.4,
+          "shortest_m": 102.4
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [],
+    "paths": {
+      "detour_pct": 0.0,
+      "routing_type": "direct_bus_fallback_unrouted",
+      "sheltered_m": 102.4,
+      "shortest_m": 102.4
+    },
+    "postal": "718819",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 5.25,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 102.4,
+        "nearest_graph_routed_m": 458.3,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 17.9,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 4,
+        "candidate_scores": 3,
+        "nearest_routed_m": 400.8,
+        "route_results": 3,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 4
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "49239",
+          "name": "Opp Nyee Phoe Group",
+          "routed_m": null,
+          "snap_distance_m": 39.6,
+          "station": "Opp Nyee Phoe Group",
+          "straight_line_m": 102.4,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 102.4,
+          "shortest_m": 102.4
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 75.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 50.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "49239",
+          "name": "Opp Nyee Phoe Group",
+          "routed_m": null,
+          "snap_distance_m": 39.6,
+          "station": "Opp Nyee Phoe Group",
+          "straight_line_m": 102.4,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 102.4,
+          "shortest_m": 102.4
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 75.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 50.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED_PARTIAL",
+    "subscores": {
+      "access": 100.0,
+      "bus": 75.0,
+      "crossing": null,
+      "heat": null,
+      "rain": null
+    },
+    "total": 50.0
+  },
+  {
+    "best_node": {
+      "exit": "33041",
+      "name": "Opp Lim Chu Kang Lane 3",
+      "routed_m": null,
+      "snap_distance_m": 11.0,
+      "station": "Opp Lim Chu Kang Lane 3",
+      "straight_line_m": 145.1,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 145.1,
+        "geometry_ref": "718827_bus:33041",
+        "node_id": "bus:33041",
+        "node_name": "Opp Lim Chu Kang Lane 3",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 145.1,
+          "shortest_m": 145.1
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 235.4,
+        "geometry_ref": "718827_bus:33049",
+        "node_id": "bus:33049",
+        "node_name": "Aft Lim Chu Kang Lane 3",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 235.4,
+          "shortest_m": 235.4
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 238.0,
+        "geometry_ref": "718827_bus:33059",
+        "node_id": "bus:33059",
+        "node_name": "Aft Lim Chu Kang Lane 3A",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 238.0,
+          "shortest_m": 238.0
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [],
+    "paths": {
+      "detour_pct": 0.0,
+      "routing_type": "direct_bus_fallback_unrouted",
+      "sheltered_m": 145.1,
+      "shortest_m": 145.1
+    },
+    "postal": "718827",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 3
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 3.21,
+        "candidate_count": 3,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 145.1,
+        "nearest_graph_routed_m": 398.5,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 3
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 32.3,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 10,
+        "candidate_scores": 9,
+        "nearest_routed_m": 355.2,
+        "route_results": 9,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 8
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "33041",
+          "name": "Opp Lim Chu Kang Lane 3",
+          "routed_m": null,
+          "snap_distance_m": 11.0,
+          "station": "Opp Lim Chu Kang Lane 3",
+          "straight_line_m": 145.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 145.1,
+          "shortest_m": 145.1
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 53.1
+      },
+      "bus": {
+        "best_node": {
+          "exit": "33041",
+          "name": "Opp Lim Chu Kang Lane 3",
+          "routed_m": null,
+          "snap_distance_m": 11.0,
+          "station": "Opp Lim Chu Kang Lane 3",
+          "straight_line_m": 145.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 145.1,
+          "shortest_m": 145.1
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 53.1
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED_PARTIAL",
+    "subscores": {
+      "access": 100.0,
+      "bus": 90.7,
+      "crossing": null,
+      "heat": null,
+      "rain": null
+    },
+    "total": 53.1
+  },
+  {
+    "best_node": {
+      "exit": "33041",
+      "name": "Opp Lim Chu Kang Lane 3",
+      "routed_m": 387.7,
+      "snap_distance_m": 11.0,
+      "station": "Opp Lim Chu Kang Lane 3",
+      "straight_line_m": 278.3,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 270.8,
+        "geometry_ref": "718836_bus:33049",
+        "node_id": "bus:33049",
+        "node_name": "Aft Lim Chu Kang Lane 3",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 452.5,
+          "shortest_m": 452.5
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 278.3,
+        "geometry_ref": "718836_bus:33041",
+        "node_id": "bus:33041",
+        "node_name": "Opp Lim Chu Kang Lane 3",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 387.7,
+          "shortest_m": 387.7
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.42772, 103.70467",
+        "len_m": 387.7,
+        "location": {
+          "lat": 1.427719,
+          "lon": 103.704674
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 11.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 42.5,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 31.5,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 387.7,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 387.7,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "718836",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 31.5,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 11,
+        "candidate_scores": 11,
+        "nearest_routed_m": 345.2,
+        "route_results": 10,
+        "routes_within_access_range": 2
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 11
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "33041",
+          "name": "Opp Lim Chu Kang Lane 3",
+          "routed_m": 387.7,
+          "snap_distance_m": 11.0,
+          "station": "Opp Lim Chu Kang Lane 3",
+          "straight_line_m": 278.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.42772, 103.70467",
+            "len_m": 387.7,
+            "location": {
+              "lat": 1.427719,
+              "lon": 103.704674
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 11.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 42.5,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 31.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 387.7,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 387.7,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 40.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "33041",
+          "name": "Opp Lim Chu Kang Lane 3",
+          "routed_m": 387.7,
+          "snap_distance_m": 11.0,
+          "station": "Opp Lim Chu Kang Lane 3",
+          "straight_line_m": 278.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.42772, 103.70467",
+            "len_m": 387.7,
+            "location": {
+              "lat": 1.427719,
+              "lon": 103.704674
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 11.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 42.5,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 31.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 387.7,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 387.7,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 40.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 40.0
+  },
+  {
+    "best_node": {
+      "exit": "33049",
+      "name": "Aft Lim Chu Kang Lane 3",
+      "routed_m": 246.7,
+      "snap_distance_m": 18.9,
+      "station": "Aft Lim Chu Kang Lane 3",
+      "straight_line_m": 179.3,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 50.4,
+        "geometry_ref": "718915_bus:33041",
+        "node_id": "bus:33041",
+        "node_name": "Opp Lim Chu Kang Lane 3",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 50.4,
+          "shortest_m": 50.4
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 179.3,
+        "geometry_ref": "718915_bus:33049",
+        "node_id": "bus:33049",
+        "node_name": "Aft Lim Chu Kang Lane 3",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 246.7,
+          "shortest_m": 246.7
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 207.4,
+        "geometry_ref": "718915_bus:33059",
+        "node_id": "bus:33059",
+        "node_name": "Aft Lim Chu Kang Lane 3A",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 207.4,
+          "shortest_m": 207.4
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 303.1,
+        "geometry_ref": "718915_bus:33051",
+        "node_id": "bus:33051",
+        "node_name": "Bef Lim Chu Kang Lane 3A",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 449.0,
+          "shortest_m": 449.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.42712, 103.70558",
+        "len_m": 246.7,
+        "location": {
+          "lat": 1.427118,
+          "lon": 103.705576
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 18.9,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 40.8,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 21.9,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 246.7,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 246.7,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "718915",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 3.21,
+        "nearest_routed_m": 107.1,
+        "routed_stop_count": 2,
+        "service_count": 2,
+        "straight_line_stop_count": 4
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 3,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 3.21,
+        "candidate_count": 2,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 50.4,
+        "nearest_graph_routed_m": 83.9,
+        "radius_m": 300.0,
+        "reason": "multiple_implausible_graph_routes_to_datamall_bus_stops_within_direct_radius",
+        "reason_counts": {
+          "dominant_unrouted_bus_endpoint_and_access_connectors": 1,
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 21.9,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 11,
+        "candidate_scores": 10,
+        "nearest_routed_m": 107.1,
+        "route_results": 10,
+        "routes_within_access_range": 4
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 4,
+        "mrt_lrt_exit_candidates": 8
+      },
+      "untrusted_bus_routes": {
+        "access_connector_trust_max_m": 40.0,
+        "access_connector_trust_min_ratio": 0.2,
+        "candidate_count": 1,
+        "endpoint_snap_guard_min_m": 25.0,
+        "endpoint_snap_guard_min_ratio": 0.6,
+        "examples": [
+          {
+            "bus_stop_code": "33041",
+            "direct_m": 50.4,
+            "name": "Opp Lim Chu Kang Lane 3",
+            "routed_m": 83.9,
+            "routing_type": "sheltered_with_bus_stop_access_connector"
+          }
+        ],
+        "policy": "skipped_from_routed_scoring; long-detour bus candidates may still use partial direct fallback",
+        "reason_counts": {
+          "dominant_unrouted_bus_endpoint_and_access_connectors": 1
+        },
+        "road_centerline_guard_max_pedestrian_m": 25.0,
+        "road_centerline_guard_min_m": 50.0,
+        "road_centerline_guard_min_ratio": 0.5
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "33049",
+          "name": "Aft Lim Chu Kang Lane 3",
+          "routed_m": 246.7,
+          "snap_distance_m": 18.9,
+          "station": "Aft Lim Chu Kang Lane 3",
+          "straight_line_m": 179.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.42712, 103.70558",
+            "len_m": 246.7,
+            "location": {
+              "lat": 1.427118,
+              "lon": 103.705576
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 18.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 40.8,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 21.9,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 246.7,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 246.7,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 58.1
+      },
+      "bus": {
+        "best_node": {
+          "exit": "33049",
+          "name": "Aft Lim Chu Kang Lane 3",
+          "routed_m": 246.7,
+          "snap_distance_m": 18.9,
+          "station": "Aft Lim Chu Kang Lane 3",
+          "straight_line_m": 179.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.42712, 103.70558",
+            "len_m": 246.7,
+            "location": {
+              "lat": 1.427118,
+              "lon": 103.705576
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 18.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 40.8,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 21.9,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 246.7,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 246.7,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 58.1
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 90.7,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 58.1
+  },
+  {
+    "best_node": {
+      "exit": "33019",
+      "name": "B20 Lim Chu Kang Rd",
+      "routed_m": 76.5,
+      "snap_distance_m": 17.0,
+      "station": "B20 Lim Chu Kang Rd",
+      "straight_line_m": 65.3,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 65.3,
+        "geometry_ref": "719454_bus:33019",
+        "node_id": "bus:33019",
+        "node_name": "B20 Lim Chu Kang Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 76.5,
+          "shortest_m": 76.5
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 185.5,
+        "geometry_ref": "719454_bus:33029",
+        "node_id": "bus:33029",
+        "node_name": "Aft Neo Tiew Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 241.3,
+          "shortest_m": 241.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 247.5,
+        "geometry_ref": "719454_bus:32081",
+        "node_id": "bus:32081",
+        "node_name": "Sg Gedong Camp",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 306.7,
+          "shortest_m": 306.7
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 292.7,
+        "geometry_ref": "719454_bus:33021",
+        "node_id": "bus:33021",
+        "node_name": "Opp Neo Tiew Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 360.4,
+          "shortest_m": 360.4
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.41946, 103.70202",
+        "len_m": 76.5,
+        "location": {
+          "lat": 1.419461,
+          "lon": 103.702024
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 17.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 29.5,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 12.6,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 76.5,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 76.5,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "719454",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 3.21,
+        "nearest_routed_m": 22.9,
+        "routed_stop_count": 3,
+        "service_count": 2,
+        "straight_line_stop_count": 5
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 2,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 12.6,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 14,
+        "candidate_scores": 13,
+        "nearest_routed_m": 22.9,
+        "route_results": 13,
+        "routes_within_access_range": 5
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 5,
+        "mrt_lrt_exit_candidates": 11
+      },
+      "untrusted_bus_routes": {
+        "access_connector_trust_max_m": 40.0,
+        "access_connector_trust_min_ratio": 0.2,
+        "candidate_count": 1,
+        "endpoint_snap_guard_min_m": 25.0,
+        "endpoint_snap_guard_min_ratio": 0.6,
+        "examples": [
+          {
+            "bus_stop_code": "33011",
+            "direct_m": 54.4,
+            "name": "B19 Lim Chu Kang Rd",
+            "routed_m": 59.0,
+            "routing_type": "sheltered"
+          }
+        ],
+        "policy": "skipped_from_routed_scoring; long-detour bus candidates may still use partial direct fallback",
+        "reason_counts": {
+          "dominant_unrouted_bus_endpoint_snap": 1
+        },
+        "road_centerline_guard_max_pedestrian_m": 25.0,
+        "road_centerline_guard_min_m": 50.0,
+        "road_centerline_guard_min_ratio": 0.5
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "33019",
+          "name": "B20 Lim Chu Kang Rd",
+          "routed_m": 76.5,
+          "snap_distance_m": 17.0,
+          "station": "B20 Lim Chu Kang Rd",
+          "straight_line_m": 65.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.41946, 103.70202",
+            "len_m": 76.5,
+            "location": {
+              "lat": 1.419461,
+              "lon": 103.702024
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 17.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 29.5,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 12.6,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 76.5,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 76.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 58.1
+      },
+      "bus": {
+        "best_node": {
+          "exit": "33019",
+          "name": "B20 Lim Chu Kang Rd",
+          "routed_m": 76.5,
+          "snap_distance_m": 17.0,
+          "station": "B20 Lim Chu Kang Rd",
+          "straight_line_m": 65.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.41946, 103.70202",
+            "len_m": 76.5,
+            "location": {
+              "lat": 1.419461,
+              "lon": 103.702024
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 17.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 29.5,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 12.6,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 76.5,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 76.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 90.7,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 58.1
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 90.7,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 58.1
+  },
+  {
+    "best_node": {
+      "exit": "49211",
+      "name": "PUB Quarter",
+      "routed_m": 246.8,
+      "snap_distance_m": 30.8,
+      "station": "PUB Quarter",
+      "straight_line_m": 178.9,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 178.9,
+        "geometry_ref": "739453_bus:49211",
+        "node_id": "bus:49211",
+        "node_name": "PUB Quarter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.119,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 246.8,
+          "shortest_m": 246.8
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 200.6,
+        "geometry_ref": "739453_bus:49219",
+        "node_id": "bus:49219",
+        "node_name": "Opp PUB Quarter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.099,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.182,
+          "sheltered_m": 296.7,
+          "shortest_m": 296.7
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 223.4,
+        "geometry_ref": "739453_bus:49199",
+        "node_id": "bus:49199",
+        "node_name": "Kranji Resvr Pk B",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.098,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.206,
+          "sheltered_m": 298.8,
+          "shortest_m": 298.8
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.44022, 103.73520",
+        "len_m": 18.7,
+        "location": {
+          "lat": 1.440217,
+          "lon": 103.735205
+        }
+      },
+      {
+        "label": "exposed gap near 1.43926, 103.73519",
+        "len_m": 198.8,
+        "location": {
+          "lat": 1.439257,
+          "lon": 103.735189
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 29.4,
+      "covered_ratio": 0.119,
+      "destination_snap_connector_m": 30.8,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 49.5,
+      "heat_comfort_m": 29.4,
+      "heat_comfort_ratio": 0.119,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 18.7,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 246.8,
+      "shortest_covered_ratio": 0.119,
+      "shortest_m": 246.8,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "739453",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 5.25,
+        "nearest_routed_m": 197.4,
+        "routed_stop_count": 1,
+        "service_count": 1,
+        "straight_line_stop_count": 3
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 1,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 3,
+        "skipped_ineligible_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 18.7,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 6,
+        "candidate_scores": 5,
+        "nearest_routed_m": 197.4,
+        "route_results": 5,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 4
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "49211",
+          "name": "PUB Quarter",
+          "routed_m": 246.8,
+          "snap_distance_m": 30.8,
+          "station": "PUB Quarter",
+          "straight_line_m": 178.9,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.44022, 103.73520",
+            "len_m": 18.7,
+            "location": {
+              "lat": 1.440217,
+              "lon": 103.735205
+            }
+          },
+          {
+            "label": "exposed gap near 1.43926, 103.73519",
+            "len_m": 198.8,
+            "location": {
+              "lat": 1.439257,
+              "lon": 103.735189
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 29.4,
+          "covered_ratio": 0.119,
+          "destination_snap_connector_m": 30.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 49.5,
+          "heat_comfort_m": 29.4,
+          "heat_comfort_ratio": 0.119,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 18.7,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 246.8,
+          "shortest_covered_ratio": 0.119,
+          "shortest_m": 246.8,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 75.0,
+          "crossing": 100.0,
+          "heat": 11.9,
+          "rain": 11.9
+        },
+        "total": 59.8
+      },
+      "bus": {
+        "best_node": {
+          "exit": "49211",
+          "name": "PUB Quarter",
+          "routed_m": 246.8,
+          "snap_distance_m": 30.8,
+          "station": "PUB Quarter",
+          "straight_line_m": 178.9,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.44022, 103.73520",
+            "len_m": 18.7,
+            "location": {
+              "lat": 1.440217,
+              "lon": 103.735205
+            }
+          },
+          {
+            "label": "exposed gap near 1.43926, 103.73519",
+            "len_m": 198.8,
+            "location": {
+              "lat": 1.439257,
+              "lon": 103.735189
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 29.4,
+          "covered_ratio": 0.119,
+          "destination_snap_connector_m": 30.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 49.5,
+          "heat_comfort_m": 29.4,
+          "heat_comfort_ratio": 0.119,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 18.7,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 246.8,
+          "shortest_covered_ratio": 0.119,
+          "shortest_m": 246.8,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 75.0,
+          "crossing": 100.0,
+          "heat": 11.9,
+          "rain": 11.9
+        },
+        "total": 59.8
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 75.0,
+      "crossing": 100.0,
+      "heat": 11.9,
+      "rain": 11.9
+    },
+    "total": 59.8
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-09-09T00:00:00+00:00",
+  "catalogSha256": "89c342a751272b2e7f3f9759d78539bdc722dd9b42d5c2832be898bf32987960",
+  "baselineMeaning": "Fixture input metadata only",
+  "stateRestored": false,
+  "previousStateSha256": null,
+  "noticeDelivery": "not_configured",
+  "sources": [
+    {
+      "key": "rail",
+      "name": "Rail",
+      "adapter": "manual",
+      "result": {
+        "outcome": "manual",
+        "attempted": false
+      },
+      "state": {
+        "version": 1,
+        "sourceKey": "rail",
+        "sourceContext": "784b339f424d4c2ec6b9d39a578b9670f922630057e755e3c3f9645d12461f9d",
+        "evaluatedAt": "2026-09-09T00:00:00Z",
+        "lastAttemptAt": null,
+        "lastSuccessfulCheckAt": null,
+        "availability": "manual",
+        "availabilityReason": null,
+        "statusCode": null,
+        "retryAt": null,
+        "freshness": {
+          "status": "manual",
+          "publisherUpdatedAt": "2026-08-01T00:00:00Z",
+          "ageDays": null,
+          "staleAfterDays": 120
+        },
+        "observedFreshness": {
+          "status": "manual",
+          "publisherUpdatedAt": null,
+          "ageDays": null,
+          "staleAfterDays": 120
+        },
+        "latestObservation": null,
+        "lastKnownRevision": null,
+        "comparison": "manual",
+        "priorStateInvalid": false,
+        "episode": 1,
+        "conditionId": "4e75a2621589d227ca2369e4d74f0d8afb520c29535fe2eeac81282af35bb38d",
+        "pendingNotices": [],
+        "lastAcknowledgedAt": null
+      }
+    }
+  ],
+  "bounds": {
+    "maxRequests": 24,
+    "maxSeconds": 300,
+    "maxBytesPerResponse": 262144,
+    "requestSeconds": 10,
+    "perHostIntervalSeconds": 13
+  },
+  "finishedAt": "2026-09-09T00:00:00+00:00",
+  "elapsedSeconds": 0.031000000002677552,
+  "transport": {
+    "requests": 0,
+    "bodyBytes": 0,
+    "responses": []
+  },
+  "pendingNotices": [],
+  "counts": {
+    "sources": 1,
+    "attempted": 0,
+    "outcomes": {
+      "manual": 1
+    }
+  },
+  "checkCompleted": true,
+  "integrity": {
+    "status": "ok",
+    "before": {
+      "pipeline/config/sources.yaml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "raw/manifest.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "after": {
+      "pipeline/config/sources.yaml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "raw/manifest.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  },
+  "persistence": {
+    "status": "verified",
+    "stateSha256": "8747c49504a14af645ebf9d80fdc3200547d9f7964a4390cb4d989d3eb1c67fb"
+  },
+  "exitCode": 0,
+  "runStatus": "ok"
+}

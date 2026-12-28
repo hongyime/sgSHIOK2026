@@ -1,0 +1,38 @@
+installed_dependencies=ok
+▲ Next.js 16.4.0 (webpack)
+✓ Running next.config.js took 149ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 60s
+  Running TypeScript ...
+  Finished TypeScript in 6.5s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/8) ...
+  Generating static pages using 7 workers (2/8) 
+  Generating static pages using 7 workers (4/8) 
+  Generating static pages using 7 workers (6/8) 
+✓ Generating static pages using 7 workers (8/8) in 1732ms
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/moderation/context
+├ ƒ /api/moderation/decision
+├ ƒ /api/moderation/login
+├ ƒ /api/moderation/logout
+├ ƒ /api/moderation/queue
+├ ƒ /api/onemap-route
+├ ƒ /api/onemap-search
+├ ƒ /api/reports
+├ ○ /icon.svg
+├ ƒ /moderation
+├ ○ /robots.txt
+└ ○ /sitemap.xml
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+{"built":true,"retention":{"manifestSha256":"a42e42663d58992d9a502fade97304414e5d112f8c68a7013002a713997333ed","buildId":"fyMYuQzDPWC_Qlxu228Rs","retainedBuildIds":["bld_403kn1yag","bld_6ji4ku2ks"],"files":24,"bytes":3249731}}

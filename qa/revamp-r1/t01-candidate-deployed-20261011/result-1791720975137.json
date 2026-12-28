@@ -1,0 +1,36 @@
+{
+  "startedAt": "2026-10-11T12:13:36.794Z",
+  "deployment": "dpl_7mLqLdZmsEaPE9mcKjrqh8pUZmZz",
+  "url": "https://sgshiok-4x5z2q430-theprawnvercel.vercel.app/",
+  "checks": [
+    {
+      "name": "temporary access bootstrap reached candidate host",
+      "passed": true,
+      "detail": "sgshiok-4x5z2q430-theprawnvercel.vercel.app"
+    },
+    {
+      "name": "candidate HTML identity and application shell",
+      "passed": true,
+      "detail": {
+        "host": "sgshiok-4x5z2q430-theprawnvercel.vercel.app",
+        "title": "S.H.I.O.K. Shelter Map",
+        "ready": "complete",
+        "input": true
+      }
+    }
+  ],
+  "screenshots": [],
+  "dataRequests": [],
+  "errors": [],
+  "initial": {
+    "host": "sgshiok-4x5z2q430-theprawnvercel.vercel.app",
+    "title": "S.H.I.O.K. Shelter Map",
+    "ready": "complete",
+    "input": true
+  },
+  "failure": "Error: route 018956 timeout: {\"host\":\"sgshiok-4x5z2q430-theprawnvercel.vercel.app\",\"url\":\"/\",\"postal\":null,\"status\":\"idle\",\"routeKey\":\"1:shiokest:\",\"routeFeatures\":0,\"mapMoving\":false,\"scrollWidth\":1440,\"width\":1440,\"height\":950,\"text\":\" \\nOneMap\\n © contributors | \\nSingapore Land Authority\\n\\nZoom in to show lamp-post points.\\n\\nSingapore shelter-map view with 0 MRT or LRT stations, 0 exits, and 0 bus stops. Zoom in to show lamp-post points.\\n\\nSHIOK.\\n\\nMap waiting\"}\n    at waitUntil (file:///C:/sgSHIOK2026/qa/revamp-r1/t01-candidate-deployed-20261011/runner.mjs:74:11)\n    at async search (file:///C:/sgSHIOK2026/qa/revamp-r1/t01-candidate-deployed-20261011/runner.mjs:116:5)\n    at async file:///C:/sgSHIOK2026/qa/revamp-r1/t01-candidate-deployed-20261011/runner.mjs:120:17",
+  "completedAt": "2026-10-11T12:16:15.137Z",
+  "passCount": 2,
+  "checkCount": 2,
+  "passed": false
+}

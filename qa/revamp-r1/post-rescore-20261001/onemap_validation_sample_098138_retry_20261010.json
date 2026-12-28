@@ -1,0 +1,35 @@
+{
+  "bundle": "generated_20261010_full_rescore_phase4_merged",
+  "sample_size": 1,
+  "samples": [
+    {
+      "area": "SOUTHERN_ISLANDS",
+      "best_node": {
+        "exit": "14519",
+        "name": "Resorts World Sentosa",
+        "station": "Resorts World Sentosa",
+        "type": "bus_stop"
+      },
+      "cache_key": "dd683b3c37c522f8e67d329805d15665800c26dbeb945cded1d5fb36de88e388",
+      "end": {
+        "lat": 1.256714,
+        "lon": 103.820841
+      },
+      "endpoint_source": "postal_universe_to_transit_poi",
+      "origin_input_digest": "be7931b045d4943347d1cd44",
+      "postal": "098138",
+      "project_shortest_m": 166.5,
+      "route_kind": "shortest",
+      "route_mode": "best_transit",
+      "route_trust": "graph_routed_bus_stop",
+      "routing_type": "sheltered",
+      "scoring_input_digest": "be7931b045d4943347d1cd44",
+      "start": {
+        "lat": 1.256334,
+        "lon": 103.820019
+      },
+      "state": "SCORED",
+      "total": 75.1
+    }
+  ]
+}

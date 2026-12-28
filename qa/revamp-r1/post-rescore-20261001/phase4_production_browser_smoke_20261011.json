@@ -1,0 +1,106 @@
+{
+  "target": "production",
+  "url": "https://sgshiok.vercel.app/?postal=018956",
+  "postal": "018956",
+  "checks": [
+    {
+      "name": "selected_walk_visible",
+      "pass": true
+    },
+    {
+      "name": "postal_visible",
+      "pass": true
+    },
+    {
+      "name": "map_canvas_present",
+      "pass": true
+    },
+    {
+      "name": "category_mrt_lrt",
+      "pass": true,
+      "matches": 1
+    },
+    {
+      "name": "category_bus",
+      "pass": true,
+      "matches": 1
+    },
+    {
+      "name": "viewport_1440x950_layout",
+      "pass": true
+    },
+    {
+      "name": "viewport_390x844_layout",
+      "pass": true
+    },
+    {
+      "name": "viewport_390x667_layout",
+      "pass": true
+    },
+    {
+      "name": "viewport_320x667_layout",
+      "pass": true
+    },
+    {
+      "name": "phase4_bundle_pointer",
+      "pass": false
+    }
+  ],
+  "captures": [
+    {
+      "width": 1440,
+      "height": 950,
+      "docWidth": 1440,
+      "bodyWidth": 1440,
+      "overflow": false,
+      "canvas": 1,
+      "metricsVisible": true,
+      "screenshot": "phase4_prod_browser_1440x950_20261011.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "docWidth": 390,
+      "bodyWidth": 390,
+      "overflow": false,
+      "canvas": 1,
+      "metricsVisible": true,
+      "screenshot": "phase4_prod_browser_390x844_20261011.png"
+    },
+    {
+      "width": 390,
+      "height": 667,
+      "docWidth": 390,
+      "bodyWidth": 390,
+      "overflow": false,
+      "canvas": 1,
+      "metricsVisible": true,
+      "screenshot": "phase4_prod_browser_390x667_20261011.png"
+    },
+    {
+      "width": 320,
+      "height": 667,
+      "docWidth": 320,
+      "bodyWidth": 320,
+      "overflow": false,
+      "canvas": 1,
+      "metricsVisible": true,
+      "screenshot": "phase4_prod_browser_320x667_20261011.png"
+    }
+  ],
+  "network": {
+    "api_paths": [],
+    "failed_request_count": 0
+  },
+  "console_error_count": 5,
+  "http_status": 200,
+  "body_excerpt": "\u00a0\nOneMap\n\u00a0\u00a9\u00a0contributors\u00a0|\u00a0\nSingapore Land Authority\n\nLoading lamp-post points for this map view.\n\nShelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 mapped exposed sections, and 7 MRT or LRT stations, 34 exits, and 27 bus stops. Loading lamp-post points for this map view.\n\nSHIOK.\n\nMap ready\n\nPostal 018956\n\nWalk to bus stop\nBayfront Stn Exit B/MBS\n\n81 m\nWalk distance\n55%\nCovered\n37 m\nUncovered\n20 m\nLongest gap\nMRT/LRT exits\nBus stops\nWalk details",
+  "button_labels": [
+    "MRT/LRT exits",
+    "Bus stops",
+    "Walk details"
+  ],
+  "bundle_pointer_status": null,
+  "bundle_fetch_error": "Page.evaluate: SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+  "ok": false
+}

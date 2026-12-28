@@ -1,0 +1,33 @@
+{
+  "cycle": 3,
+  "latest_universe": "C:\\sgSHIOK2026\\processed\\postal_universe_candidate_full_registered_geocoded_v3.parquet",
+  "consecutive_zero_progress": 0,
+  "consecutive_errors": 0,
+  "history": [
+    {
+      "cycle": 1,
+      "at": "2026-09-18T19:15:00+08:00",
+      "note": "Manual run, not via this script -- pipeline.geocode_universe invoked directly by the agent, same input/output convention.",
+      "needs_geocode_before": 476,
+      "http_requests": 250,
+      "onemap_new_successes": 1,
+      "overture_new_matches": 0,
+      "needs_geocode_after": 475,
+      "output": "processed\\postal_universe_candidate_full_registered_geocoded_v2.parquet"
+    },
+    {
+      "cycle": 2,
+      "at": "2026-09-19T09:30:00+08:00",
+      "note": "Manual run, corrected-assumption completion pass: originally planned to wait until 2026-09-21 (72h token-refresh) before this, but owner correctly challenged the '250-call window exhausted' assumption. Verified empirically: (a) OneMap doc's 250-cap language applies to token-authenticated usage, but pipeline.geocode_universe never sends an auth token (confirmed via source read + live probe returning 200 with real results despite 'Authentication token missing' warning); (b) no time window was ever documented for that cap anyway; (c) the actually-tested/documented constraint in this codebase is sustained REQUEST RATE (<=0.5 req/sec, params.yaml onemap.derived_client_throttle_rps), not a total-count cap. Ran the remaining batch same-day: reused raw/geocode_cache_v2.db without --retry-cached-failures so the 249 already-confirmed NOT_FOUND postals skipped instantly (0 wasted HTTP calls), spending the 226 real requests only on genuinely untried postals.",
+      "needs_geocode_before": 475,
+      "http_requests": 226,
+      "cache_skips": 249,
+      "onemap_new_successes": 0,
+      "overture_new_matches": 1,
+      "overture_match_detail": "postcode 756935, source OpenAddresses/Singapore Land Authority, lon 103.81298 lat 1.46010, candidate only (not promoted)",
+      "needs_geocode_after": 475,
+      "output": "processed\\postal_universe_candidate_full_registered_geocoded_v3.parquet",
+      "milestone": "ALL 476 original NEEDS_GEOCODE postals have now been queried against OneMap's live search index at least once. Total: 1 SUCCESS, 475 confirmed NOT_FOUND. Bare retry of unchanged 6-digit postal-code queries has 0% further expected yield -- this lever is exhausted. Only new evidence (Overture, or another free source) can move the remaining 475 further; the geocode_v2_cycle.py OneMap step was changed to retry_cached_failures=False so future cycles do not waste time re-asking the same confirmed-dead queries."
+    }
+  ]
+}

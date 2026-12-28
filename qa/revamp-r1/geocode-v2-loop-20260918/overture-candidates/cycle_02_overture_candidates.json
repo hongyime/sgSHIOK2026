@@ -1,0 +1,15 @@
+[
+  {
+    "postcode": "756935",
+    "address_rows": 1,
+    "source_dataset": "OpenAddresses/Singapore Land Authority",
+    "representative_lon": 103.81298065185547,
+    "representative_lat": 1.4601000547409058,
+    "min_lon": 103.81298065185547,
+    "min_lat": 1.4601000547409058,
+    "max_lon": 103.81299591064453,
+    "max_lat": 1.4601002931594849,
+    "status": "candidate_not_scoring",
+    "note": "Found via pipeline.overture_addresses cross-reference against remaining NEEDS_GEOCODE postals, 2026-09-19. NOT auto-promoted -- Overture coordinates need explicit owner review before being trusted at the same level as an OneMap-confirmed SUCCESS, per the source tool's own 'candidate only until raw archive, hash/provenance, dedupe, coordinate validation, and attribution review pass' caveat. Single address_rows=1 with a tight bounding box (~1.5m spread) suggests a precise single-point address rather than an averaged cluster, and the source_dataset itself traces back to Singapore Land Authority data (via OpenAddresses aggregation), which is a stronger provenance signal than a purely crowd-sourced OSM tag would be."
+  }
+]

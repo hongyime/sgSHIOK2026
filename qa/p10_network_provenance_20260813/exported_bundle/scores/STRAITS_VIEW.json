@@ -1,0 +1,1414 @@
+[
+  {
+    "best_node": null,
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": null,
+    "paths": null,
+    "postal": "018946",
+    "provenance": {
+      "access_zero_credit_m": 1200.0,
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 0
+      },
+      "manifest": "raw/manifest.json",
+      "nearest_routed_m": 1994.1,
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 16.7,
+      "postal_universe": "qa\\p8_provenance_repair_20260813\\subset_1200_ready.parquet",
+      "reason": "all_routed_transit_candidates_beyond_access_range",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 5,
+        "candidate_scores": 5,
+        "nearest_routed_m": 1994.1,
+        "route_results": 5,
+        "routes_within_access_range": 0
+      },
+      "scoring_fingerprint_digest": "06a6d36c1c8cabf7a5f1052a",
+      "scoring_input_digest": "2f7ec7ede5ff5ecebd5f85eb",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 0,
+        "mrt_lrt_exit_candidates": 5
+      }
+    },
+    "state": "NO_TRANSIT_IN_RANGE",
+    "subscores": null,
+    "total": null
+  },
+  {
+    "best_node": {
+      "exit": "Exit A",
+      "name": "MARINA SOUTH PIER MRT STATION Exit A",
+      "routed_m": 798.6,
+      "snap_distance_m": 20.7,
+      "station": "MARINA SOUTH PIER MRT STATION",
+      "straight_line_m": 536.9,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 85.6,
+        "geometry_ref": "018947_bus:03421",
+        "node_id": "bus:03421",
+        "node_name": "Marina Bay Cruise Ctr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 85.6,
+          "shortest_m": 85.6
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 536.9,
+        "geometry_ref": "018947_mrt:21263",
+        "node_id": "mrt:21263",
+        "node_name": "MARINA SOUTH PIER MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.63,
+          "detour_pct": 0.1,
+          "shade_ratio": 0.0,
+          "sheltered_m": 799.1,
+          "shortest_m": 798.6
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 688.5,
+        "geometry_ref": "018947_mrt:21264",
+        "node_id": "mrt:21264",
+        "node_name": "MARINA SOUTH PIER MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.561,
+          "detour_pct": 0.3,
+          "shade_ratio": 0.0,
+          "sheltered_m": 959.4,
+          "shortest_m": 956.6
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.26616, 103.86044",
+        "len_m": 31.2,
+        "location": {
+          "lat": 1.266165,
+          "lon": 103.860444
+        }
+      },
+      {
+        "label": "exposed gap near 1.26728, 103.86015",
+        "len_m": 201.0,
+        "location": {
+          "lat": 1.267281,
+          "lon": 103.860153
+        }
+      },
+      {
+        "label": "exposed gap near 1.27058, 103.86236",
+        "len_m": 63.1,
+        "location": {
+          "lat": 1.270576,
+          "lon": 103.86236
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 503.8,
+      "covered_ratio": 0.63,
+      "destination_snap_connector_m": 20.7,
+      "detour_pct": 0.1,
+      "endpoint_snap_connector_m": 51.9,
+      "heat_comfort_m": 503.8,
+      "heat_comfort_ratio": 0.63,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 31.2,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 799.1,
+      "shortest_covered_ratio": 0.618,
+      "shortest_m": 798.6,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "018947",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 15.0,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 85.6,
+        "nearest_graph_routed_m": 91.8,
+        "radius_m": 300.0,
+        "reason": "dominant_unrouted_bus_endpoint_and_access_connectors",
+        "reason_counts": {
+          "dominant_unrouted_bus_endpoint_and_access_connectors": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 31.2,
+      "postal_universe": "qa\\p8_provenance_repair_20260813\\subset_1200_ready.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 3,
+        "candidate_scores": 3,
+        "nearest_routed_m": 291.8,
+        "route_results": 3,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "06a6d36c1c8cabf7a5f1052a",
+      "scoring_input_digest": "2f7ec7ede5ff5ecebd5f85eb",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 2
+      },
+      "untrusted_bus_routes": {
+        "access_connector_trust_max_m": 40.0,
+        "access_connector_trust_min_ratio": 0.2,
+        "candidate_count": 1,
+        "endpoint_snap_guard_min_m": 25.0,
+        "endpoint_snap_guard_min_ratio": 0.6,
+        "examples": [
+          {
+            "bus_stop_code": "03421",
+            "direct_m": 85.6,
+            "name": "Marina Bay Cruise Ctr",
+            "routed_m": 91.8,
+            "routing_type": "sheltered_with_bus_stop_access_connector"
+          }
+        ],
+        "policy": "skipped_from_routed_scoring; long-detour bus candidates may still use partial direct fallback",
+        "reason_counts": {
+          "dominant_unrouted_bus_endpoint_and_access_connectors": 1
+        },
+        "road_centerline_guard_max_pedestrian_m": 25.0,
+        "road_centerline_guard_min_m": 50.0,
+        "road_centerline_guard_min_ratio": 0.5
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "MARINA SOUTH PIER MRT STATION Exit A",
+          "routed_m": 798.6,
+          "snap_distance_m": 20.7,
+          "station": "MARINA SOUTH PIER MRT STATION",
+          "straight_line_m": 536.9,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.26616, 103.86044",
+            "len_m": 31.2,
+            "location": {
+              "lat": 1.266165,
+              "lon": 103.860444
+            }
+          },
+          {
+            "label": "exposed gap near 1.26728, 103.86015",
+            "len_m": 201.0,
+            "location": {
+              "lat": 1.267281,
+              "lon": 103.860153
+            }
+          },
+          {
+            "label": "exposed gap near 1.27058, 103.86236",
+            "len_m": 63.1,
+            "location": {
+              "lat": 1.270576,
+              "lon": 103.86236
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 503.8,
+          "covered_ratio": 0.63,
+          "destination_snap_connector_m": 20.7,
+          "detour_pct": 0.1,
+          "endpoint_snap_connector_m": 51.9,
+          "heat_comfort_m": 503.8,
+          "heat_comfort_ratio": 0.63,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 31.2,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 799.1,
+          "shortest_covered_ratio": 0.618,
+          "shortest_m": 798.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 40.2,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 63.0,
+          "rain": 63.0
+        },
+        "total": 44.3
+      },
+      "bus": {
+        "best_node": {
+          "exit": "03421",
+          "name": "Marina Bay Cruise Ctr",
+          "routed_m": null,
+          "snap_distance_m": 6.6,
+          "station": "Marina Bay Cruise Ctr",
+          "straight_line_m": 85.6,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 85.6,
+          "shortest_m": 85.6
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 35.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "MARINA SOUTH PIER MRT STATION Exit A",
+          "routed_m": 798.6,
+          "snap_distance_m": 20.7,
+          "station": "MARINA SOUTH PIER MRT STATION",
+          "straight_line_m": 536.9,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.26616, 103.86044",
+            "len_m": 31.2,
+            "location": {
+              "lat": 1.266165,
+              "lon": 103.860444
+            }
+          },
+          {
+            "label": "exposed gap near 1.26728, 103.86015",
+            "len_m": 201.0,
+            "location": {
+              "lat": 1.267281,
+              "lon": 103.860153
+            }
+          },
+          {
+            "label": "exposed gap near 1.27058, 103.86236",
+            "len_m": 63.1,
+            "location": {
+              "lat": 1.270576,
+              "lon": 103.86236
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 503.8,
+          "covered_ratio": 0.63,
+          "destination_snap_connector_m": 20.7,
+          "detour_pct": 0.1,
+          "endpoint_snap_connector_m": 51.9,
+          "heat_comfort_m": 503.8,
+          "heat_comfort_ratio": 0.63,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 31.2,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 799.1,
+          "shortest_covered_ratio": 0.618,
+          "shortest_m": 798.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 40.2,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 63.0,
+          "rain": 63.0
+        },
+        "total": 44.3
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 40.2,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 63.0,
+      "rain": 63.0
+    },
+    "total": 44.3
+  },
+  {
+    "best_node": {
+      "exit": "Exit A",
+      "name": "MARINA SOUTH PIER MRT STATION Exit A",
+      "routed_m": 128.2,
+      "snap_distance_m": 20.7,
+      "station": "MARINA SOUTH PIER MRT STATION",
+      "straight_line_m": 56.5,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 56.5,
+        "geometry_ref": "018948_mrt:21263",
+        "node_id": "mrt:21263",
+        "node_name": "MARINA SOUTH PIER MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 128.2,
+          "shortest_m": 128.2
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 133.9,
+        "geometry_ref": "018948_mrt:21264",
+        "node_id": "mrt:21264",
+        "node_name": "MARINA SOUTH PIER MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 154.0,
+          "shortest_m": 154.0
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.27088, 103.86240",
+        "len_m": 128.2,
+        "location": {
+          "lat": 1.270875,
+          "lon": 103.862399
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 0.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 26.2,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 29.0,
+      "origin_snap_connector_m": 26.2,
+      "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 128.2,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 128.2,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "018948",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 15.0,
+        "nearest_routed_m": 53.1,
+        "routed_stop_count": 2,
+        "service_count": 1,
+        "straight_line_stop_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 1,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 29.0,
+            "direct_m": 56.5,
+            "exit": "Exit A",
+            "name": "MARINA SOUTH PIER MRT STATION Exit A",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 128.2,
+            "station": "MARINA SOUTH PIER MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 26.2,
+      "postal_universe": "qa\\p8_provenance_repair_20260813\\subset_1200_ready.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 4,
+        "candidate_scores": 2,
+        "nearest_routed_m": 53.1,
+        "route_results": 4,
+        "routes_within_access_range": 4
+      },
+      "scoring_fingerprint_digest": "06a6d36c1c8cabf7a5f1052a",
+      "scoring_input_digest": "2f7ec7ede5ff5ecebd5f85eb",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 2
+      },
+      "untrusted_bus_routes": {
+        "access_connector_trust_max_m": 40.0,
+        "access_connector_trust_min_ratio": 0.2,
+        "candidate_count": 2,
+        "endpoint_snap_guard_min_m": 25.0,
+        "endpoint_snap_guard_min_ratio": 0.6,
+        "examples": [
+          {
+            "bus_stop_code": "03419",
+            "direct_m": 61.8,
+            "name": "Marina Sth Pier Stn",
+            "routed_m": 108.1,
+            "routing_type": "sheltered"
+          },
+          {
+            "bus_stop_code": "03411",
+            "direct_m": 88.4,
+            "name": "Opp Marina Sth Pier Stn",
+            "routed_m": 163.2,
+            "routing_type": "sheltered"
+          }
+        ],
+        "policy": "skipped_from_routed_scoring; long-detour bus candidates may still use partial direct fallback",
+        "reason_counts": {
+          "dominant_unrouted_bus_endpoint_and_access_connectors": 1,
+          "low_trust_bus_stop_road_centerline_route": 1
+        },
+        "road_centerline_guard_max_pedestrian_m": 25.0,
+        "road_centerline_guard_min_m": 50.0,
+        "road_centerline_guard_min_ratio": 0.5
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "MARINA SOUTH PIER MRT STATION Exit A",
+          "routed_m": 128.2,
+          "snap_distance_m": 20.7,
+          "station": "MARINA SOUTH PIER MRT STATION",
+          "straight_line_m": 56.5,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.27088, 103.86240",
+            "len_m": 128.2,
+            "location": {
+              "lat": 1.270875,
+              "lon": 103.862399
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 26.2,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 29.0,
+          "origin_snap_connector_m": 26.2,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 128.2,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 128.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 40.0
+      },
+      "bus": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "MARINA SOUTH PIER MRT STATION Exit A",
+          "routed_m": 128.2,
+          "snap_distance_m": 20.7,
+          "station": "MARINA SOUTH PIER MRT STATION",
+          "straight_line_m": 56.5,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.27088, 103.86240",
+            "len_m": 128.2,
+            "location": {
+              "lat": 1.270875,
+              "lon": 103.862399
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 26.2,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 29.0,
+          "origin_snap_connector_m": 26.2,
+          "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 128.2,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 128.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 40.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 40.0
+  },
+  {
+    "best_node": {
+      "exit": "Exit A",
+      "name": "MARINA SOUTH PIER MRT STATION Exit A",
+      "routed_m": 146.4,
+      "snap_distance_m": 20.7,
+      "station": "MARINA SOUTH PIER MRT STATION",
+      "straight_line_m": 76.0,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 68.3,
+        "geometry_ref": "018988_bus:03419",
+        "node_id": "bus:03419",
+        "node_name": "Marina Sth Pier Stn",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 68.3,
+          "shortest_m": 68.3
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 76.0,
+        "geometry_ref": "018988_mrt:21263",
+        "node_id": "mrt:21263",
+        "node_name": "MARINA SOUTH PIER MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.471,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 146.4,
+          "shortest_m": 146.4
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 96.8,
+        "geometry_ref": "018988_bus:03411",
+        "node_id": "bus:03411",
+        "node_name": "Opp Marina Sth Pier Stn",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 96.8,
+          "shortest_m": 96.8
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 103.4,
+        "geometry_ref": "018988_mrt:21264",
+        "node_id": "mrt:21264",
+        "node_name": "MARINA SOUTH PIER MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.022,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 189.1,
+          "shortest_m": 189.1
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.27065, 103.86298",
+        "len_m": 14.3,
+        "location": {
+          "lat": 1.270653,
+          "lon": 103.862982
+        }
+      },
+      {
+        "label": "exposed gap near 1.27058, 103.86236",
+        "len_m": 63.1,
+        "location": {
+          "lat": 1.270576,
+          "lon": 103.86236
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 69.0,
+      "covered_ratio": 0.471,
+      "destination_snap_connector_m": 20.7,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 35.0,
+      "heat_comfort_m": 69.0,
+      "heat_comfort_ratio": 0.471,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 14.3,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 146.4,
+      "shortest_covered_ratio": 0.471,
+      "shortest_m": 146.4,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "018988",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 15.0,
+        "nearest_routed_m": 203.3,
+        "routed_stop_count": 2,
+        "service_count": 1,
+        "straight_line_stop_count": 2
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 15.0,
+        "candidate_count": 2,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 68.3,
+        "nearest_graph_routed_m": 258.1,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 2
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 1,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 37.1,
+            "direct_m": 103.4,
+            "exit": "Exit B",
+            "name": "MARINA SOUTH PIER MRT STATION Exit B",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 189.1,
+            "station": "MARINA SOUTH PIER MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 14.3,
+      "postal_universe": "qa\\p8_provenance_repair_20260813\\subset_1200_ready.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 4,
+        "candidate_scores": 4,
+        "nearest_routed_m": 111.4,
+        "route_results": 4,
+        "routes_within_access_range": 4
+      },
+      "scoring_fingerprint_digest": "06a6d36c1c8cabf7a5f1052a",
+      "scoring_input_digest": "2f7ec7ede5ff5ecebd5f85eb",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 2
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "MARINA SOUTH PIER MRT STATION Exit A",
+          "routed_m": 146.4,
+          "snap_distance_m": 20.7,
+          "station": "MARINA SOUTH PIER MRT STATION",
+          "straight_line_m": 76.0,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.27065, 103.86298",
+            "len_m": 14.3,
+            "location": {
+              "lat": 1.270653,
+              "lon": 103.862982
+            }
+          },
+          {
+            "label": "exposed gap near 1.27058, 103.86236",
+            "len_m": 63.1,
+            "location": {
+              "lat": 1.270576,
+              "lon": 103.86236
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 69.0,
+          "covered_ratio": 0.471,
+          "destination_snap_connector_m": 20.7,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 35.0,
+          "heat_comfort_m": 69.0,
+          "heat_comfort_ratio": 0.471,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 14.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 146.4,
+          "shortest_covered_ratio": 0.471,
+          "shortest_m": 146.4,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 47.1,
+          "rain": 47.1
+        },
+        "total": 58.8
+      },
+      "bus": {
+        "best_node": {
+          "exit": "03419",
+          "name": "Marina Sth Pier Stn",
+          "routed_m": null,
+          "snap_distance_m": 28.7,
+          "station": "Marina Sth Pier Stn",
+          "straight_line_m": 68.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 68.3,
+          "shortest_m": 68.3
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 35.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "MARINA SOUTH PIER MRT STATION Exit A",
+          "routed_m": 146.4,
+          "snap_distance_m": 20.7,
+          "station": "MARINA SOUTH PIER MRT STATION",
+          "straight_line_m": 76.0,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.27065, 103.86298",
+            "len_m": 14.3,
+            "location": {
+              "lat": 1.270653,
+              "lon": 103.862982
+            }
+          },
+          {
+            "label": "exposed gap near 1.27058, 103.86236",
+            "len_m": 63.1,
+            "location": {
+              "lat": 1.270576,
+              "lon": 103.86236
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 69.0,
+          "covered_ratio": 0.471,
+          "destination_snap_connector_m": 20.7,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 35.0,
+          "heat_comfort_m": 69.0,
+          "heat_comfort_ratio": 0.471,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 14.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 146.4,
+          "shortest_covered_ratio": 0.471,
+          "shortest_m": 146.4,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 47.1,
+          "rain": 47.1
+        },
+        "total": 58.8
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 47.1,
+      "rain": 47.1
+    },
+    "total": 58.8
+  },
+  {
+    "best_node": {
+      "exit": "Exit 4",
+      "name": "MARINA SOUTH MRT STATION Exit 4",
+      "routed_m": 192.4,
+      "snap_distance_m": 23.3,
+      "station": "MARINA SOUTH MRT STATION",
+      "straight_line_m": 146.1,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 146.1,
+        "geometry_ref": "019397_mrt:21571",
+        "node_id": "mrt:21571",
+        "node_name": "MARINA SOUTH MRT STATION Exit 4",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 192.4,
+          "shortest_m": 192.4
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 214.3,
+        "geometry_ref": "019397_mrt:21569",
+        "node_id": "mrt:21569",
+        "node_name": "MARINA SOUTH MRT STATION Exit 2",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 581.3,
+          "shortest_m": 581.3
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 254.6,
+        "geometry_ref": "019397_mrt:21568",
+        "node_id": "mrt:21568",
+        "node_name": "MARINA SOUTH MRT STATION Exit 1",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 585.9,
+          "shortest_m": 585.9
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.27504, 103.86305",
+        "len_m": 192.4,
+        "location": {
+          "lat": 1.275045,
+          "lon": 103.863055
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 23.3,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 37.0,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 13.7,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 192.4,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 192.4,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "019397",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 0
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 13.7,
+      "postal_universe": "qa\\p8_provenance_repair_20260813\\subset_1200_ready.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 3,
+        "candidate_scores": 3,
+        "nearest_routed_m": 155.4,
+        "route_results": 2,
+        "routes_within_access_range": 2
+      },
+      "scoring_fingerprint_digest": "06a6d36c1c8cabf7a5f1052a",
+      "scoring_input_digest": "2f7ec7ede5ff5ecebd5f85eb",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 0,
+        "mrt_lrt_exit_candidates": 4
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit 4",
+          "name": "MARINA SOUTH MRT STATION Exit 4",
+          "routed_m": 192.4,
+          "snap_distance_m": 23.3,
+          "station": "MARINA SOUTH MRT STATION",
+          "straight_line_m": 146.1,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.27504, 103.86305",
+            "len_m": 192.4,
+            "location": {
+              "lat": 1.275045,
+              "lon": 103.863055
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 23.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 37.0,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 13.7,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 192.4,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 192.4,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 40.0
+      },
+      "bus": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit 4",
+          "name": "MARINA SOUTH MRT STATION Exit 4",
+          "routed_m": 192.4,
+          "snap_distance_m": 23.3,
+          "station": "MARINA SOUTH MRT STATION",
+          "straight_line_m": 146.1,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.27504, 103.86305",
+            "len_m": 192.4,
+            "location": {
+              "lat": 1.275045,
+              "lon": 103.863055
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 23.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 37.0,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 13.7,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 192.4,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 192.4,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 40.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 40.0
+  }
+]

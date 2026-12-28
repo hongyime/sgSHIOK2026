@@ -1,0 +1,244 @@
+commit 5bbcfb0050fa92e5f47a97e206b4d57e4c2355da
+Author:     b <66017805+bryanseah234@users.noreply.github.com>
+AuthorDate: Fri Aug 14 18:05:23 2026 +0800
+Commit:     b <66017805+bryanseah234@users.noreply.github.com>
+CommitDate: Fri Aug 14 18:05:23 2026 +0800
+
+    fix: restore NOTICE, AGENTS.md and .vercelignore after sourcerepo sync
+
+diff --git a/.gitignore b/.gitignore
+index 2f0807c..98bf392 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -78,6 +78,7 @@ Thumbs.db
+ !.babelrc*
+ !.browserslistrc
+ !.dockerignore
++!.vercelignore
+ !.npmrc
+ !.yarnrc
+ !.yarnrc.yml
+@@ -86,6 +87,11 @@ Thumbs.db
+ !.env.sample
+ !.sourcery.yml
+ !.deepsource.toml
++.env.*
++venv/
++dist/
++build/
++coverage/
+ skills/
+ skills-lock.json
+ docs/
+diff --git a/.vercelignore b/.vercelignore
+new file mode 100644
+index 0000000..9a612b2
+--- /dev/null
++++ b/.vercelignore
+@@ -0,0 +1,21 @@
++.env
++.venv/
++.pytest_cache/
++.ruff_cache/
++.mypy_cache/
++.next/
++__pycache__/
++*.pyc
++
++raw/
++processed/
++logs/
++qa/
++tmp/
++
++web/.next/
++web/.vercel/
++web/node_modules/
++web/public/data/generated_*/
++!web/public/data/generated_20260805_prefer_scored_routed/
++!web/public/data/generated_20260805_prefer_scored_routed/**
+diff --git a/AGENTS.md b/AGENTS.md
+index 2fdf5d4..9bb49bb 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -9,9 +9,15 @@ This file defines how AI coding agents (Cursor, Antigravity, Claude Code, GitHub
+ ## Cross-Session State (Read This First)
+ 
+ Before doing anything else, read `.agents/STATE.md` if it exists. It is the
+-handover from whoever worked here last, possibly from a different tool or
++local handover from whoever worked here last, possibly from a different tool or
+ machine.
+ 
++Repository override for sgSHIOK2026: durable project decisions live in
++`decisions.md`, not in `.agents/JOURNAL.md`. This repository's `.gitignore`
++ignores dot-directories unless they are explicitly allowlisted, so `.agents/`
++must be treated as optional local handoff state unless a future commit
++explicitly tracks it. Do not put durable product decisions only in `.agents/`.
++
+ This workspace is worked on by multiple agents: Gemini CLI, Antigravity, Mistral
+ CLI, Kiro, Codex, Pi, Hermes, opencode, Claude Code, Cursor, and others. Sessions
+ can end abruptly when a free-tier limit is hit. No harness can read every other
+@@ -27,9 +33,9 @@ The state directory is:
+   handoffs/     detailed handoff documents
+ ```
+ 
+-`.agents/` is committed deliberately so state reaches the other machines. Never
+-write secrets or personal details there. These files are permanent and
+-world-readable in public repositories.
++If `.agents/` is tracked in a repository, never write secrets or personal details
++there. In this repository, prefer visible tracked files such as `decisions.md`
++for durable shared state.
+ 
+ Treat `.agents/` as shared project state, not personal scratch space. In team
+ repos, write only what another teammate or agent needs to resume the work:
+@@ -41,15 +47,19 @@ Your obligations:
+ 
+ 1. On start, read `.agents/STATE.md` if it exists.
+ 2. As you work, update `.agents/STATE.md` after each meaningful step.
+-3. For durable decisions, append one dated line to `.agents/JOURNAL.md`.
+-4. Before a long or risky stretch, write a handoff in `.agents/handoffs/`.
++3. For durable decisions in this repository, append dated rationale to `decisions.md`.
++4. Before a long or risky stretch, write a handoff in `.agents/handoffs/` only if
++   that directory exists or is intentionally tracked; otherwise use a visible
++   tracked handoff path approved by the owner.
+ 
+-Keep `STATE.md` short and current. Put durable decisions in `JOURNAL.md`. Put
+-detailed resume notes in timestamped files under `.agents/handoffs/` so multiple
+-people do not overwrite one another.
++Keep `STATE.md` short and current when `.agents/` is intentionally tracked. In
++this repository, put durable decisions in `decisions.md`. Put detailed resume
++notes in timestamped files under `.agents/handoffs/` only when that path is
++tracked or explicitly approved, so multiple people do not overwrite one another.
+ 
+ Memory tools such as cognee or cavemem are optional local aids. Trust
+-`.agents/STATE.md` and `git log` over an empty memory-tool result.
++`decisions.md`, `.agents/STATE.md` if present, and `git log` over an empty
++memory-tool result.
+ 
+ ## Agent Types and Roles
+ 
+@@ -113,8 +123,8 @@ from target repos, and `.claude/` remains local-only because it can contain
+ session databases and credentials.
+ 
+ If a harness has local skills installed, it may use them, but shared repo
+-instructions must live in `AGENTS.md` and shared handoff state must live under
+-`.agents/`.
++instructions must live in `AGENTS.md`. For sgSHIOK2026, durable shared decisions
++must live in `decisions.md`; `.agents/` is local unless explicitly tracked.
+ 
+ ### MCP Configuration
+ 
+diff --git a/NOTICE b/NOTICE
+index 1957f3b..116404a 100644
+--- a/NOTICE
++++ b/NOTICE
+@@ -1 +1,49 @@
++S.H.I.O.K. Index
+ Copyright 2026 The Prawn Organisation
++
++This product includes or derives public-facing data and map display from the
++following sources. See ATTRIBUTION.md for details on how each source is used.
++
++- OneMap GreyLite basemap and OneMap Search/Routing APIs, published by the
++  Singapore Land Authority and OneMap. OneMap API datasets are identified by
++  OneMap API Terms as Singapore Open Data Licence v1.0 datasets; the GreyLite
++  map display requires visible OneMap and Singapore Land Authority attribution.
++- covered_linkway, published by the Land Transport Authority under the
++  Singapore Open Data Licence v1.0.
++- overhead_bridge_underpass, published by the Land Transport Authority under the
++  Singapore Open Data Licence v1.0.
++- bus_stops, published by the Land Transport Authority under the Singapore Open
++  Data Licence v1.0.
++- bus_services, published by the Land Transport Authority under the Singapore
++  Open Data Licence v1.0.
++- bus_routes, published by the Land Transport Authority under the Singapore Open
++  Data Licence v1.0.
++- mrt_lrt_exits, published through data.gov.sg with Land Transport Authority
++  source attribution under the Singapore Open Data Licence v1.0.
++- train_station_codes, published by the Land Transport Authority under the
++  Singapore Open Data Licence v1.0.
++- traffic_signals, published by the Land Transport Authority under the
++  Singapore Open Data Licence v1.0.
++- building_points, published through data.gov.sg with Housing & Development
++  Board source attribution under the Singapore Open Data Licence v1.0.
++- sla_dwelling_information, published through data.gov.sg with Singapore Land
++  Authority source attribution under the Singapore Open Data Licence v1.0.
++- ura_no_dwelling_units, published through data.gov.sg with Urban Redevelopment
++  Authority source attribution under the Singapore Open Data Licence v1.0.
++- planning_area_boundary, published through data.gov.sg with Urban
++  Redevelopment Authority source attribution under the Singapore Open Data
++  Licence v1.0.
++- nparks_nature_ways, published through data.gov.sg with National Parks Board
++  source attribution under the Singapore Open Data Licence v1.0.
++- nparks_park_connector_loop, published through data.gov.sg with National Parks
++  Board source attribution under the Singapore Open Data Licence v1.0.
++- nparks_tracks, published through data.gov.sg with National Parks Board source
++  attribution under the Singapore Open Data Licence v1.0.
++- nparks_heritage_trees, published through data.gov.sg with National Parks
++  Board source attribution under the Singapore Open Data Licence v1.0.
++- nparks_heritage_road_green_buffers, published through data.gov.sg with
++  National Parks Board source attribution under the Singapore Open Data Licence
++  v1.0.
++- osm_extract, obtained from Geofabrik/OpenStreetMap. Contains information from
++  OpenStreetMap, which is made available under the Open Database License.
++  © OpenStreetMap contributors.
+diff --git a/scripts/check_repo_integrity.py b/scripts/check_repo_integrity.py
+index 1279ee8..dc03aaf 100644
+--- a/scripts/check_repo_integrity.py
++++ b/scripts/check_repo_integrity.py
+@@ -15,6 +15,7 @@ VERCELIGNORE_REQUIRED_TEXT = (
+     "!web/public/data/generated_20260805_prefer_scored_routed/",
+     "!web/public/data/generated_20260805_prefer_scored_routed/**",
+ )
++GITIGNORE_REQUIRED_LINES = ("!.vercelignore",)
+ 
+ 
+ def git_blob_sha1(path: Path) -> str:
+@@ -58,6 +59,15 @@ def check_repo_integrity(root: Path) -> list[str]:
+             if required not in lines:
+                 errors.append(f".vercelignore missing required line: {required}")
+ 
++    gitignore = root / ".gitignore"
++    if not gitignore.is_file():
++        errors.append(".gitignore is missing")
++    else:
++        lines = set(gitignore.read_text(encoding="utf-8").splitlines())
++        for required in GITIGNORE_REQUIRED_LINES:
++            if required not in lines:
++                errors.append(f".gitignore missing required line: {required}")
++
+     return errors
+ 
+ 
+diff --git a/tests/test_repo_integrity.py b/tests/test_repo_integrity.py
+index 1135cdb..6e40c72 100644
+--- a/tests/test_repo_integrity.py
++++ b/tests/test_repo_integrity.py
+@@ -12,6 +12,7 @@ def write_fixture(root: Path) -> None:
+     shutil.copyfile(PROJECT_ROOT / "NOTICE", root / "NOTICE")
+     shutil.copyfile(PROJECT_ROOT / "AGENTS.md", root / "AGENTS.md")
+     shutil.copyfile(PROJECT_ROOT / ".vercelignore", root / ".vercelignore")
++    shutil.copyfile(PROJECT_ROOT / ".gitignore", root / ".gitignore")
+ 
+ 
+ def test_repo_integrity_accepts_current_tripwire_files(tmp_path: Path):
+@@ -50,6 +51,19 @@ def test_repo_integrity_rejects_vercelignore_allowlist_revert(tmp_path: Path):
+     assert any(".vercelignore missing required line" in error for error in errors)
+ 
+ 
++def test_repo_integrity_rejects_gitignore_vercelignore_allowlist_revert(tmp_path: Path):
++    write_fixture(tmp_path)
++    text = (tmp_path / ".gitignore").read_text(encoding="utf-8")
++    (tmp_path / ".gitignore").write_text(
++        "\n".join(line for line in text.splitlines() if line != "!.vercelignore") + "\n",
++        encoding="utf-8",
++    )
++
++    errors = check_repo_integrity(tmp_path)
++
++    assert any(".gitignore missing required line: !.vercelignore" in error for error in errors)
++
++
+ def test_repo_integrity_workflow_has_schedule_trigger():
+     workflow = (PROJECT_ROOT / ".github" / "workflows" / "repo-integrity.yml").read_text(
+         encoding="utf-8"

@@ -1,0 +1,384 @@
+[
+  {
+    "best_node": {
+      "exit": "Exit 4",
+      "name": "UPPER THOMSON MRT STATION Exit 4",
+      "routed_m": 522.0,
+      "snap_distance_m": 10.2,
+      "station": "UPPER THOMSON MRT STATION",
+      "straight_line_m": 347.1,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 170.6,
+        "geometry_ref": "000135_bus:53039",
+        "node_id": "bus:53039",
+        "node_name": "Thomson CC",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 289.9,
+          "shortest_m": 289.9
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 222.3,
+        "geometry_ref": "000135_bus:53021",
+        "node_id": "bus:53021",
+        "node_name": "Lakeview Est",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.062,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.111,
+          "sheltered_m": 283.6,
+          "shortest_m": 283.6
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 290.2,
+        "geometry_ref": "000135_bus:53041",
+        "node_id": "bus:53041",
+        "node_name": "Bef Thomson Ridge",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.274,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 442.1,
+          "shortest_m": 442.1
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 347.1,
+        "geometry_ref": "000135_mrt:21305",
+        "node_id": "mrt:21305",
+        "node_name": "UPPER THOMSON MRT STATION Exit 4",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.232,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 522.0,
+          "shortest_m": 522.0
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 412.2,
+        "geometry_ref": "000135_mrt:21304",
+        "node_id": "mrt:21304",
+        "node_name": "UPPER THOMSON MRT STATION Exit 3",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.18,
+          "detour_pct": 1.7,
+          "shade_ratio": 0.0,
+          "sheltered_m": 615.5,
+          "shortest_m": 605.2
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.35134, 103.83511",
+        "len_m": 314.2,
+        "location": {
+          "lat": 1.351337,
+          "lon": 103.835114
+        }
+      },
+      {
+        "label": "exposed gap near 1.35329, 103.83404",
+        "len_m": 86.5,
+        "location": {
+          "lat": 1.353292,
+          "lon": 103.834037
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 121.3,
+      "covered_ratio": 0.232,
+      "destination_snap_connector_m": 10.2,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 23.5,
+      "heat_comfort_m": 121.3,
+      "heat_comfort_ratio": 0.232,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 13.3,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 522.0,
+      "shortest_covered_ratio": 0.232,
+      "shortest_m": 522.0,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "000135",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 3
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 5,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 3,
+        "skipped_ineligible_count": 3
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 13.3,
+      "postal_universe": "qa\\p11\\d_calibration_w2_0050\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 8,
+        "candidate_scores": 8,
+        "nearest_routed_m": 264.9,
+        "route_results": 8,
+        "routes_within_access_range": 8
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "65e854f32789404586589357",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 5
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit 4",
+          "name": "UPPER THOMSON MRT STATION Exit 4",
+          "routed_m": 522.0,
+          "snap_distance_m": 10.2,
+          "station": "UPPER THOMSON MRT STATION",
+          "straight_line_m": 347.1,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.35134, 103.83511",
+            "len_m": 314.2,
+            "location": {
+              "lat": 1.351337,
+              "lon": 103.835114
+            }
+          },
+          {
+            "label": "exposed gap near 1.35329, 103.83404",
+            "len_m": 86.5,
+            "location": {
+              "lat": 1.353292,
+              "lon": 103.834037
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 121.3,
+          "covered_ratio": 0.232,
+          "destination_snap_connector_m": 10.2,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 23.5,
+          "heat_comfort_m": 121.3,
+          "heat_comfort_ratio": 0.232,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 13.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 522.0,
+          "shortest_covered_ratio": 0.232,
+          "shortest_m": 522.0,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 81.7,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 23.2,
+          "rain": 23.2
+        },
+        "total": 41.9
+      },
+      "bus": {
+        "best_node": {
+          "exit": "53041",
+          "name": "Bef Thomson Ridge",
+          "routed_m": 442.1,
+          "snap_distance_m": 6.7,
+          "station": "Bef Thomson Ridge",
+          "straight_line_m": 290.2,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.35134, 103.83511",
+            "len_m": 314.2,
+            "location": {
+              "lat": 1.351337,
+              "lon": 103.835114
+            }
+          },
+          {
+            "label": "exposed gap near 1.35311, 103.83431",
+            "len_m": 6.7,
+            "location": {
+              "lat": 1.353108,
+              "lon": 103.834309
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 121.3,
+          "covered_ratio": 0.274,
+          "destination_snap_connector_m": 6.7,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 19.9,
+          "heat_comfort_m": 121.3,
+          "heat_comfort_ratio": 0.274,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 13.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 442.1,
+          "shortest_covered_ratio": 0.274,
+          "shortest_m": 442.1,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 93.7,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 27.4,
+          "rain": 27.4
+        },
+        "total": 47.8
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit 4",
+          "name": "UPPER THOMSON MRT STATION Exit 4",
+          "routed_m": 522.0,
+          "snap_distance_m": 10.2,
+          "station": "UPPER THOMSON MRT STATION",
+          "straight_line_m": 347.1,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.35134, 103.83511",
+            "len_m": 314.2,
+            "location": {
+              "lat": 1.351337,
+              "lon": 103.835114
+            }
+          },
+          {
+            "label": "exposed gap near 1.35329, 103.83404",
+            "len_m": 86.5,
+            "location": {
+              "lat": 1.353292,
+              "lon": 103.834037
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 121.3,
+          "covered_ratio": 0.232,
+          "destination_snap_connector_m": 10.2,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 23.5,
+          "heat_comfort_m": 121.3,
+          "heat_comfort_ratio": 0.232,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 13.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 522.0,
+          "shortest_covered_ratio": 0.232,
+          "shortest_m": 522.0,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 81.7,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 23.2,
+          "rain": 23.2
+        },
+        "total": 41.9
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 81.7,
+      "bus": 0.0,
+      "crossing": 80.0,
+      "heat": 23.2,
+      "rain": 23.2
+    },
+    "total": 41.9
+  }
+]

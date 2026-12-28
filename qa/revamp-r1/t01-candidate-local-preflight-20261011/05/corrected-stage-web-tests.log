@@ -1,0 +1,207 @@
+installed_dependencies=ok
+✔ test entry refuses the real MapLibre 6.4.1 lock versus 6.1.0 install shape before Vitest (150.389ms)
+✔ matching versions may launch the test entry (500.2775ms)
+✔ a failing native guard contract suite prevents Vitest from starting (320.4537ms)
+✔ build entry refuses stale dependencies before even the preparation double (176.606ms)
+✔ matching build reaches only the refusing preparation double, never Next (240.5424ms)
+✔ release CLI checks dependencies before retention/build with installed 6.1.0 (134.2938ms)
+✔ release CLI checks dependencies before retention/build with installed 6.4.1 (127.5777ms)
+✔ reports exact resolved versions for runtime and development dependencies (17.9659ms)
+✔ development dependency drift also fails (25.5598ms)
+✔ a manifest edit without matching lock-root metadata is not accepted (27.6526ms)
+✔ refuses invalid JSON in package.json (28.4319ms)
+✔ refuses null in package.json (16.6715ms)
+✔ refuses [] in package.json (16.4491ms)
+✔ refuses invalid JSON in package-lock.json (16.1665ms)
+✔ refuses null in package-lock.json (15.5539ms)
+✔ refuses [] in package-lock.json (15.6551ms)
+✔ refuses invalid JSON in node_modules/maplibre-gl/package.json (23.3564ms)
+✔ refuses null in node_modules/maplibre-gl/package.json (22.0431ms)
+✔ refuses [] in node_modules/maplibre-gl/package.json (23.3615ms)
+✔ refuses malformed dependencies (36.7143ms)
+✔ refuses malformed devDependencies (37.796ms)
+✔ unsupported lock format 1 fails closed (28.5574ms)
+✔ unsupported lock format 4 fails closed (29.8482ms)
+✔ unsupported lock format "3" fails closed (31.0267ms)
+✔ unsupported lock format null fails closed (37.7514ms)
+✔ lock v2 resolved-package metadata is supported (46.9195ms)
+✔ refuses unresolved lock entry null (43.8531ms)
+✔ refuses unresolved lock entry {} (31.4497ms)
+✔ refuses unresolved lock entry {"link":true,"version":"6.4.1"} (30.8411ms)
+✔ refuses unresolved lock entry {"version":""} (47.7731ms)
+✔ missing installed package is reported without loading or executing it (40.3953ms)
+✔ refuses unsafe dependency name ../escape (41.8701ms)
+✔ refuses unsafe dependency name @scope/../../escape (38.8456ms)
+✔ refuses unsafe dependency name C:\escape (33.9065ms)
+✔ refuses unsafe dependency name /escape (42.5471ms)
+✔ refuses unsafe dependency name @scope\escape (37.8466ms)
+✔ refuses unsafe dependency name .hidden (35.5236ms)
+✔ scoped packages and a dependency listed in both sections are checked once (45.2972ms)
+✔ empty dependency metadata cannot authorize a vacuous success (35.5096ms)
+✔ matching null dependencies sections are invalid, not absent (47.8073ms)
+✔ matching null devDependencies sections are invalid, not absent (43.3964ms)
+✔ package executable exports are never imported by the version check (41.2024ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2957.5423
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v4.1.11 C:/sgSHIOK2026/tmp/vercel_source_current_active_a_20261011/web
+
+ ❯ lib/__tests__/deployment.test.ts (34 tests | 8 failed) 464ms
+     × uploads the active generated data bundle to Vercel 23ms
+     × skips Vercel builds for commits outside the web project 6ms
+     × keeps the service worker as tracked deployment source 3ms
+     × keeps retired data-bundle release plan-only and rejects execution flags 1ms
+     × keeps frontend deployment on existing dependencies behind explicit confirmation 1ms
+     × keeps retired bundle activation from modifying pointer or ignore files 1ms
+     × keeps launch check local-only and broad enough for release rehearsal 1ms
+     × keeps postal universe prep bounded and non-deploying 1ms
+ ❯ lib/__tests__/score-card-copy.test.ts (23 tests | 1 failed) 210ms
+     × shows four display rows without changing the locked weights 28ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 9 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > uploads the active generated data bundle to Vercel
+AssertionError: expected '.env*\n.vercel/\nnode_modules/\n.next…' to contain 'public/data/generated_*/'
+
+- Expected
++ Received
+
+- public/data/generated_*/
++ .env*
++ .vercel/
++ node_modules/
++ .next/
++ web/.env*
++ web/.vercel/
++ web/node_modules/
++ web/.next/
++
+
+ ❯ lib/__tests__/deployment.test.ts:18:23
+     16|     const activeBundle = String(dataBundle.bundle);
+     17|
+     18|     expect(webIgnore).toContain("public/data/generated_*/");
+       |                       ^
+     19|     expect(webIgnore).toContain(`!public/data/${activeBundle}/`);
+     20|     expect(webIgnore).toContain(`!public/data/${activeBundle}/**`);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/9]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > skips Vercel builds for commits outside the web project
+AssertionError: expected undefined to be 'node scripts/ignore-build.mjs' // Object.is equality
+
+- Expected:
+"node scripts/ignore-build.mjs"
+
++ Received:
+undefined
+
+ ❯ lib/__tests__/deployment.test.ts:29:34
+     27|     const config = JSON.parse(readFileSync(join(__dirname, "../../verc…
+     28|
+     29|     expect(config.ignoreCommand).toBe("node scripts/ignore-build.mjs");
+       |                                  ^
+     30|   });
+     31|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/9]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps the service worker as tracked deployment source
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_current_active_a_20261011\.gitignore'
+ ❯ lib/__tests__/deployment.test.ts:127:24
+    125|
+    126|   it("keeps the service worker as tracked deployment source", () => {
+    127|     const rootIgnore = readFileSync(join(__dirname, "../../../.gitigno…
+       |                        ^
+    128|
+    129|     expect(rootIgnore).not.toContain("web/public/sw.js");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/9]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps retired data-bundle release plan-only and rejects execution flags
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_current_active_a_20261011\scripts\release-data-bundle.ps1'
+ ❯ lib/__tests__/deployment.test.ts:427:20
+    425|
+    426|   it("keeps retired data-bundle release plan-only and rejects executio…
+    427|     const script = readFileSync(join(__dirname, "../../../scripts/rele…
+       |                    ^
+    428|
+    429|     expect(script).toContain("plan_only=true");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/9]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps frontend deployment on existing dependencies behind explicit confirmation
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_current_active_a_20261011\scripts\deploy-production.ps1'
+ ❯ lib/__tests__/deployment.test.ts:442:20
+    440|
+    441|   it("keeps frontend deployment on existing dependencies behind explic…
+    442|     const script = readFileSync(join(__dirname, "../../../scripts/depl…
+       |                    ^
+    443|
+    444|     expect(script).toContain("confirm_production_not_set");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/9]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps retired bundle activation from modifying pointer or ignore files
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_current_active_a_20261011\scripts\activate-data-bundle.ps1'
+ ❯ lib/__tests__/deployment.test.ts:460:20
+    458|
+    459|   it("keeps retired bundle activation from modifying pointer or ignore…
+    460|     const script = readFileSync(join(__dirname, "../../../scripts/acti…
+       |                    ^
+    461|
+    462|     expect(script).toContain("activation=not_started");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/9]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps launch check local-only and broad enough for release rehearsal
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_current_active_a_20261011\scripts\launch-check.ps1'
+ ❯ lib/__tests__/deployment.test.ts:473:20
+    471|
+    472|   it("keeps launch check local-only and broad enough for release rehea…
+    473|     const script = readFileSync(join(__dirname, "../../../scripts/laun…
+       |                    ^
+    474|
+    475|     expect(script).toContain("deploy=false");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/9]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > keeps postal universe prep bounded and non-deploying
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_current_active_a_20261011\scripts\prepare-postal-universe.ps1'
+ ❯ lib/__tests__/deployment.test.ts:496:20
+    494|
+    495|   it("keeps postal universe prep bounded and non-deploying", () => {
+    496|     const script = readFileSync(
+       |                    ^
+    497|       join(__dirname, "../../../scripts/prepare-postal-universe.ps1"),
+    498|       "utf-8",
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/9]⎯
+
+ FAIL  lib/__tests__/score-card-copy.test.ts > score card copy > shows four display rows without changing the locked weights
+Error: ENOENT: no such file or directory, open 'C:\sgSHIOK2026\tmp\vercel_source_current_active_a_20261011\pipeline\config\weights.yaml'
+ ❯ lib/__tests__/score-card-copy.test.ts:709:25
+    707|     const source = readFileSync(join(__dirname, "../../app/home.tsx"),…
+    708|     const proposalSource = readFileSync(join(__dirname, "../../section…
+    709|     const weightsYaml = readFileSync(join(__dirname, "../../../pipelin…
+       |                         ^
+    710|
+    711|     expect(source).toContain("Shelter-map evidence and locked score");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/9]⎯
+
+
+ Test Files  2 failed | 84 passed (86)
+      Tests  9 failed | 3346 passed (3355)
+   Start at  13:48:35
+   Duration  91.44s (transform 7.02s, setup 0ms, import 15.72s, tests 24.16s, environment 30ms)
+

@@ -1,0 +1,38 @@
+{
+  "phase": "layout-pass1",
+  "url": "http://localhost:4317/",
+  "captures": [
+    {
+      "name": "empty-desktop",
+      "time": 8076.300000071526,
+      "width": 1440,
+      "height": 950,
+      "counts": {
+        "shiokest-route-line": 0,
+        "shortest-route-line": 0
+      },
+      "url": "http://localhost:4317/",
+      "identity": {
+        "x": 16,
+        "y": 14,
+        "width": 89.828125,
+        "height": 32,
+        "bottom": 46,
+        "right": 105.828125
+      },
+      "search": {
+        "x": 499,
+        "y": 14,
+        "width": 360,
+        "height": 42,
+        "bottom": 56,
+        "right": 859
+      },
+      "panel": null,
+      "overflow": false,
+      "text": "SHIOK.\nSearch\n\nMap waiting"
+    }
+  ],
+  "errors": [],
+  "failure": "Timed out: window.__shiokRouteDebug?.routeCount > 0"
+}

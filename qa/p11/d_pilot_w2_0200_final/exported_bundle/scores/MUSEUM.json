@@ -1,0 +1,2484 @@
+[
+  {
+    "best_node": {
+      "exit": "04019",
+      "name": "Opp Bencoolen Stn Exit B",
+      "routed_m": 114.6,
+      "snap_distance_m": 4.6,
+      "station": "Opp Bencoolen Stn Exit B",
+      "straight_line_m": 71.2,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 15.9,
+        "geometry_ref": "068811_mrt:21341",
+        "node_id": "mrt:21341",
+        "node_name": "BRAS BASAH MRT STATION Exit D",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.046,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 41.1,
+          "shortest_m": 41.1
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 23.9,
+        "geometry_ref": "068811_mrt:21342",
+        "node_id": "mrt:21342",
+        "node_name": "BRAS BASAH MRT STATION Exit E",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.046,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 41.4,
+          "shortest_m": 41.4
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit_with_access_connector",
+        "routing_type": "sheltered_with_mrt_lrt_exit_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 71.2,
+        "geometry_ref": "068811_bus:04019",
+        "node_id": "bus:04019",
+        "node_name": "Opp Bencoolen Stn Exit B",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.596,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 114.6,
+          "shortest_m": 114.6
+        },
+        "route_trust": "graph_routed_bus_stop_with_access_connector",
+        "routing_type": "sheltered_with_bus_stop_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 71.6,
+        "geometry_ref": "068811_mrt:21340",
+        "node_id": "mrt:21340",
+        "node_name": "BRAS BASAH MRT STATION Exit C",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.095,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 94.2,
+          "shortest_m": 94.2
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 116.1,
+        "geometry_ref": "068811_bus:08069",
+        "node_id": "bus:08069",
+        "node_name": "Bencoolen Stn Exit B",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.079,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 196.8,
+          "shortest_m": 196.8
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.29756, 103.85026",
+        "len_m": 21.7,
+        "location": {
+          "lat": 1.297564,
+          "lon": 103.850259
+        }
+      },
+      {
+        "label": "exposed gap near 1.29796, 103.84977",
+        "len_m": 24.6,
+        "location": {
+          "lat": 1.297962,
+          "lon": 103.849774
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 24.6,
+      "covered_m": 68.3,
+      "covered_ratio": 0.596,
+      "destination_snap_connector_m": 0.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 21.7,
+      "heat_comfort_m": 68.3,
+      "heat_comfort_ratio": 0.596,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 21.7,
+      "routing_type": "sheltered_with_bus_stop_access_connector",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 114.6,
+      "shortest_covered_ratio": 0.596,
+      "shortest_m": 114.6,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "068811",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.102,
+        "nearest_routed_m": 141.7,
+        "routed_stop_count": 4,
+        "service_count": 52,
+        "straight_line_stop_count": 9
+      },
+      "bus_stop_access_connector": {
+        "candidate_count": 1,
+        "examples": [
+          {
+            "bus_stop_code": "04019",
+            "connector_m": 24.6,
+            "direct_m": 71.2,
+            "name": "Opp Bencoolen Stn Exit B",
+            "routed_m": 114.6
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_datamall_bus_stop",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 100.0,
+        "max_walk_m": 300.0,
+        "reason": "implausible_bus_stop_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "bus_stop_access_connector"
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 9,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 5
+      },
+      "manifest": "raw/manifest.json",
+      "mrt_lrt_exit_access_connector": {
+        "candidate_count": 2,
+        "detour_ratio": 2.0,
+        "examples": [
+          {
+            "connector_m": 17.5,
+            "direct_m": 15.9,
+            "exit": "Exit D",
+            "name": "BRAS BASAH MRT STATION Exit D",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 41.1,
+            "station": "BRAS BASAH MRT STATION"
+          },
+          {
+            "connector_m": 17.8,
+            "direct_m": 23.9,
+            "exit": "Exit E",
+            "name": "BRAS BASAH MRT STATION Exit E",
+            "reason": "implausible_graph_route_to_mrt_lrt_exit_within_direct_range",
+            "routed_m": 41.4,
+            "station": "BRAS BASAH MRT STATION"
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_mrt_lrt_exit",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 120.0,
+        "max_walk_m": 1200.0,
+        "min_extra_m": 100.0,
+        "reason": "implausible_mrt_lrt_exit_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "mrt_lrt_exit_access_connector"
+      },
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 21.7,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 14,
+        "candidate_scores": 14,
+        "nearest_routed_m": 39.4,
+        "route_results": 14,
+        "routes_within_access_range": 14
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "faff1a44cfd0efaa2bf342c9",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 9,
+        "mrt_lrt_exit_candidates": 5
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "04019",
+          "name": "Opp Bencoolen Stn Exit B",
+          "routed_m": 114.6,
+          "snap_distance_m": 4.6,
+          "station": "Opp Bencoolen Stn Exit B",
+          "straight_line_m": 71.2,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29756, 103.85026",
+            "len_m": 21.7,
+            "location": {
+              "lat": 1.297564,
+              "lon": 103.850259
+            }
+          },
+          {
+            "label": "exposed gap near 1.29796, 103.84977",
+            "len_m": 24.6,
+            "location": {
+              "lat": 1.297962,
+              "lon": 103.849774
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 24.6,
+          "covered_m": 68.3,
+          "covered_ratio": 0.596,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 21.7,
+          "heat_comfort_m": 68.3,
+          "heat_comfort_ratio": 0.596,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 21.7,
+          "routing_type": "sheltered_with_bus_stop_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 114.6,
+          "shortest_covered_ratio": 0.596,
+          "shortest_m": 114.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 60.0,
+          "heat": 59.6,
+          "rain": 59.6
+        },
+        "total": 81.8
+      },
+      "bus": {
+        "best_node": {
+          "exit": "04019",
+          "name": "Opp Bencoolen Stn Exit B",
+          "routed_m": 114.6,
+          "snap_distance_m": 4.6,
+          "station": "Opp Bencoolen Stn Exit B",
+          "straight_line_m": 71.2,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29756, 103.85026",
+            "len_m": 21.7,
+            "location": {
+              "lat": 1.297564,
+              "lon": 103.850259
+            }
+          },
+          {
+            "label": "exposed gap near 1.29796, 103.84977",
+            "len_m": 24.6,
+            "location": {
+              "lat": 1.297962,
+              "lon": 103.849774
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 24.6,
+          "covered_m": 68.3,
+          "covered_ratio": 0.596,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 21.7,
+          "heat_comfort_m": 68.3,
+          "heat_comfort_ratio": 0.596,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 21.7,
+          "routing_type": "sheltered_with_bus_stop_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 114.6,
+          "shortest_covered_ratio": 0.596,
+          "shortest_m": 114.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 60.0,
+          "heat": 59.6,
+          "rain": 59.6
+        },
+        "total": 81.8
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit C",
+          "name": "BRAS BASAH MRT STATION Exit C",
+          "routed_m": 94.2,
+          "snap_distance_m": 7.8,
+          "station": "BRAS BASAH MRT STATION",
+          "straight_line_m": 71.6,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29756, 103.85026",
+            "len_m": 21.7,
+            "location": {
+              "lat": 1.297564,
+              "lon": 103.850259
+            }
+          },
+          {
+            "label": "exposed gap near 1.29718, 103.85025",
+            "len_m": 63.5,
+            "location": {
+              "lat": 1.297178,
+              "lon": 103.850248
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 8.9,
+          "covered_ratio": 0.095,
+          "destination_snap_connector_m": 7.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 29.5,
+          "heat_comfort_m": 8.9,
+          "heat_comfort_ratio": 0.095,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 21.7,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 94.2,
+          "shortest_covered_ratio": 0.095,
+          "shortest_m": 94.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 9.5,
+          "rain": 9.5
+        },
+        "total": 62.8
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 60.0,
+      "heat": 59.6,
+      "rain": 59.6
+    },
+    "total": 81.8
+  },
+  {
+    "best_node": {
+      "exit": "Exit B",
+      "name": "DHOBY GHAUT MRT STATION Exit B",
+      "routed_m": 523.3,
+      "snap_distance_m": 29.0,
+      "station": "DHOBY GHAUT MRT STATION",
+      "straight_line_m": 336.6,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 175.8,
+        "geometry_ref": "178881_bus:08019",
+        "node_id": "bus:08019",
+        "node_name": "Aft Haw Par Glass Twr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 175.8,
+          "shortest_m": 175.8
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 248.3,
+        "geometry_ref": "178881_bus:04311",
+        "node_id": "bus:04311",
+        "node_name": "Aft River Valley Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 248.3,
+          "shortest_m": 248.3
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 254.9,
+        "geometry_ref": "178881_bus:08031",
+        "node_id": "bus:08031",
+        "node_name": "Dhoby Ghaut Stn Exit B",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.094,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.321,
+          "sheltered_m": 420.8,
+          "shortest_m": 420.8
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 255.6,
+        "geometry_ref": "178881_bus:08011",
+        "node_id": "bus:08011",
+        "node_name": "Opp Haw Par Glass Twr",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 255.6,
+          "shortest_m": 255.6
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 293.3,
+        "geometry_ref": "178881_mrt:21509",
+        "node_id": "mrt:21509",
+        "node_name": "DHOBY GHAUT MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.18,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.228,
+          "sheltered_m": 641.2,
+          "shortest_m": 641.2
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.29655, 103.84613",
+        "len_m": 223.8,
+        "location": {
+          "lat": 1.296549,
+          "lon": 103.846132
+        }
+      },
+      {
+        "label": "exposed gap near 1.29799, 103.84573",
+        "len_m": 148.0,
+        "location": {
+          "lat": 1.297985,
+          "lon": 103.84573
+        }
+      },
+      {
+        "label": "exposed gap near 1.29894, 103.84534",
+        "len_m": 35.8,
+        "location": {
+          "lat": 1.298943,
+          "lon": 103.845344
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 115.6,
+      "covered_ratio": 0.221,
+      "destination_snap_connector_m": 29.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 54.4,
+      "heat_comfort_m": 186.7,
+      "heat_comfort_ratio": 0.357,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 25.5,
+      "routing_type": "sheltered",
+      "shade_m": 142.1,
+      "shade_ratio": 0.272,
+      "sheltered_m": 523.3,
+      "shortest_covered_ratio": 0.221,
+      "shortest_m": 523.3,
+      "shortest_shade_ratio": 0.272
+    },
+    "postal": "178881",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 4
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 8,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 2,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 1.447,
+        "candidate_count": 3,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 175.8,
+        "nearest_graph_routed_m": 595.3,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 3
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 25.5,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 10,
+        "candidate_scores": 9,
+        "nearest_routed_m": 386.1,
+        "route_results": 9,
+        "routes_within_access_range": 9
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "c414a291814de303e1cae20a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 4,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "DHOBY GHAUT MRT STATION Exit B",
+          "routed_m": 523.3,
+          "snap_distance_m": 29.0,
+          "station": "DHOBY GHAUT MRT STATION",
+          "straight_line_m": 336.6,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29655, 103.84613",
+            "len_m": 223.8,
+            "location": {
+              "lat": 1.296549,
+              "lon": 103.846132
+            }
+          },
+          {
+            "label": "exposed gap near 1.29799, 103.84573",
+            "len_m": 148.0,
+            "location": {
+              "lat": 1.297985,
+              "lon": 103.84573
+            }
+          },
+          {
+            "label": "exposed gap near 1.29894, 103.84534",
+            "len_m": 35.8,
+            "location": {
+              "lat": 1.298943,
+              "lon": 103.845344
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 115.6,
+          "covered_ratio": 0.221,
+          "destination_snap_connector_m": 29.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 54.4,
+          "heat_comfort_m": 186.7,
+          "heat_comfort_ratio": 0.357,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 25.5,
+          "routing_type": "sheltered",
+          "shade_m": 142.1,
+          "shade_ratio": 0.272,
+          "sheltered_m": 523.3,
+          "shortest_covered_ratio": 0.221,
+          "shortest_m": 523.3,
+          "shortest_shade_ratio": 0.272
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 81.5,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 35.7,
+          "rain": 22.1
+        },
+        "total": 43.4
+      },
+      "bus": {
+        "best_node": {
+          "exit": "08019",
+          "name": "Aft Haw Par Glass Twr",
+          "routed_m": null,
+          "snap_distance_m": 18.5,
+          "station": "Aft Haw Par Glass Twr",
+          "straight_line_m": 175.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 175.8,
+          "shortest_m": 175.8
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 55.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "DHOBY GHAUT MRT STATION Exit B",
+          "routed_m": 523.3,
+          "snap_distance_m": 29.0,
+          "station": "DHOBY GHAUT MRT STATION",
+          "straight_line_m": 336.6,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29655, 103.84613",
+            "len_m": 223.8,
+            "location": {
+              "lat": 1.296549,
+              "lon": 103.846132
+            }
+          },
+          {
+            "label": "exposed gap near 1.29799, 103.84573",
+            "len_m": 148.0,
+            "location": {
+              "lat": 1.297985,
+              "lon": 103.84573
+            }
+          },
+          {
+            "label": "exposed gap near 1.29894, 103.84534",
+            "len_m": 35.8,
+            "location": {
+              "lat": 1.298943,
+              "lon": 103.845344
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 115.6,
+          "covered_ratio": 0.221,
+          "destination_snap_connector_m": 29.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 54.4,
+          "heat_comfort_m": 186.7,
+          "heat_comfort_ratio": 0.357,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 25.5,
+          "routing_type": "sheltered",
+          "shade_m": 142.1,
+          "shade_ratio": 0.272,
+          "sheltered_m": 523.3,
+          "shortest_covered_ratio": 0.221,
+          "shortest_m": 523.3,
+          "shortest_shade_ratio": 0.272
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 81.5,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 35.7,
+          "rain": 22.1
+        },
+        "total": 43.4
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 81.5,
+      "bus": 0.0,
+      "crossing": 80.0,
+      "heat": 35.7,
+      "rain": 22.1
+    },
+    "total": 43.4
+  },
+  {
+    "best_node": {
+      "exit": "Exit C",
+      "name": "BRAS BASAH MRT STATION Exit C",
+      "routed_m": 404.6,
+      "snap_distance_m": 7.8,
+      "station": "BRAS BASAH MRT STATION",
+      "straight_line_m": 295.4,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 29.3,
+        "geometry_ref": "178892_bus:04143",
+        "node_id": "bus:04143",
+        "node_name": "Bef Stamford Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 29.4,
+          "shortest_m": 29.4
+        },
+        "route_trust": "graph_routed_bus_stop_with_access_connector",
+        "routing_type": "sheltered_with_bus_stop_access_connector",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 126.9,
+        "geometry_ref": "178892_bus:04159",
+        "node_id": "bus:04159",
+        "node_name": "Aft CHIJMES",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 229.8,
+          "shortest_m": 229.8
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 145.9,
+        "geometry_ref": "178892_bus:04142",
+        "node_id": "bus:04142",
+        "node_name": "Armenian Ch",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 166.1,
+          "shortest_m": 166.1
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 152.4,
+        "geometry_ref": "178892_bus:04111",
+        "node_id": "bus:04111",
+        "node_name": "Capitol Bldg",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 255.2,
+          "shortest_m": 255.2
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 161.0,
+        "geometry_ref": "178892_bus:04151",
+        "node_id": "bus:04151",
+        "node_name": "Cath of The Good Shepherd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 246.2,
+          "shortest_m": 246.2
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.29481, 103.84988",
+        "len_m": 185.1,
+        "location": {
+          "lat": 1.294809,
+          "lon": 103.849879
+        }
+      },
+      {
+        "label": "exposed gap near 1.29647, 103.84982",
+        "len_m": 160.2,
+        "location": {
+          "lat": 1.296465,
+          "lon": 103.849816
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 59.3,
+      "covered_ratio": 0.146,
+      "destination_snap_connector_m": 7.8,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 15.2,
+      "heat_comfort_m": 66.2,
+      "heat_comfort_ratio": 0.164,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 7.5,
+      "routing_type": "sheltered",
+      "shade_m": 13.8,
+      "shade_ratio": 0.034,
+      "sheltered_m": 404.6,
+      "shortest_covered_ratio": 0.146,
+      "shortest_m": 404.6,
+      "shortest_shade_ratio": 0.034
+    },
+    "postal": "178892",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.127,
+        "nearest_routed_m": 143.5,
+        "routed_stop_count": 5,
+        "service_count": 43,
+        "straight_line_stop_count": 10
+      },
+      "bus_stop_access_connector": {
+        "candidate_count": 1,
+        "examples": [
+          {
+            "bus_stop_code": "04143",
+            "connector_m": 19.9,
+            "direct_m": 29.3,
+            "name": "Bef Stamford Rd",
+            "routed_m": 29.4
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_datamall_bus_stop",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 100.0,
+        "max_walk_m": 300.0,
+        "reason": "implausible_bus_stop_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "bus_stop_access_connector"
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 13,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 4,
+        "skipped_ineligible_count": 6
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 7.5,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 19,
+        "candidate_scores": 19,
+        "nearest_routed_m": 143.5,
+        "route_results": 19,
+        "routes_within_access_range": 19
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "faff1a44cfd0efaa2bf342c9",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 10,
+        "mrt_lrt_exit_candidates": 9
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit C",
+          "name": "BRAS BASAH MRT STATION Exit C",
+          "routed_m": 404.6,
+          "snap_distance_m": 7.8,
+          "station": "BRAS BASAH MRT STATION",
+          "straight_line_m": 295.4,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29481, 103.84988",
+            "len_m": 185.1,
+            "location": {
+              "lat": 1.294809,
+              "lon": 103.849879
+            }
+          },
+          {
+            "label": "exposed gap near 1.29647, 103.84982",
+            "len_m": 160.2,
+            "location": {
+              "lat": 1.296465,
+              "lon": 103.849816
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 59.3,
+          "covered_ratio": 0.146,
+          "destination_snap_connector_m": 7.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 15.2,
+          "heat_comfort_m": 66.2,
+          "heat_comfort_ratio": 0.164,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 7.5,
+          "routing_type": "sheltered",
+          "shade_m": 13.8,
+          "shade_ratio": 0.034,
+          "sheltered_m": 404.6,
+          "shortest_covered_ratio": 0.146,
+          "shortest_m": 404.6,
+          "shortest_shade_ratio": 0.034
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 99.3,
+          "bus": 100.0,
+          "crossing": 60.0,
+          "heat": 16.4,
+          "rain": 14.6
+        },
+        "total": 63.9
+      },
+      "bus": {
+        "best_node": {
+          "exit": "04143",
+          "name": "Bef Stamford Rd",
+          "routed_m": 29.4,
+          "snap_distance_m": 10.7,
+          "station": "Bef Stamford Rd",
+          "straight_line_m": 29.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29423, 103.85014",
+            "len_m": 29.4,
+            "location": {
+              "lat": 1.294231,
+              "lon": 103.850139
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 19.9,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 7.5,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 7.5,
+          "routing_type": "sheltered_with_bus_stop_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 29.4,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 29.4,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 60.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit C",
+          "name": "BRAS BASAH MRT STATION Exit C",
+          "routed_m": 404.6,
+          "snap_distance_m": 7.8,
+          "station": "BRAS BASAH MRT STATION",
+          "straight_line_m": 295.4,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29481, 103.84988",
+            "len_m": 185.1,
+            "location": {
+              "lat": 1.294809,
+              "lon": 103.849879
+            }
+          },
+          {
+            "label": "exposed gap near 1.29647, 103.84982",
+            "len_m": 160.2,
+            "location": {
+              "lat": 1.296465,
+              "lon": 103.849816
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 59.3,
+          "covered_ratio": 0.146,
+          "destination_snap_connector_m": 7.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 15.2,
+          "heat_comfort_m": 66.2,
+          "heat_comfort_ratio": 0.164,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 7.5,
+          "routing_type": "sheltered",
+          "shade_m": 13.8,
+          "shade_ratio": 0.034,
+          "sheltered_m": 404.6,
+          "shortest_covered_ratio": 0.146,
+          "shortest_m": 404.6,
+          "shortest_shade_ratio": 0.034
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 99.3,
+          "bus": 100.0,
+          "crossing": 60.0,
+          "heat": 16.4,
+          "rain": 14.6
+        },
+        "total": 63.9
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 99.3,
+      "bus": 100.0,
+      "crossing": 60.0,
+      "heat": 16.4,
+      "rain": 14.6
+    },
+    "total": 63.9
+  },
+  {
+    "best_node": {
+      "exit": "04121",
+      "name": "SMU",
+      "routed_m": 217.3,
+      "snap_distance_m": 5.6,
+      "station": "SMU",
+      "straight_line_m": 173.3,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 71.4,
+        "geometry_ref": "178895_bus:04143",
+        "node_id": "bus:04143",
+        "node_name": "Bef Stamford Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 71.4,
+          "shortest_m": 71.4
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 142.3,
+        "geometry_ref": "178895_bus:04159",
+        "node_id": "bus:04159",
+        "node_name": "Aft CHIJMES",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.012,
+          "sheltered_m": 210.0,
+          "shortest_m": 210.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 165.2,
+        "geometry_ref": "178895_bus:04151",
+        "node_id": "bus:04151",
+        "node_name": "Cath of The Good Shepherd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.011,
+          "sheltered_m": 226.3,
+          "shortest_m": 226.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 171.3,
+        "geometry_ref": "178895_bus:04142",
+        "node_id": "bus:04142",
+        "node_name": "Armenian Ch",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.116,
+          "sheltered_m": 257.0,
+          "shortest_m": 257.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 171.5,
+        "geometry_ref": "178895_mrt:21338",
+        "node_id": "mrt:21338",
+        "node_name": "BRAS BASAH MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.013,
+          "sheltered_m": 197.7,
+          "shortest_m": 197.7
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.29502, 103.84975",
+        "len_m": 112.8,
+        "location": {
+          "lat": 1.295022,
+          "lon": 103.849748
+        }
+      },
+      {
+        "label": "exposed gap near 1.29612, 103.84947",
+        "len_m": 45.2,
+        "location": {
+          "lat": 1.296117,
+          "lon": 103.849467
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 59.3,
+      "covered_ratio": 0.273,
+      "destination_snap_connector_m": 5.6,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 21.1,
+      "heat_comfort_m": 67.5,
+      "heat_comfort_ratio": 0.311,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 15.5,
+      "routing_type": "sheltered",
+      "shade_m": 16.4,
+      "shade_ratio": 0.076,
+      "sheltered_m": 217.3,
+      "shortest_covered_ratio": 0.273,
+      "shortest_m": 217.3,
+      "shortest_shade_ratio": 0.076
+    },
+    "postal": "178895",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.127,
+        "nearest_routed_m": 146.5,
+        "routed_stop_count": 6,
+        "service_count": 43,
+        "straight_line_stop_count": 9
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 10,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 4
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 0.943,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 71.4,
+        "nearest_graph_routed_m": 140.4,
+        "radius_m": 300.0,
+        "reason": "large_unrouted_bus_stop_access_connector",
+        "reason_counts": {
+          "large_unrouted_bus_stop_access_connector": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 15.5,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 14,
+        "candidate_scores": 14,
+        "nearest_routed_m": 146.5,
+        "route_results": 14,
+        "routes_within_access_range": 14
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "c414a291814de303e1cae20a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 9,
+        "mrt_lrt_exit_candidates": 5
+      },
+      "untrusted_bus_routes": {
+        "access_connector_trust_max_m": 40.0,
+        "access_connector_trust_min_ratio": 0.2,
+        "candidate_count": 1,
+        "endpoint_snap_guard_min_m": 25.0,
+        "endpoint_snap_guard_min_ratio": 0.6,
+        "examples": [
+          {
+            "bus_stop_code": "04143",
+            "direct_m": 71.4,
+            "name": "Bef Stamford Rd",
+            "routed_m": 140.4,
+            "routing_type": "sheltered_with_bus_stop_access_connector"
+          }
+        ],
+        "policy": "skipped_from_routed_scoring; long-detour bus candidates may still use partial direct fallback",
+        "reason_counts": {
+          "large_unrouted_bus_stop_access_connector": 1
+        },
+        "road_centerline_guard_max_pedestrian_m": 25.0,
+        "road_centerline_guard_min_m": 50.0,
+        "road_centerline_guard_min_ratio": 0.5
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "04121",
+          "name": "SMU",
+          "routed_m": 217.3,
+          "snap_distance_m": 5.6,
+          "station": "SMU",
+          "straight_line_m": 173.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29502, 103.84975",
+            "len_m": 112.8,
+            "location": {
+              "lat": 1.295022,
+              "lon": 103.849748
+            }
+          },
+          {
+            "label": "exposed gap near 1.29612, 103.84947",
+            "len_m": 45.2,
+            "location": {
+              "lat": 1.296117,
+              "lon": 103.849467
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 59.3,
+          "covered_ratio": 0.273,
+          "destination_snap_connector_m": 5.6,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 21.1,
+          "heat_comfort_m": 67.5,
+          "heat_comfort_ratio": 0.311,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 15.5,
+          "routing_type": "sheltered",
+          "shade_m": 16.4,
+          "shade_ratio": 0.076,
+          "sheltered_m": 217.3,
+          "shortest_covered_ratio": 0.273,
+          "shortest_m": 217.3,
+          "shortest_shade_ratio": 0.076
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 60.0,
+          "heat": 31.1,
+          "rain": 27.3
+        },
+        "total": 69.5
+      },
+      "bus": {
+        "best_node": {
+          "exit": "04121",
+          "name": "SMU",
+          "routed_m": 217.3,
+          "snap_distance_m": 5.6,
+          "station": "SMU",
+          "straight_line_m": 173.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29502, 103.84975",
+            "len_m": 112.8,
+            "location": {
+              "lat": 1.295022,
+              "lon": 103.849748
+            }
+          },
+          {
+            "label": "exposed gap near 1.29612, 103.84947",
+            "len_m": 45.2,
+            "location": {
+              "lat": 1.296117,
+              "lon": 103.849467
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 59.3,
+          "covered_ratio": 0.273,
+          "destination_snap_connector_m": 5.6,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 21.1,
+          "heat_comfort_m": 67.5,
+          "heat_comfort_ratio": 0.311,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 15.5,
+          "routing_type": "sheltered",
+          "shade_m": 16.4,
+          "shade_ratio": 0.076,
+          "sheltered_m": 217.3,
+          "shortest_covered_ratio": 0.273,
+          "shortest_m": 217.3,
+          "shortest_shade_ratio": 0.076
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 60.0,
+          "heat": 31.1,
+          "rain": 27.3
+        },
+        "total": 69.5
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit C",
+          "name": "BRAS BASAH MRT STATION Exit C",
+          "routed_m": 332.3,
+          "snap_distance_m": 7.8,
+          "station": "BRAS BASAH MRT STATION",
+          "straight_line_m": 266.9,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29502, 103.84975",
+            "len_m": 112.8,
+            "location": {
+              "lat": 1.295022,
+              "lon": 103.849748
+            }
+          },
+          {
+            "label": "exposed gap near 1.29647, 103.84982",
+            "len_m": 160.2,
+            "location": {
+              "lat": 1.296465,
+              "lon": 103.849816
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 59.3,
+          "covered_ratio": 0.178,
+          "destination_snap_connector_m": 7.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 23.3,
+          "heat_comfort_m": 67.5,
+          "heat_comfort_ratio": 0.203,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 15.5,
+          "routing_type": "sheltered",
+          "shade_m": 16.4,
+          "shade_ratio": 0.049,
+          "sheltered_m": 332.3,
+          "shortest_covered_ratio": 0.178,
+          "shortest_m": 332.3,
+          "shortest_shade_ratio": 0.049
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 60.0,
+          "heat": 20.3,
+          "rain": 17.8
+        },
+        "total": 65.5
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 60.0,
+      "heat": 31.1,
+      "rain": 27.3
+    },
+    "total": 69.5
+  },
+  {
+    "best_node": {
+      "exit": "Exit A",
+      "name": "BENCOOLEN MRT STATION Exit A",
+      "routed_m": 480.6,
+      "snap_distance_m": 6.3,
+      "station": "BENCOOLEN MRT STATION",
+      "straight_line_m": 405.9,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 146.2,
+        "geometry_ref": "178897_bus:04121",
+        "node_id": "bus:04121",
+        "node_name": "SMU",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.382,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.086,
+          "sheltered_m": 233.2,
+          "shortest_m": 233.2
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 165.9,
+        "geometry_ref": "178897_mrt:21197",
+        "node_id": "mrt:21197",
+        "node_name": "BENCOOLEN MRT STATION Exit C",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.389,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 229.0,
+          "shortest_m": 229.0
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 181.9,
+        "geometry_ref": "178897_bus:08041",
+        "node_id": "bus:08041",
+        "node_name": "YMCA",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.269,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 331.9,
+          "shortest_m": 331.9
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 217.9,
+        "geometry_ref": "178897_bus:08069",
+        "node_id": "bus:08069",
+        "node_name": "Bencoolen Stn Exit B",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.304,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 315.5,
+          "shortest_m": 315.5
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 229.2,
+        "geometry_ref": "178897_mrt:21370",
+        "node_id": "mrt:21370",
+        "node_name": "BENCOOLEN MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.36,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 327.0,
+          "shortest_m": 327.0
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.29658, 103.84829",
+        "len_m": 10.4,
+        "location": {
+          "lat": 1.296584,
+          "lon": 103.848287
+        }
+      },
+      {
+        "label": "exposed gap near 1.29746, 103.84916",
+        "len_m": 189.3,
+        "location": {
+          "lat": 1.297464,
+          "lon": 103.849158
+        }
+      },
+      {
+        "label": "exposed gap near 1.29920, 103.85082",
+        "len_m": 6.3,
+        "location": {
+          "lat": 1.299202,
+          "lon": 103.850816
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 312.7,
+      "covered_ratio": 0.603,
+      "destination_snap_connector_m": 6.3,
+      "detour_pct": 7.9,
+      "endpoint_snap_connector_m": 16.7,
+      "heat_comfort_m": 312.7,
+      "heat_comfort_ratio": 0.603,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 10.4,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 518.7,
+      "shortest_covered_ratio": 0.424,
+      "shortest_m": 480.6,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "178897",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.259,
+        "nearest_routed_m": 217.2,
+        "routed_stop_count": 1,
+        "service_count": 22,
+        "straight_line_stop_count": 4
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 4,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 3
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 10.4,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 7,
+        "nearest_routed_m": 216.0,
+        "route_results": 7,
+        "routes_within_access_range": 7
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "faff1a44cfd0efaa2bf342c9",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 4,
+        "mrt_lrt_exit_candidates": 3
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "BENCOOLEN MRT STATION Exit A",
+          "routed_m": 480.6,
+          "snap_distance_m": 6.3,
+          "station": "BENCOOLEN MRT STATION",
+          "straight_line_m": 405.9,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29658, 103.84829",
+            "len_m": 10.4,
+            "location": {
+              "lat": 1.296584,
+              "lon": 103.848287
+            }
+          },
+          {
+            "label": "exposed gap near 1.29746, 103.84916",
+            "len_m": 189.3,
+            "location": {
+              "lat": 1.297464,
+              "lon": 103.849158
+            }
+          },
+          {
+            "label": "exposed gap near 1.29920, 103.85082",
+            "len_m": 6.3,
+            "location": {
+              "lat": 1.299202,
+              "lon": 103.850816
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 312.7,
+          "covered_ratio": 0.603,
+          "destination_snap_connector_m": 6.3,
+          "detour_pct": 7.9,
+          "endpoint_snap_connector_m": 16.7,
+          "heat_comfort_m": 312.7,
+          "heat_comfort_ratio": 0.603,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 10.4,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 518.7,
+          "shortest_covered_ratio": 0.424,
+          "shortest_m": 480.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 87.9,
+          "bus": 100.0,
+          "crossing": 60.0,
+          "heat": 60.3,
+          "rain": 60.3
+        },
+        "total": 77.9
+      },
+      "bus": {
+        "best_node": {
+          "exit": "04121",
+          "name": "SMU",
+          "routed_m": 233.2,
+          "snap_distance_m": 5.6,
+          "station": "SMU",
+          "straight_line_m": 146.2,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29658, 103.84829",
+            "len_m": 10.4,
+            "location": {
+              "lat": 1.296584,
+              "lon": 103.848287
+            }
+          },
+          {
+            "label": "exposed gap near 1.29643, 103.84920",
+            "len_m": 133.6,
+            "location": {
+              "lat": 1.296425,
+              "lon": 103.849204
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 89.2,
+          "covered_ratio": 0.382,
+          "destination_snap_connector_m": 5.6,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 16.0,
+          "heat_comfort_m": 99.2,
+          "heat_comfort_ratio": 0.425,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 10.4,
+          "routing_type": "sheltered",
+          "shade_m": 20.1,
+          "shade_ratio": 0.086,
+          "sheltered_m": 233.2,
+          "shortest_covered_ratio": 0.382,
+          "shortest_m": 233.2,
+          "shortest_shade_ratio": 0.086
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 42.5,
+          "rain": 38.2
+        },
+        "total": 74.9
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "BENCOOLEN MRT STATION Exit A",
+          "routed_m": 480.6,
+          "snap_distance_m": 6.3,
+          "station": "BENCOOLEN MRT STATION",
+          "straight_line_m": 405.9,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29658, 103.84829",
+            "len_m": 10.4,
+            "location": {
+              "lat": 1.296584,
+              "lon": 103.848287
+            }
+          },
+          {
+            "label": "exposed gap near 1.29746, 103.84916",
+            "len_m": 189.3,
+            "location": {
+              "lat": 1.297464,
+              "lon": 103.849158
+            }
+          },
+          {
+            "label": "exposed gap near 1.29920, 103.85082",
+            "len_m": 6.3,
+            "location": {
+              "lat": 1.299202,
+              "lon": 103.850816
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 312.7,
+          "covered_ratio": 0.603,
+          "destination_snap_connector_m": 6.3,
+          "detour_pct": 7.9,
+          "endpoint_snap_connector_m": 16.7,
+          "heat_comfort_m": 312.7,
+          "heat_comfort_ratio": 0.603,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 10.4,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 518.7,
+          "shortest_covered_ratio": 0.424,
+          "shortest_m": 480.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 87.9,
+          "bus": 100.0,
+          "crossing": 60.0,
+          "heat": 60.3,
+          "rain": 60.3
+        },
+        "total": 77.9
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 87.9,
+      "bus": 100.0,
+      "crossing": 60.0,
+      "heat": 60.3,
+      "rain": 60.3
+    },
+    "total": 77.9
+  },
+  {
+    "best_node": {
+      "exit": "Exit E",
+      "name": "BRAS BASAH MRT STATION Exit E",
+      "routed_m": 376.9,
+      "snap_distance_m": 3.5,
+      "station": "BRAS BASAH MRT STATION",
+      "straight_line_m": 270.8,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 61.3,
+        "geometry_ref": "178899_bus:04159",
+        "node_id": "bus:04159",
+        "node_name": "Aft CHIJMES",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 61.3,
+          "shortest_m": 61.3
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 69.4,
+        "geometry_ref": "178899_bus:04151",
+        "node_id": "bus:04151",
+        "node_name": "Cath of The Good Shepherd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 69.4,
+          "shortest_m": 69.4
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 106.2,
+        "geometry_ref": "178899_mrt:21338",
+        "node_id": "mrt:21338",
+        "node_name": "BRAS BASAH MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 137.4,
+          "shortest_m": 137.4
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 114.9,
+        "geometry_ref": "178899_bus:04143",
+        "node_id": "bus:04143",
+        "node_name": "Bef Stamford Rd",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 114.9,
+          "shortest_m": 114.9
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 155.6,
+        "geometry_ref": "178899_bus:04111",
+        "node_id": "bus:04111",
+        "node_name": "Capitol Bldg",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 155.6,
+          "shortest_m": 155.6
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.29625, 103.85046",
+        "len_m": 338.9,
+        "location": {
+          "lat": 1.296252,
+          "lon": 103.850456
+        }
+      },
+      {
+        "label": "exposed gap near 1.29752, 103.85043",
+        "len_m": 3.5,
+        "location": {
+          "lat": 1.297522,
+          "lon": 103.850431
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 34.5,
+      "covered_ratio": 0.091,
+      "destination_snap_connector_m": 3.5,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 37.7,
+      "heat_comfort_m": 34.5,
+      "heat_comfort_ratio": 0.091,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 34.2,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 376.9,
+      "shortest_covered_ratio": 0.091,
+      "shortest_m": 376.9,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "178899",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.129,
+        "nearest_routed_m": 179.3,
+        "routed_stop_count": 2,
+        "service_count": 44,
+        "straight_line_stop_count": 10
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 11,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 3
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 0.358,
+        "candidate_count": 5,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 61.3,
+        "nearest_graph_routed_m": 346.1,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 5
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 34.2,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 15,
+        "candidate_scores": 14,
+        "nearest_routed_m": 100.1,
+        "route_results": 15,
+        "routes_within_access_range": 15
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "c414a291814de303e1cae20a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 10,
+        "mrt_lrt_exit_candidates": 5
+      },
+      "untrusted_bus_routes": {
+        "access_connector_trust_max_m": 40.0,
+        "access_connector_trust_min_ratio": 0.2,
+        "candidate_count": 1,
+        "endpoint_snap_guard_min_m": 25.0,
+        "endpoint_snap_guard_min_ratio": 0.6,
+        "examples": [
+          {
+            "bus_stop_code": "04179",
+            "direct_m": 183.7,
+            "name": "Aft Bras Basah Stn Exit A",
+            "routed_m": 285.6,
+            "routing_type": "sheltered"
+          }
+        ],
+        "policy": "skipped_from_routed_scoring; long-detour bus candidates may still use partial direct fallback",
+        "reason_counts": {
+          "low_trust_bus_stop_road_centerline_route": 1
+        },
+        "road_centerline_guard_max_pedestrian_m": 25.0,
+        "road_centerline_guard_min_m": 50.0,
+        "road_centerline_guard_min_ratio": 0.5
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit E",
+          "name": "BRAS BASAH MRT STATION Exit E",
+          "routed_m": 376.9,
+          "snap_distance_m": 3.5,
+          "station": "BRAS BASAH MRT STATION",
+          "straight_line_m": 270.8,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29625, 103.85046",
+            "len_m": 338.9,
+            "location": {
+              "lat": 1.296252,
+              "lon": 103.850456
+            }
+          },
+          {
+            "label": "exposed gap near 1.29752, 103.85043",
+            "len_m": 3.5,
+            "location": {
+              "lat": 1.297522,
+              "lon": 103.850431
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 34.5,
+          "covered_ratio": 0.091,
+          "destination_snap_connector_m": 3.5,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 37.7,
+          "heat_comfort_m": 34.5,
+          "heat_comfort_ratio": 0.091,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 34.2,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 376.9,
+          "shortest_covered_ratio": 0.091,
+          "shortest_m": 376.9,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 9.1,
+          "rain": 9.1
+        },
+        "total": 62.7
+      },
+      "bus": {
+        "best_node": {
+          "exit": "04121",
+          "name": "SMU",
+          "routed_m": 219.1,
+          "snap_distance_m": 5.6,
+          "station": "SMU",
+          "straight_line_m": 163.4,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29580, 103.85022",
+            "len_m": 219.1,
+            "location": {
+              "lat": 1.295803,
+              "lon": 103.850225
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 5.6,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 39.8,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 34.2,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 219.1,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 219.1,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 59.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit E",
+          "name": "BRAS BASAH MRT STATION Exit E",
+          "routed_m": 376.9,
+          "snap_distance_m": 3.5,
+          "station": "BRAS BASAH MRT STATION",
+          "straight_line_m": 270.8,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29625, 103.85046",
+            "len_m": 338.9,
+            "location": {
+              "lat": 1.296252,
+              "lon": 103.850456
+            }
+          },
+          {
+            "label": "exposed gap near 1.29752, 103.85043",
+            "len_m": 3.5,
+            "location": {
+              "lat": 1.297522,
+              "lon": 103.850431
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 34.5,
+          "covered_ratio": 0.091,
+          "destination_snap_connector_m": 3.5,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 37.7,
+          "heat_comfort_m": 34.5,
+          "heat_comfort_ratio": 0.091,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 34.2,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 376.9,
+          "shortest_covered_ratio": 0.091,
+          "shortest_m": 376.9,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 80.0,
+          "heat": 9.1,
+          "rain": 9.1
+        },
+        "total": 62.7
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 80.0,
+      "heat": 9.1,
+      "rain": 9.1
+    },
+    "total": 62.7
+  }
+]

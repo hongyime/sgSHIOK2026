@@ -1,0 +1,8 @@
+[out:json][timeout:180];
+area["ISO3166-1"="SG"][admin_level=2]->.sg;
+(
+  node["addr:postcode"](area.sg);
+  way["addr:postcode"](area.sg);
+  relation["addr:postcode"](area.sg);
+);
+out tags;

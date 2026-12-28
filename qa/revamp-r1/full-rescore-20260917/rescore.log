@@ -1,0 +1,673 @@
+[STAGE 1 START network build] 2026-09-17 23:25:44
+Building pedestrian network scope: island
+Loaded 55 planning areas; dominant components=1
+Loaded LTA shelter polygons in scope: covered_linkways=7024, overhead_underpass=923, total=7947
+Loaded OSM walking network: nodes=720653, edges=803820
+C:\sgSHIOK2026\.venv\Lib\site-packages\pyrosm\pyrosm.py:580: UserWarning: 1 relation(s) extend beyond the bounding box and were returned with incomplete geometry (some member ways fall outside the box). Pass complete_relations=True to OSM(...) to fetch their full member set.
+  gdf = get_building_data(
+Filtered OSM walking edges: 713431
+Filtered OSM graph nodes from retained edges: 641603
+Filtered access/foot-forbidden OSM edges retained for QA evidence: 90389
+C:\sgSHIOK2026\.venv\Lib\site-packages\pyrosm\pyrosm.py:1193: UserWarning: 1 relation(s) extend beyond the bounding box and were returned with incomplete geometry (some member ways fall outside the box). Pass complete_relations=True to OSM(...) to fetch their full member set.
+  gdf = get_user_defined_data(
+C:\sgSHIOK2026\.venv\Lib\site-packages\pyrosm\pyrosm.py:1193: UserWarning: Could not find any OSM data for given area.
+  gdf = get_user_defined_data(
+Loaded building shelter inference layers: hdb_points=13436, osm_roof_canopy_polygons=1436, osm_explicit_shelter_polygons=29483, hdb_void_deck_candidate_footprints=8544
+Loaded transit reference points: bus_stops=5208, mrt_lrt_exits=613
+Querying edge/OSM roof/canopy buffer intersections...
+Computing OSM roof/canopy coverage ratios for 5032 candidate edges...
+Querying edge/OSM explicit shelter buffer intersections...
+Computing OSM explicit shelter coverage ratios for 63866 candidate edges...
+  OSM explicit shelter coverage progress: 25000/63866 candidate edges
+  OSM explicit shelter coverage progress: 50000/63866 candidate edges
+OSM roof/canopy/shelter attribution: roof_edges=3620, roof_length=33880.8m, explicit_shelter_edges=44386, explicit_shelter_length=558121.4m
+Querying edge/HDB precinct pedestrian-edge buffer intersections...
+Computing HDB precinct pedestrian-edge coverage ratios for 49085 candidate edges...
+  HDB precinct pedestrian-edge coverage progress: 25000/49085 candidate edges
+Inferred HDB precinct pedestrian-edge coverage: eligible_edges=332620, marked=39988, length=384265.6m
+Querying edge/HDB point pedestrian-edge buffer intersections...
+Computing HDB point pedestrian-edge coverage ratios for 80768 candidate edges...
+  HDB point pedestrian-edge coverage progress: 25000/80768 candidate edges
+  HDB point pedestrian-edge coverage progress: 50000/80768 candidate edges
+  HDB point pedestrian-edge coverage progress: 75000/80768 candidate edges
+Inferred HDB point pedestrian-edge coverage: eligible_edges=332620, marked=71955, new=24646, length=800228.1m
+Inferred HDB void-deck connectors: candidate_buildings=8544, buildings_with_edges=3393, added=5422, length=242523.1m
+Inferred HDB void-deck anchors: candidate_buildings=8544, buildings_with_edges=5940, added=10546, length=264991.2m
+Inferred HDB precinct connectors: candidate_buildings=8544, buildings_with_edges=8356, added=136136, length=1940350.0m
+Inferred HDB point-cluster connectors: candidate_features=13436, clusters=1135, clusters_with_edges=1094, added=25233, length=478238.2m
+Audited shelter corrections: approved=12, added=12, skipped=0, length=440.3m
+
+--- SYNTHESIZING OSM GAPS ---
+Skipping bridge for size 1946 component at (1.40155, 103.97026) classified PRIVATE_ESTATE: enclosed by: highway=path/access=no, highway=footway/access=no
+Skipping bridge for size 1470 component at (1.35651, 103.98575) classified PRIVATE_ESTATE: enclosed by: highway=service/access=no, highway=service/access=no
+Skipping bridge for size 1402 component at (1.33598, 103.98161) classified PRIVATE_ESTATE: enclosed by: highway=secondary/access=no, highway=secondary/access=no
+Skipping bridge for size 1295 component at (1.41304, 103.69078) classified PRIVATE_ESTATE: enclosed by: highway=service/access=no, highway=service/access=no
+Skipping bridge for size 1117 component at (1.23534, 103.77013) classified PRIVATE_ESTATE: service-road-only/internal component; area=WESTERN ISLANDS; highway tags: service=1230, footway=1
+Skipping bridge for size 790 component at (1.23196, 103.84637) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=3655.8m (>250m), nearest_mrt_lrt_exit=4270.9m (>1200m)
+Skipping bridge for size 741 component at (1.40685, 103.78996) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Auto-bridging size 575 component at (1.40781, 103.78080) with gap 2.30m (auto)
+Skipping bridge for size 564 component at (1.25482, 103.66159) classified PRIVATE_ESTATE: enclosed by: highway=tertiary/access=private, highway=tertiary/access=private
+Skipping bridge for size 531 component at (1.41158, 103.83530) classified PRIVATE_ESTATE: enclosed by: highway=path/access=private, highway=service/access=private
+Skipping bridge for size 410 component at (1.42531, 103.72871) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=847.6m (>250m), nearest_mrt_lrt_exit=2832.7m (>1200m)
+Skipping bridge for size 385 component at (1.41628, 103.91502) classified PRIVATE_ESTATE: enclosed by: highway=track/access=no, highway=footway/access=no
+Skipping bridge for size 376 component at (1.20999, 103.78002) classified PRIVATE_ESTATE: service-road-only/internal component; area=WESTERN ISLANDS; highway tags: service=388, footway=16, steps=1
+Skipping bridge for size 317 component at (1.33150, 103.67213) classified PRIVATE_ESTATE: enclosed by: highway=track/access=no, highway=service/access=no
+Skipping bridge for size 317 component at (1.26674, 103.81682) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 302 component at (1.31893, 103.96905) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=785.9m (>250m), nearest_mrt_lrt_exit=1709.4m (>1200m)
+Skipping bridge for size 302 component at (1.40496, 103.78119) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 285 component at (1.33340, 103.79568) classified PRIVATE_ESTATE: enclosed by: highway=service/access=no, highway=service/access=no
+Skipping bridge for size 275 component at (1.25347, 103.82119) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Auto-bridging size 202 component at (1.34466, 103.72256) with gap 28.72m (owner-approved island residual bridge <= 50m)
+Skipping bridge for size 189 component at (1.38687, 103.84173) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 185 component at (1.31285, 104.00433) classified PRIVATE_ESTATE: enclosed by: highway=tertiary/access=private, highway=tertiary/access=private
+Skipping bridge for size 183 component at (1.29324, 103.87102) classified ISOLATED_NON_TRANSIT: park/track component in MARINA EAST; highway tags: path=184
+Skipping bridge for size 163 component at (1.35628, 103.72344) classified ISOLATED_NON_TRANSIT: park/track component in TENGAH; highway tags: track=75, footway=59, path=35
+Auto-bridging size 162 component at (1.40042, 103.88315) with gap 15.49m (owner-approved island residual bridge <= 50m)
+Skipping bridge for size 148 component at (1.21509, 103.83463) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=4397.4m (>250m), nearest_mrt_lrt_exit=5690.3m (>1200m)
+Skipping bridge for size 142 component at (1.40934, 103.81551) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 141 component at (1.22504, 103.85856) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=4593.8m (>250m), nearest_mrt_lrt_exit=5047.9m (>1200m)
+Auto-bridging size 134 component at (1.42376, 103.76084) with gap 6.51m (owner-approved island residual bridge <= 50m)
+Auto-bridging size 134 component at (1.38549, 103.90538) with gap 5.00m (auto)
+Skipping bridge for size 131 component at (1.21028, 103.79318) classified PRIVATE_ESTATE: service-road-only/internal component; area=WESTERN ISLANDS; highway tags: service=146
+Skipping bridge for size 131 component at (1.26554, 103.80999) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 130 component at (1.33025, 103.81521) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=residential/access=private
+Skipping bridge for size 127 component at (1.37901, 103.90812) classified PRIVATE_ESTATE: access tags: permit=37; area=SENGKANG
+Skipping bridge for size 122 component at (1.41857, 103.82165) classified PRIVATE_ESTATE: enclosed by: highway=service/access=no, highway=service/access=private
+Skipping bridge for size 115 component at (1.33621, 103.81626) classified ISOLATED_NON_TRANSIT: Owner-confirmed forested area without transit relevance
+Skipping bridge for size 110 component at (1.39624, 103.75120) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 106 component at (1.44081, 103.81119) classified PRIVATE_ESTATE: enclosed by: highway=service/access=no, highway=track/access=no
+Skipping bridge for size 106 component at (1.34780, 103.77211) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 106 component at (1.33474, 103.66782) classified PRIVATE_ESTATE: enclosed by: highway=unclassified/access=private, highway=service/access=private
+Skipping bridge for size 103 component at (1.41678, 103.68765) classified PRIVATE_ESTATE: enclosed by: highway=track/access=private, highway=service/access=no
+Skipping bridge for size 100 component at (1.35442, 103.69586) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 97 component at (1.29786, 103.88335) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 97 component at (1.24288, 103.83747) classified PRIVATE_ESTATE: enclosed by: highway=residential/access=private, highway=residential/access=private
+Skipping bridge for size 95 component at (1.21182, 103.71936) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=9688.6m (>250m), nearest_mrt_lrt_exit=9900.1m (>1200m)
+Skipping bridge for size 94 component at (1.38487, 103.77529) classified ISOLATED_NON_TRANSIT: park/track component in CENTRAL WATER CATCHMENT; highway tags: path=93
+Skipping bridge for size 94 component at (1.38802, 103.85264) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 93 component at (1.41147, 103.87526) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Auto-bridging size 90 component at (1.38718, 103.75780) with gap 7.21m (owner-approved island residual bridge <= 50m)
+Auto-bridging size 89 component at (1.30573, 103.78443) with gap 37.55m (owner-approved island residual bridge <= 50m)
+Skipping bridge for size 88 component at (1.36507, 103.87710) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 86 component at (1.43535, 103.70069) classified PRIVATE_ESTATE: enclosed by: highway=track/access=private, highway=track/access=private
+Skipping bridge for size 85 component at (1.42331, 103.71813) classified PRIVATE_ESTATE: enclosed by: highway=residential/access=no, highway=residential/access=no
+Skipping bridge for size 84 component at (1.37359, 103.76140) classified PRIVATE_ESTATE: enclosed by: highway=service/access=no, highway=service/access=no
+Skipping bridge for size 83 component at (1.34387, 103.72206) classified ISOLATED_NON_TRANSIT: named park/attraction path component in JURONG EAST; names: Jurong Lake Floating Broadwalk=58
+Skipping bridge for size 80 component at (1.25500, 103.83630) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 80 component at (1.27472, 103.73850) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Auto-bridging size 80 component at (1.28234, 103.86380) with gap 0.93m (auto)
+Auto-bridging size 79 component at (1.30472, 103.92490) with gap 10.65m (owner-approved island residual bridge <= 50m)
+Skipping bridge for size 78 component at (1.29493, 103.87753) classified ISOLATED_NON_TRANSIT: standalone component with no bus stop inside D3 range; nearest_bus_stop=286.0m, gap_to_main=231.6m, area=MARINE PARADE
+Skipping bridge for size 76 component at (1.31174, 103.81147) classified ISOLATED_NON_TRANSIT: named park/attraction path component in TANGLIN; names: Circle road=27
+Skipping bridge for size 75 component at (1.38693, 103.98551) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Auto-bridging size 75 component at (1.38627, 103.74686) with gap 1.47m (auto)
+Skipping bridge for size 74 component at (1.39695, 103.77427) classified PRIVATE_ESTATE: enclosed by: highway=path/access=no, highway=path/access=no
+Skipping bridge for size 74 component at (1.40572, 103.79339) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Auto-bridging size 74 component at (1.38049, 103.95205) with gap 21.55m (owner-approved island residual bridge <= 50m)
+Skipping bridge for size 74 component at (1.40560, 103.78025) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=364.4m (>250m), nearest_mrt_lrt_exit=2307.4m (>1200m)
+Skipping bridge for size 74 component at (1.42894, 103.80115) classified PRIVATE_ESTATE: service-road-only/internal component; area=MANDAI; highway tags: service=79; service tags: parking_aisle=1
+Skipping bridge for size 73 component at (1.42155, 103.76244) classified PRIVATE_ESTATE: enclosed by: highway=unclassified/access=private, highway=unclassified/access=private
+Skipping bridge for size 73 component at (1.31284, 103.95460) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=493.2m (>250m), nearest_mrt_lrt_exit=1326.1m (>1200m)
+Skipping bridge for size 71 component at (1.27809, 103.73548) classified PRIVATE_ESTATE: service-road-only/internal component; area=WESTERN ISLANDS; highway tags: service=78
+Skipping bridge for size 71 component at (1.39999, 103.95308) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=2054.0m (>250m), nearest_mrt_lrt_exit=3029.0m (>1200m)
+Auto-bridging size 70 component at (1.44161, 103.80666) with gap 38.31m (owner-approved island residual bridge <= 50m)
+Skipping bridge for size 70 component at (1.31012, 103.71022) classified PRIVATE_ESTATE: enclosed by: highway=primary/access=private, highway=primary/access=private
+Skipping bridge for size 69 component at (1.40710, 103.79088) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=316.1m (>250m), nearest_mrt_lrt_exit=2048.4m (>1200m)
+Skipping bridge for size 68 component at (1.42203, 103.71543) classified PRIVATE_ESTATE: service-road-only/internal component; area=LIM CHU KANG; highway tags: service=74
+Auto-bridging size 67 component at (1.38054, 103.82763) with gap 30.04m (owner-approved island residual bridge <= 50m)
+Auto-bridging size 66 component at (1.39739, 103.88394) with gap 4.34m (auto)
+Skipping bridge for size 63 component at (1.40555, 103.81046) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Auto-bridging size 63 component at (1.32431, 103.96112) with gap 9.64m (owner-approved island residual bridge <= 50m)
+Skipping bridge for size 62 component at (1.31633, 104.00936) classified PRIVATE_ESTATE: service-road-only/internal component; area=CHANGI; highway tags: service=63
+Auto-bridging size 62 component at (1.29028, 103.83959) with gap 10.23m (owner-approved island residual bridge <= 50m)
+Skipping bridge for size 61 component at (1.35715, 103.81888) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=948.6m (>250m), nearest_mrt_lrt_exit=1395.5m (>1200m)
+Auto-bridging size 60 component at (1.35608, 103.70671) with gap 4.44m (auto)
+Skipping bridge for size 58 component at (1.38360, 103.98641) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=438.1m (>250m), nearest_mrt_lrt_exit=2623.4m (>1200m)
+Skipping bridge for size 57 component at (1.39737, 103.69270) classified PRIVATE_ESTATE: enclosed by: highway=service/access=no, highway=service/access=no
+Skipping bridge for size 57 component at (1.33095, 103.76380) classified PRIVATE_ESTATE: enclosed by: highway=residential/access=private, highway=residential/access=private
+Auto-bridging size 57 component at (1.36773, 103.88686) with gap 15.87m (owner-approved island residual bridge <= 50m)
+Skipping bridge for size 56 component at (1.25694, 103.82905) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 56 component at (1.28169, 103.80320) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Skipping bridge for size 56 component at (1.42009, 103.90818) classified PRIVATE_ESTATE: enclosed by: highway=service/access=private, highway=service/access=private
+Auto-bridging size 55 component at (1.33558, 103.72964) with gap 11.19m (owner-approved island residual bridge <= 50m)
+Skipping bridge for size 55 component at (1.34412, 103.86427) classified PRIVATE_ESTATE: Owner-confirmed private residential road
+Skipping bridge for size 55 component at (1.41144, 103.80783) classified PRIVATE_ESTATE: service-road-only/internal component; area=YISHUN; highway tags: service=54
+Skipping bridge for size 55 component at (1.40441, 103.78075) classified ISOLATED_NON_TRANSIT: nearest_bus_stop=569.5m (>250m), nearest_mrt_lrt_exit=2130.8m (>1200m)
+Skipping bridge for size 54 component at (1.33070, 103.67269) classified PRIVATE_ESTATE: service-road-only/internal component; area=WESTERN WATER CATCHMENT; highway tags: service=54; service tags: parking_aisle=21
+Auto-bridging size 54 component at (1.38928, 103.75416) with gap 26.04m (owner-approved island residual bridge <= 50m)
+Auto-bridging size 52 component at (1.35424, 103.75497) with gap 6.48m (owner-approved island residual bridge <= 50m)
+Auto-bridging size 52 component at (1.30780, 103.93837) with gap 5.16m (owner-approved island residual bridge <= 50m)
+-----------------------------
+
+
+============================================================
+3 GATE: OSM-only Graph Structure
+============================================================
+Nodes: 649545, Edges: 890802
+Top 3 component node share: 95.14%
+Top 5 component sizes: [614532, 1946, 1470, 1402, 1295]
+
+Residual components > 50 nodes:
+  Size 1946 at (1.41225, 103.95853) | Gap: 1214.53m | PRIVATE_ESTATE | enclosed by: highway=path/access=no, highway=footway/access=no
+  Size 1470 at (1.36011, 103.98967) | Gap: 814.83m | PRIVATE_ESTATE | enclosed by: highway=service/access=no, highway=service/access=no
+  Size 1402 at (1.34656, 103.98481) | Gap: 382.71m | PRIVATE_ESTATE | enclosed by: highway=secondary/access=no, highway=secondary/access=no
+  Size 1295 at (1.40294, 103.67921) | Gap: 28.55m | PRIVATE_ESTATE | enclosed by: highway=service/access=no, highway=service/access=no
+  Size 1117 at (1.23124, 103.76434) | Gap: 4697.84m | PRIVATE_ESTATE | service-road-only/internal component; area=WESTERN ISLANDS; highway tags: service=1230, footway=1
+  Size 790 at (1.22485, 103.85171) | Gap: 1261.79m | ISOLATED_NON_TRANSIT | nearest_bus_stop=3655.8m (>250m), nearest_mrt_lrt_exit=4270.9m (>1200m)
+  Size 741 at (1.40339, 103.79116) | Gap: 1.65m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 564 at (1.24833, 103.67558) | Gap: 1999.87m | PRIVATE_ESTATE | enclosed by: highway=tertiary/access=private, highway=tertiary/access=private
+  Size 531 at (1.41385, 103.84603) | Gap: 27.08m | PRIVATE_ESTATE | enclosed by: highway=path/access=private, highway=service/access=private
+  Size 410 at (1.42706, 103.73265) | Gap: 15.51m | ISOLATED_NON_TRANSIT | nearest_bus_stop=847.6m (>250m), nearest_mrt_lrt_exit=2832.7m (>1200m)
+  Size 385 at (1.41105, 103.92081) | Gap: 110.65m | PRIVATE_ESTATE | enclosed by: highway=track/access=no, highway=footway/access=no
+  Size 376 at (1.20405, 103.77216) | Gap: 6050.57m | PRIVATE_ESTATE | service-road-only/internal component; area=WESTERN ISLANDS; highway tags: service=388, footway=16, steps=1
+  Size 317 at (1.33483, 103.67230) | Gap: 15.69m | PRIVATE_ESTATE | enclosed by: highway=track/access=no, highway=service/access=no
+  Size 317 at (1.26622, 103.81504) | Gap: 5.64m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 302 at (1.31786, 103.96878) | Gap: 19.93m | ISOLATED_NON_TRANSIT | nearest_bus_stop=785.9m (>250m), nearest_mrt_lrt_exit=1709.4m (>1200m)
+  Size 302 at (1.40607, 103.78176) | Gap: 3.05m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 285 at (1.33816, 103.79585) | Gap: 10.56m | PRIVATE_ESTATE | enclosed by: highway=service/access=no, highway=service/access=no
+  Size 275 at (1.25439, 103.82310) | Gap: 12.84m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 189 at (1.38595, 103.84127) | Gap: 24.31m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 185 at (1.31453, 104.00378) | Gap: 23.17m | PRIVATE_ESTATE | enclosed by: highway=tertiary/access=private, highway=tertiary/access=private
+  Size 183 at (1.28984, 103.87252) | Gap: 164.07m | ISOLATED_NON_TRANSIT | park/track component in MARINA EAST; highway tags: path=184
+  Size 163 at (1.36489, 103.72321) | Gap: 149.67m | ISOLATED_NON_TRANSIT | park/track component in TENGAH; highway tags: track=75, footway=59, path=35
+  Size 148 at (1.21398, 103.83468) | Gap: 2830.86m | ISOLATED_NON_TRANSIT | nearest_bus_stop=4397.4m (>250m), nearest_mrt_lrt_exit=5690.3m (>1200m)
+  Size 142 at (1.40908, 103.81309) | Gap: 18.74m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 141 at (1.22350, 103.86039) | Gap: 2726.48m | ISOLATED_NON_TRANSIT | nearest_bus_stop=4593.8m (>250m), nearest_mrt_lrt_exit=5047.9m (>1200m)
+  Size 131 at (1.20625, 103.79530) | Gap: 5190.34m | PRIVATE_ESTATE | service-road-only/internal component; area=WESTERN ISLANDS; highway tags: service=146
+  Size 131 at (1.26712, 103.81230) | Gap: 2.80m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 130 at (1.32963, 103.81428) | Gap: 16.99m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=residential/access=private
+  Size 127 at (1.38190, 103.91183) | Gap: 24.70m | PRIVATE_ESTATE | access tags: permit=37; area=SENGKANG
+  Size 122 at (1.42509, 103.82108) | Gap: 101.95m | PRIVATE_ESTATE | enclosed by: highway=service/access=no, highway=service/access=private
+  Size 115 at (1.33567, 103.81491) | Gap: 54.97m | ISOLATED_NON_TRANSIT | Owner-confirmed forested area without transit relevance
+  Size 110 at (1.39546, 103.75114) | Gap: 10.35m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 106 at (1.43723, 103.81341) | Gap: 21.88m | PRIVATE_ESTATE | enclosed by: highway=service/access=no, highway=track/access=no
+  Size 106 at (1.34829, 103.77202) | Gap: 4.17m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 106 at (1.33645, 103.66574) | Gap: 583.41m | PRIVATE_ESTATE | enclosed by: highway=unclassified/access=private, highway=service/access=private
+  Size 103 at (1.42047, 103.68871) | Gap: 42.28m | PRIVATE_ESTATE | enclosed by: highway=track/access=private, highway=service/access=no
+  Size 100 at (1.35429, 103.69592) | Gap: 12.41m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 97 at (1.29688, 103.88318) | Gap: 21.07m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 97 at (1.24268, 103.83668) | Gap: 214.58m | PRIVATE_ESTATE | enclosed by: highway=residential/access=private, highway=residential/access=private
+  Size 95 at (1.20946, 103.72421) | Gap: 9385.76m | ISOLATED_NON_TRANSIT | nearest_bus_stop=9688.6m (>250m), nearest_mrt_lrt_exit=9900.1m (>1200m)
+  Size 94 at (1.38725, 103.77635) | Gap: 73.22m | ISOLATED_NON_TRANSIT | park/track component in CENTRAL WATER CATCHMENT; highway tags: path=93
+  Size 94 at (1.38824, 103.85253) | Gap: 49.61m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 93 at (1.41301, 103.87714) | Gap: 61.00m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 88 at (1.36533, 103.87677) | Gap: 7.69m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 86 at (1.43348, 103.70327) | Gap: 23.00m | PRIVATE_ESTATE | enclosed by: highway=track/access=private, highway=track/access=private
+  Size 85 at (1.42418, 103.71776) | Gap: 28.33m | PRIVATE_ESTATE | enclosed by: highway=residential/access=no, highway=residential/access=no
+  Size 84 at (1.37367, 103.76055) | Gap: 109.12m | PRIVATE_ESTATE | enclosed by: highway=service/access=no, highway=service/access=no
+  Size 83 at (1.34320, 103.72253) | Gap: 19.29m | ISOLATED_NON_TRANSIT | named park/attraction path component in JURONG EAST; names: Jurong Lake Floating Broadwalk=58
+  Size 80 at (1.25669, 103.83407) | Gap: 223.49m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 80 at (1.27252, 103.73804) | Gap: 2653.43m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 78 at (1.29381, 103.87713) | Gap: 231.58m | ISOLATED_NON_TRANSIT | standalone component with no bus stop inside D3 range; nearest_bus_stop=286.0m, gap_to_main=231.6m, area=MARINE PARADE
+  Size 76 at (1.30968, 103.81112) | Gap: 37.01m | ISOLATED_NON_TRANSIT | named park/attraction path component in TANGLIN; names: Circle road=27
+  Size 75 at (1.38437, 103.98335) | Gap: 68.41m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 74 at (1.39561, 103.77648) | Gap: 122.50m | PRIVATE_ESTATE | enclosed by: highway=path/access=no, highway=path/access=no
+  Size 74 at (1.40527, 103.79414) | Gap: 298.64m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 74 at (1.40591, 103.78047) | Gap: 43.49m | ISOLATED_NON_TRANSIT | nearest_bus_stop=364.4m (>250m), nearest_mrt_lrt_exit=2307.4m (>1200m)
+  Size 74 at (1.42434, 103.80427) | Gap: 38.08m | PRIVATE_ESTATE | service-road-only/internal component; area=MANDAI; highway tags: service=79; service tags: parking_aisle=1
+  Size 73 at (1.42009, 103.76314) | Gap: 22.30m | PRIVATE_ESTATE | enclosed by: highway=unclassified/access=private, highway=unclassified/access=private
+  Size 73 at (1.31281, 103.95490) | Gap: 16.99m | ISOLATED_NON_TRANSIT | nearest_bus_stop=493.2m (>250m), nearest_mrt_lrt_exit=1326.1m (>1200m)
+  Size 71 at (1.27668, 103.73458) | Gap: 2387.10m | PRIVATE_ESTATE | service-road-only/internal component; area=WESTERN ISLANDS; highway tags: service=78
+  Size 71 at (1.40125, 103.95297) | Gap: 1848.59m | ISOLATED_NON_TRANSIT | nearest_bus_stop=2054.0m (>250m), nearest_mrt_lrt_exit=3029.0m (>1200m)
+  Size 70 at (1.30642, 103.71171) | Gap: 11.88m | PRIVATE_ESTATE | enclosed by: highway=primary/access=private, highway=primary/access=private
+  Size 69 at (1.40712, 103.79151) | Gap: 3.31m | ISOLATED_NON_TRANSIT | nearest_bus_stop=316.1m (>250m), nearest_mrt_lrt_exit=2048.4m (>1200m)
+  Size 68 at (1.42309, 103.71504) | Gap: 214.23m | PRIVATE_ESTATE | service-road-only/internal component; area=LIM CHU KANG; highway tags: service=74
+  Size 63 at (1.40542, 103.81340) | Gap: 51.68m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 62 at (1.31768, 104.01105) | Gap: 191.40m | PRIVATE_ESTATE | service-road-only/internal component; area=CHANGI; highway tags: service=63
+  Size 61 at (1.35863, 103.81913) | Gap: 10.06m | ISOLATED_NON_TRANSIT | nearest_bus_stop=948.6m (>250m), nearest_mrt_lrt_exit=1395.5m (>1200m)
+  Size 58 at (1.38258, 103.98430) | Gap: 330.16m | ISOLATED_NON_TRANSIT | nearest_bus_stop=438.1m (>250m), nearest_mrt_lrt_exit=2623.4m (>1200m)
+  Size 57 at (1.39977, 103.69641) | Gap: 48.67m | PRIVATE_ESTATE | enclosed by: highway=service/access=no, highway=service/access=no
+  Size 57 at (1.33033, 103.76276) | Gap: 35.50m | PRIVATE_ESTATE | enclosed by: highway=residential/access=private, highway=residential/access=private
+  Size 56 at (1.25844, 103.83005) | Gap: 293.55m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 56 at (1.28259, 103.80348) | Gap: 30.32m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 56 at (1.42048, 103.90841) | Gap: 9.83m | PRIVATE_ESTATE | enclosed by: highway=service/access=private, highway=service/access=private
+  Size 55 at (1.34287, 103.86311) | Gap: 21.27m | PRIVATE_ESTATE | Owner-confirmed private residential road
+  Size 55 at (1.40822, 103.80944) | Gap: 91.33m | PRIVATE_ESTATE | service-road-only/internal component; area=YISHUN; highway tags: service=54
+  Size 55 at (1.40384, 103.78079) | Gap: 21.27m | ISOLATED_NON_TRANSIT | nearest_bus_stop=569.5m (>250m), nearest_mrt_lrt_exit=2130.8m (>1200m)
+  Size 54 at (1.32991, 103.67027) | Gap: 32.25m | PRIVATE_ESTATE | service-road-only/internal component; area=WESTERN WATER CATCHMENT; highway tags: service=54; service tags: parking_aisle=21
+
+REAL_DISCONNECTION components: 0
+GATE 3 PASS: Zero REAL_DISCONNECTION components.
+
+Mean edge length: 17.97m
+Querying edge/LTA covered-linkway buffer intersections...
+Computing LTA covered-linkway coverage ratios for 23398 candidate edges...
+Querying edge/LTA overhead bridge/underpass buffer intersections...
+Computing LTA overhead bridge/underpass coverage ratios for 10275 candidate edges...
+LTA polygon covered attribution: covered_linkway_edges=13839, bridge_underpass_edges=6858, union_length=276700.2m
+Classifying 7947 LTA linkway polygons by nearest represented shelter...
+  LTA classification progress: 1000/7947
+  LTA classification progress: 2000/7947
+  LTA classification progress: 3000/7947
+  LTA classification progress: 4000/7947
+  LTA classification progress: 5000/7947
+  LTA classification progress: 6000/7947
+  LTA classification progress: 7000/7947
+Synthesizing/snapping 3799 eligible linkway polygons...
+  Synthesis progress: 250/3799
+  Synthesis progress: 500/3799
+  Synthesis progress: 750/3799
+  Synthesis progress: 1000/3799
+  Synthesis progress: 1250/3799
+  Synthesis progress: 1500/3799
+  Synthesis progress: 1750/3799
+  Synthesis progress: 2000/3799
+  Synthesis progress: 2250/3799
+  Synthesis progress: 2500/3799
+  Synthesis progress: 2750/3799
+  Synthesis progress: 3000/3799
+  Synthesis progress: 3250/3799
+  Synthesis progress: 3500/3799
+  Synthesis progress: 3750/3799
+Split host edges for synthesized shelter snaps: host_edges=1722, added_segments_delta=3539
+NParks shade proxy attribution: sources_loaded=5, proxy_polygons=16619, shaded_edges=64541, weighted_length=843339.2m
+
+============================================================
+4 GATE: Classification Counts
+============================================================
+[ANG MO KIO]
+  ALIGNED: 83
+  OFFSET: 7
+  UNREPRESENTED-surface: 121
+  UNDERGROUND_OR_INDOOR: 1
+  NEEDS_MANUAL: 85
+  Explanation: 122 UNREPRESENTED of which 1 are UNDERGROUND_OR_INDOOR.
+[BEDOK]
+  ALIGNED: 227
+  OFFSET: 11
+  UNREPRESENTED-surface: 56
+  UNDERGROUND_OR_INDOOR: 4
+  NEEDS_MANUAL: 59
+  Explanation: 60 UNREPRESENTED of which 4 are UNDERGROUND_OR_INDOOR.
+[BISHAN]
+  ALIGNED: 81
+  OFFSET: 3
+  UNREPRESENTED-surface: 61
+  UNDERGROUND_OR_INDOOR: 1
+  NEEDS_MANUAL: 28
+  Explanation: 62 UNREPRESENTED of which 1 are UNDERGROUND_OR_INDOOR.
+[BOON LAY]
+  ALIGNED: 10
+  OFFSET: 0
+  UNREPRESENTED-surface: 4
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 4 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[BUKIT BATOK]
+  ALIGNED: 226
+  OFFSET: 22
+  UNREPRESENTED-surface: 41
+  UNDERGROUND_OR_INDOOR: 1
+  NEEDS_MANUAL: 49
+  Explanation: 42 UNREPRESENTED of which 1 are UNDERGROUND_OR_INDOOR.
+[BUKIT MERAH]
+  ALIGNED: 252
+  OFFSET: 27
+  UNREPRESENTED-surface: 46
+  UNDERGROUND_OR_INDOOR: 3
+  NEEDS_MANUAL: 39
+  Explanation: 49 UNREPRESENTED of which 3 are UNDERGROUND_OR_INDOOR.
+[BUKIT PANJANG]
+  ALIGNED: 178
+  OFFSET: 20
+  UNREPRESENTED-surface: 83
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 74
+  Explanation: 83 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[BUKIT TIMAH]
+  ALIGNED: 132
+  OFFSET: 15
+  UNREPRESENTED-surface: 103
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 23
+  Explanation: 103 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[CENTRAL WATER CATCHMENT]
+  ALIGNED: 2
+  OFFSET: 1
+  UNREPRESENTED-surface: 8
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 2
+  Explanation: 8 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[CHANGI]
+  ALIGNED: 11
+  OFFSET: 0
+  UNREPRESENTED-surface: 0
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 0 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[CHANGI BAY]
+  ALIGNED: 0
+  OFFSET: 0
+  UNREPRESENTED-surface: 0
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 0 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[CHOA CHU KANG]
+  ALIGNED: 229
+  OFFSET: 17
+  UNREPRESENTED-surface: 52
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 42
+  Explanation: 52 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[CLEMENTI]
+  ALIGNED: 141
+  OFFSET: 4
+  UNREPRESENTED-surface: 22
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 10
+  Explanation: 22 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[DOWNTOWN CORE]
+  ALIGNED: 41
+  OFFSET: 13
+  UNREPRESENTED-surface: 29
+  UNDERGROUND_OR_INDOOR: 1
+  NEEDS_MANUAL: 18
+  Explanation: 30 UNREPRESENTED of which 1 are UNDERGROUND_OR_INDOOR.
+[GEYLANG]
+  ALIGNED: 147
+  OFFSET: 23
+  UNREPRESENTED-surface: 126
+  UNDERGROUND_OR_INDOOR: 12
+  NEEDS_MANUAL: 97
+  Explanation: 138 UNREPRESENTED of which 12 are UNDERGROUND_OR_INDOOR.
+[HOUGANG]
+  ALIGNED: 135
+  OFFSET: 15
+  UNREPRESENTED-surface: 104
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 38
+  Explanation: 104 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[JURONG EAST]
+  ALIGNED: 140
+  OFFSET: 2
+  UNREPRESENTED-surface: 22
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 21
+  Explanation: 22 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[JURONG WEST]
+  ALIGNED: 206
+  OFFSET: 23
+  UNREPRESENTED-surface: 35
+  UNDERGROUND_OR_INDOOR: 1
+  NEEDS_MANUAL: 37
+  Explanation: 36 UNREPRESENTED of which 1 are UNDERGROUND_OR_INDOOR.
+[KALLANG]
+  ALIGNED: 109
+  OFFSET: 14
+  UNREPRESENTED-surface: 147
+  UNDERGROUND_OR_INDOOR: 2
+  NEEDS_MANUAL: 115
+  Explanation: 149 UNREPRESENTED of which 2 are UNDERGROUND_OR_INDOOR.
+[LIM CHU KANG]
+  ALIGNED: 0
+  OFFSET: 0
+  UNREPRESENTED-surface: 0
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 0 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[MANDAI]
+  ALIGNED: 0
+  OFFSET: 0
+  UNREPRESENTED-surface: 5
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 1
+  Explanation: 5 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[MARINA EAST]
+  ALIGNED: 0
+  OFFSET: 0
+  UNREPRESENTED-surface: 0
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 0 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[MARINA SOUTH]
+  ALIGNED: 0
+  OFFSET: 0
+  UNREPRESENTED-surface: 1
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 1 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[MARINE PARADE]
+  ALIGNED: 17
+  OFFSET: 1
+  UNREPRESENTED-surface: 39
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 14
+  Explanation: 39 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[MUSEUM]
+  ALIGNED: 22
+  OFFSET: 2
+  UNREPRESENTED-surface: 14
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 1
+  Explanation: 14 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[NEWTON]
+  ALIGNED: 7
+  OFFSET: 1
+  UNREPRESENTED-surface: 4
+  UNDERGROUND_OR_INDOOR: 2
+  NEEDS_MANUAL: 10
+  Explanation: 6 UNREPRESENTED of which 2 are UNDERGROUND_OR_INDOOR.
+[NORTH-EASTERN ISLANDS]
+  ALIGNED: 0
+  OFFSET: 0
+  UNREPRESENTED-surface: 0
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 0 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[NOVENA]
+  ALIGNED: 82
+  OFFSET: 6
+  UNREPRESENTED-surface: 42
+  UNDERGROUND_OR_INDOOR: 1
+  NEEDS_MANUAL: 45
+  Explanation: 43 UNREPRESENTED of which 1 are UNDERGROUND_OR_INDOOR.
+[ORCHARD]
+  ALIGNED: 23
+  OFFSET: 1
+  UNREPRESENTED-surface: 10
+  UNDERGROUND_OR_INDOOR: 1
+  NEEDS_MANUAL: 10
+  Explanation: 11 UNREPRESENTED of which 1 are UNDERGROUND_OR_INDOOR.
+[OUTRAM]
+  ALIGNED: 14
+  OFFSET: 5
+  UNREPRESENTED-surface: 14
+  UNDERGROUND_OR_INDOOR: 6
+  NEEDS_MANUAL: 7
+  Explanation: 20 UNREPRESENTED of which 6 are UNDERGROUND_OR_INDOOR.
+[PASIR RIS]
+  ALIGNED: 93
+  OFFSET: 4
+  UNREPRESENTED-surface: 30
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 25
+  Explanation: 30 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[PAYA LEBAR]
+  ALIGNED: 0
+  OFFSET: 0
+  UNREPRESENTED-surface: 3
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 2
+  Explanation: 3 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[PIONEER]
+  ALIGNED: 38
+  OFFSET: 0
+  UNREPRESENTED-surface: 0
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 1
+  Explanation: 0 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[PUNGGOL]
+  ALIGNED: 83
+  OFFSET: 6
+  UNREPRESENTED-surface: 56
+  UNDERGROUND_OR_INDOOR: 1
+  NEEDS_MANUAL: 16
+  Explanation: 57 UNREPRESENTED of which 1 are UNDERGROUND_OR_INDOOR.
+[QUEENSTOWN]
+  ALIGNED: 206
+  OFFSET: 25
+  UNREPRESENTED-surface: 123
+  UNDERGROUND_OR_INDOOR: 3
+  NEEDS_MANUAL: 42
+  Explanation: 126 UNREPRESENTED of which 3 are UNDERGROUND_OR_INDOOR.
+[RIVER VALLEY]
+  ALIGNED: 1
+  OFFSET: 0
+  UNREPRESENTED-surface: 11
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 5
+  Explanation: 11 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[ROCHOR]
+  ALIGNED: 40
+  OFFSET: 6
+  UNREPRESENTED-surface: 43
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 40
+  Explanation: 43 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[SELETAR]
+  ALIGNED: 9
+  OFFSET: 0
+  UNREPRESENTED-surface: 2
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 2 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[SEMBAWANG]
+  ALIGNED: 65
+  OFFSET: 5
+  UNREPRESENTED-surface: 25
+  UNDERGROUND_OR_INDOOR: 5
+  NEEDS_MANUAL: 20
+  Explanation: 30 UNREPRESENTED of which 5 are UNDERGROUND_OR_INDOOR.
+[SENGKANG]
+  ALIGNED: 179
+  OFFSET: 30
+  UNREPRESENTED-surface: 164
+  UNDERGROUND_OR_INDOOR: 1
+  NEEDS_MANUAL: 67
+  Explanation: 165 UNREPRESENTED of which 1 are UNDERGROUND_OR_INDOOR.
+[SERANGOON]
+  ALIGNED: 105
+  OFFSET: 9
+  UNREPRESENTED-surface: 46
+  UNDERGROUND_OR_INDOOR: 2
+  NEEDS_MANUAL: 24
+  Explanation: 48 UNREPRESENTED of which 2 are UNDERGROUND_OR_INDOOR.
+[SIMPANG]
+  ALIGNED: 0
+  OFFSET: 0
+  UNREPRESENTED-surface: 0
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 0 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[SINGAPORE RIVER]
+  ALIGNED: 21
+  OFFSET: 2
+  UNREPRESENTED-surface: 12
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 1
+  Explanation: 12 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[SOUTHERN ISLANDS]
+  ALIGNED: 0
+  OFFSET: 0
+  UNREPRESENTED-surface: 0
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 0 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[STRAITS VIEW]
+  ALIGNED: 0
+  OFFSET: 0
+  UNREPRESENTED-surface: 1
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 1
+  Explanation: 1 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[SUNGEI KADUT]
+  ALIGNED: 16
+  OFFSET: 0
+  UNREPRESENTED-surface: 6
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 1
+  Explanation: 6 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[TAMPINES]
+  ALIGNED: 296
+  OFFSET: 16
+  UNREPRESENTED-surface: 74
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 49
+  Explanation: 74 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[TANGLIN]
+  ALIGNED: 45
+  OFFSET: 5
+  UNREPRESENTED-surface: 25
+  UNDERGROUND_OR_INDOOR: 1
+  NEEDS_MANUAL: 8
+  Explanation: 26 UNREPRESENTED of which 1 are UNDERGROUND_OR_INDOOR.
+[TENGAH]
+  ALIGNED: 2
+  OFFSET: 0
+  UNREPRESENTED-surface: 0
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 0 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[TOA PAYOH]
+  ALIGNED: 169
+  OFFSET: 6
+  UNREPRESENTED-surface: 99
+  UNDERGROUND_OR_INDOOR: 3
+  NEEDS_MANUAL: 52
+  Explanation: 102 UNREPRESENTED of which 3 are UNDERGROUND_OR_INDOOR.
+[TUAS]
+  ALIGNED: 7
+  OFFSET: 0
+  UNREPRESENTED-surface: 1
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 1 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[WESTERN ISLANDS]
+  ALIGNED: 0
+  OFFSET: 0
+  UNREPRESENTED-surface: 0
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 0
+  Explanation: 0 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[WESTERN WATER CATCHMENT]
+  ALIGNED: 5
+  OFFSET: 0
+  UNREPRESENTED-surface: 2
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 2
+  Explanation: 2 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[WOODLANDS]
+  ALIGNED: 96
+  OFFSET: 7
+  UNREPRESENTED-surface: 165
+  UNDERGROUND_OR_INDOOR: 0
+  NEEDS_MANUAL: 80
+  Explanation: 165 UNREPRESENTED of which 0 are UNDERGROUND_OR_INDOOR.
+[YISHUN]
+  ALIGNED: 102
+  OFFSET: 5
+  UNREPRESENTED-surface: 53
+  UNDERGROUND_OR_INDOOR: 3
+  NEEDS_MANUAL: 49
+  Explanation: 56 UNREPRESENTED of which 3 are UNDERGROUND_OR_INDOOR.
+
+============================================================
+5 GATE: Synthesis metrics
+============================================================
+Total synthesized-surface length: 1605.77m (0.5% of total)
+Unsnapped / NEEDS_MANUAL counts: 1310
+Top 3 component node share: 95.16%
+Top 5 component sizes: [618084, 1946, 1470, 1402, 1295]
+[STAGE 1 EXIT 0] 2026-09-18 06:52:17
+[STAGE 2 START full-batch score-batch -> C:\sgSHIOK2026\processed\score_batches\full_rescore_20260917_232544] 2026-09-18 06:52:18
+[STAGE 2 EXIT -1] 2026-09-21 21:30:14
+[SCORE OUTPUT DIR] C:\sgSHIOK2026\processed\score_batches\full_rescore_20260917_232544
+[DONE] Export to web/public/data is a MANUAL next step after reviewing this output.
+[STAGE 2 RESUME START] 2026-09-21 22:23:58 -- previous run exited -1 at 2026-09-21 21:30:14, cause unconfirmed (ruled out reboot/sleep/disk-full). Relaunching same command, resume-by-default (no --no-resume passed), 63 existing chunks intact.
+[STAGE 2 PAUSED BY OWNER] 2026-09-22 20:55:32 -- owner requested pause. Process tree (powershell 103256 -> venv python 101832 -> worker python 104232) stopped cleanly via Stop-Process. 77 chunks intact on disk (through record 410105), no partial/corrupt chunk file. Resumable via tmp\full-rescore-resume-20260921.ps1 (or a fresh copy of it) whenever owner says go -- resume-by-default picks up from chunk 78.
+[STAGE 2 RESUME START] 2026-09-23 08:18:20 -- previous run exited -1 at 2026-09-21 21:30:14, cause unconfirmed (ruled out reboot/sleep/disk-full). Relaunching same command, resume-by-default (no --no-resume passed), 63 existing chunks intact.
+[PRIORITY CHANGE] 2026-09-23 19:29:10 -- owner requested BelowNormal (resource-conscious) at resume, then requested bump to Normal after confirming it was being starved to 0.3% CPU by 5 concurrent opencode agent processes on this machine. Set both PIDs (parent + worker) to Normal via Get-Process.PriorityClass. Verified: CPU utilization jumped from 0.3% to 73.9% over a clean 20-second measurement post-change.
+[STAGE 2 RESUME START] 2026-09-27 23:50:34 -- previous run exited -1 at 2026-09-21 21:30:14, cause unconfirmed (ruled out reboot/sleep/disk-full). Relaunching same command, resume-by-default (no --no-resume passed), 63 existing chunks intact.
+[STAGE 2 CRASHED - REBOOT] 2026-09-27 23:11:09 -- machine rebooted mid-run (Windows Update/OS-upgrade restart, confirmed via System event log: TrustedInstaller.exe 'Operating System: Upgrade (Planned)' at 23:10:11, kernel shutdown 23:10:23, boot complete 23:11:09). Last chunk safely written pre-reboot: chunk_00137 at 22:58:52 (137 total, no corruption, no in-progress partial file left behind). Only the then-in-progress chunk 138 was lost -- exactly the expected worst-case per the resume-safety design. RESUMED 2026-09-27 23:50:35 via tmp\full-rescore-resume-20260921.ps1 (fresh PIDs: parent8676, worker23260), Normal priority by default (OS default, no throttling applied this time). Confirmed via Get-Process/CIM: chunk count stayed at137 immediately post-resume (no re-work), worker actively computing (7 CPU-sec in15 wall-sec).
+[STAGE 2 STOPPED FOR PARALLEL RESTART] 2026-09-30 09:02:35 -- owner approved 3-worker parallel run ('do it do it fast'). Single worker (8676/23260) stopped; relaunching as 3 shards via tmp\full-rescore-shard.ps1 (--shard-index k --shard-count 3, commit 0671b17). Per-shard logs: rescore-shard{0,1,2}.log. Final unsharded resume pass will write batch_manifest.json.
+[POST-RESCORE READY_FOR_REVIEW] 2026-10-01 23:43:19 -- full batch + manifest + 12-record Phase 4 + delta reports done. Nothing exported or published; owner review next. Details: C:\sgSHIOK2026\qa\revamp-r1\post-rescore-20261001\summary.json

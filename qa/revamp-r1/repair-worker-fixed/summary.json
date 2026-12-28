@@ -1,0 +1,456 @@
+{
+  "phase": "worker-fixed",
+  "url": "http://localhost:4317/",
+  "captures": [
+    {
+      "name": "empty-desktop",
+      "time": 9756.899999976158,
+      "width": 1440,
+      "height": 950,
+      "counts": {
+        "shiokest-route-line": 0,
+        "shortest-route-line": 0
+      },
+      "url": "http://localhost:4317/",
+      "camera": null,
+      "identity": {
+        "x": 16,
+        "y": 14,
+        "width": 89.828125,
+        "height": 32,
+        "bottom": 46,
+        "right": 105.828125
+      },
+      "search": {
+        "x": 499,
+        "y": 14,
+        "width": 360,
+        "height": 42,
+        "bottom": 56,
+        "right": 859
+      },
+      "panel": null,
+      "overflow": false,
+      "text": "SHIOK.\nSearch\nAbout the data\n\nMap waiting"
+    },
+    {
+      "name": "loaded-1440x950",
+      "time": 73271.5,
+      "width": 1440,
+      "height": 950,
+      "counts": {
+        "shiokest-route-line": 4,
+        "shortest-route-line": 0
+      },
+      "debug": {
+        "routeKey": "1:shiokest:primary",
+        "padding": {
+          "top": 68,
+          "right": 12,
+          "bottom": 40,
+          "left": 324
+        },
+        "mode": "shiokest",
+        "routeCount": 1,
+        "sourceFeatureCounts": {
+          "shortest": 0,
+          "shiokest": 4,
+          "exposure": 3,
+          "transit": 1,
+          "activeGap": 0,
+          "lamp": 0
+        },
+        "lampStatus": "off",
+        "summary": "Shelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 exposed gaps, and 7 MRT or LRT stations, 34 exits, and 27 bus stops."
+      },
+      "url": "http://localhost:4317/?postal=018956",
+      "camera": {
+        "center": {
+          "lng": 103.85892577084383,
+          "lat": 1.2829990726594929
+        },
+        "zoom": 16.6,
+        "padding": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "moving": false,
+        "loaded": true,
+        "sourceCount": 8,
+        "sample": [
+          {
+            "properties": {
+              "kind": "sheltered",
+              "is_covered": 0,
+              "len_m": 16.3,
+              "segment_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR",
+              "confidence": "inferred_endpoint_snap",
+              "source_summary": "exposed:1",
+              "route_id": "primary",
+              "route_label": "Postal 018956",
+              "color": "#008f86",
+              "render_key": "1:shiokest:primary"
+            },
+            "projected": [
+              {
+                "x": 876.0140921234666,
+                "y": 525.7590425136633
+              },
+              {
+                "x": 860.4779973133824,
+                "y": 511.6439319811369
+              }
+            ]
+          }
+        ]
+      },
+      "identity": {
+        "x": 16,
+        "y": 14,
+        "width": 89.828125,
+        "height": 32,
+        "bottom": 46,
+        "right": 105.828125
+      },
+      "search": {
+        "x": 499,
+        "y": 14,
+        "width": 360,
+        "height": 42,
+        "bottom": 56,
+        "right": 859
+      },
+      "panel": {
+        "x": 16,
+        "y": 92,
+        "width": 296,
+        "height": 264,
+        "bottom": 356,
+        "right": 312
+      },
+      "overflow": false,
+      "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\nShelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 exposed gaps, and 7 MRT or LRT stations, 34 exits, and 27 bus stops.\n\nSHIOK.\nSearch\n\nMap ready\n\nWalk details\nPostal 018956\n\nWalk to\nBayfront Stn Exit B/MBS\n\n81 m\nWalk distance\n55%\nCovered\n37 m\nUncovered\n20 m\nLongest gap"
+    },
+    {
+      "name": "loaded-390x844",
+      "time": 75571.20000004768,
+      "width": 390,
+      "height": 844,
+      "counts": {
+        "shiokest-route-line": 4,
+        "shortest-route-line": 0
+      },
+      "debug": {
+        "routeKey": "1:shiokest:primary",
+        "padding": {
+          "top": 106,
+          "right": 12,
+          "bottom": 221,
+          "left": 12
+        },
+        "mode": "shiokest",
+        "routeCount": 1,
+        "sourceFeatureCounts": {
+          "shortest": 0,
+          "shiokest": 4,
+          "exposure": 3,
+          "transit": 1,
+          "activeGap": 0,
+          "lamp": 0
+        },
+        "lampStatus": "off",
+        "summary": "Shelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 exposed gaps, and 7 MRT or LRT stations, 34 exits, and 27 bus stops."
+      },
+      "url": "http://localhost:4317/?postal=018956",
+      "camera": {
+        "center": {
+          "lng": 103.86003,
+          "lat": 1.2824930944615005
+        },
+        "zoom": 16.6,
+        "padding": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "moving": false,
+        "loaded": false,
+        "sourceCount": 8,
+        "sample": [
+          {
+            "properties": {
+              "kind": "sheltered",
+              "is_covered": 0,
+              "len_m": 16.3,
+              "segment_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR",
+              "confidence": "inferred_endpoint_snap",
+              "source_summary": "exposed:1",
+              "route_id": "primary",
+              "route_label": "Postal 018956",
+              "color": "#008f86",
+              "render_key": "1:shiokest:primary"
+            },
+            "projected": [
+              {
+                "x": 195.0140921244689,
+                "y": 401.2590425108658
+              },
+              {
+                "x": 179.47799732033488,
+                "y": 387.1439319839598
+              }
+            ]
+          }
+        ]
+      },
+      "identity": {
+        "x": 10,
+        "y": 10,
+        "width": 77,
+        "height": 26.6875,
+        "bottom": 36.6875,
+        "right": 87
+      },
+      "search": {
+        "x": 10,
+        "y": 54,
+        "width": 297,
+        "height": 40,
+        "bottom": 94,
+        "right": 307
+      },
+      "panel": {
+        "x": 8,
+        "y": 635,
+        "width": 374,
+        "height": 171,
+        "bottom": 806,
+        "right": 382
+      },
+      "overflow": false,
+      "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\nShelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 exposed gaps, and 7 MRT or LRT stations, 34 exits, and 27 bus stops.\n\nSHIOK.\nSearch\n\nMap ready\n\nWalk details\nPostal 018956\n\nWalk to\nBayfront Stn Exit B/MBS\n\n81 m\nWalk distance\n55%\nCovered\n37 m\nUncovered\n20 m\nLongest gap"
+    },
+    {
+      "name": "loaded-390x667",
+      "time": 77350.30000007153,
+      "width": 390,
+      "height": 667,
+      "counts": {
+        "shiokest-route-line": 4,
+        "shortest-route-line": 0
+      },
+      "debug": {
+        "routeKey": "1:shiokest:primary",
+        "padding": {
+          "top": 106,
+          "right": 12,
+          "bottom": 221,
+          "left": 12
+        },
+        "mode": "shiokest",
+        "routeCount": 1,
+        "sourceFeatureCounts": {
+          "shortest": 0,
+          "shiokest": 4,
+          "exposure": 3,
+          "transit": 1,
+          "activeGap": 0,
+          "lamp": 0
+        },
+        "lampStatus": "off",
+        "summary": "Shelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 exposed gaps, and 7 MRT or LRT stations, 34 exits, and 27 bus stops."
+      },
+      "url": "http://localhost:4317/?postal=018956",
+      "camera": {
+        "center": {
+          "lng": 103.86003,
+          "lat": 1.2824930944615005
+        },
+        "zoom": 16.6,
+        "padding": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "moving": false,
+        "loaded": false,
+        "sourceCount": 8,
+        "sample": [
+          {
+            "properties": {
+              "kind": "sheltered",
+              "is_covered": 0,
+              "len_m": 16.3,
+              "segment_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR",
+              "confidence": "inferred_endpoint_snap",
+              "source_summary": "exposed:1",
+              "route_id": "primary",
+              "route_label": "Postal 018956",
+              "color": "#008f86",
+              "render_key": "1:shiokest:primary"
+            },
+            "projected": [
+              {
+                "x": 195.0140921284353,
+                "y": 312.7590425139603
+              },
+              {
+                "x": 179.4779973218347,
+                "y": 298.64393198603335
+              }
+            ]
+          }
+        ]
+      },
+      "identity": {
+        "x": 10,
+        "y": 10,
+        "width": 77,
+        "height": 26.6875,
+        "bottom": 36.6875,
+        "right": 87
+      },
+      "search": {
+        "x": 10,
+        "y": 54,
+        "width": 297,
+        "height": 40,
+        "bottom": 94,
+        "right": 307
+      },
+      "panel": {
+        "x": 8,
+        "y": 458,
+        "width": 374,
+        "height": 171,
+        "bottom": 629,
+        "right": 382
+      },
+      "overflow": false,
+      "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\nShelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 exposed gaps, and 7 MRT or LRT stations, 34 exits, and 27 bus stops.\n\nSHIOK.\nSearch\n\nMap ready\n\nWalk details\nPostal 018956\n\nWalk to\nBayfront Stn Exit B/MBS\n\n81 m\nWalk distance\n55%\nCovered\n37 m\nUncovered\n20 m\nLongest gap"
+    },
+    {
+      "name": "loaded-320x667",
+      "time": 79108.60000002384,
+      "width": 320,
+      "height": 667,
+      "counts": {
+        "shiokest-route-line": 4,
+        "shortest-route-line": 0
+      },
+      "debug": {
+        "routeKey": "1:shiokest:primary",
+        "padding": {
+          "top": 106,
+          "right": 12,
+          "bottom": 218,
+          "left": 12
+        },
+        "mode": "shiokest",
+        "routeCount": 1,
+        "sourceFeatureCounts": {
+          "shortest": 0,
+          "shiokest": 4,
+          "exposure": 3,
+          "transit": 1,
+          "activeGap": 0,
+          "lamp": 0
+        },
+        "lampStatus": "off",
+        "summary": "Shelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 exposed gaps, and 7 MRT or LRT stations, 34 exits, and 27 bus stops."
+      },
+      "url": "http://localhost:4317/?postal=018956",
+      "camera": {
+        "center": {
+          "lng": 103.86003,
+          "lat": 1.282503709389772
+        },
+        "zoom": 16.6,
+        "padding": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "moving": false,
+        "loaded": true,
+        "sourceCount": 8,
+        "sample": [
+          {
+            "properties": {
+              "kind": "sheltered",
+              "is_covered": 0,
+              "len_m": 16.3,
+              "segment_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR",
+              "confidence": "inferred_endpoint_snap",
+              "source_summary": "exposed:1",
+              "route_id": "primary",
+              "route_label": "Postal 018956",
+              "color": "#008f86",
+              "render_key": "1:shiokest:primary"
+            },
+            "projected": [
+              {
+                "x": 160.01409212080972,
+                "y": 314.2590425139603
+              },
+              {
+                "x": 144.47799731420912,
+                "y": 300.14393198603335
+              }
+            ]
+          }
+        ]
+      },
+      "identity": {
+        "x": 10,
+        "y": 10,
+        "width": 65.125,
+        "height": 22.5,
+        "bottom": 32.5,
+        "right": 75.125
+      },
+      "search": {
+        "x": 10,
+        "y": 54,
+        "width": 227,
+        "height": 40,
+        "bottom": 94,
+        "right": 237
+      },
+      "panel": {
+        "x": 8,
+        "y": 461,
+        "width": 304,
+        "height": 168,
+        "bottom": 629,
+        "right": 312
+      },
+      "overflow": false,
+      "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\nShelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 exposed gaps, and 7 MRT or LRT stations, 34 exits, and 27 bus stops.\n\nSHIOK.\nSearch\n\nMap ready\n\nWalk details\nPostal 018956\n\nWalk to\nBayfront Stn Exit B/MBS\n\n81 m\nWalk distance\n55%\nCovered\n37 m\nUncovered\n20 m\nLongest gap"
+    }
+  ],
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Timed out: window.__shiokRouteMap && !window.__shiokRouteMap.isMoving() && window.__shiokRouteMap.getLayer('shiokest-route-line') && window.__shiokRouteMap.queryRenderedFeatures({layers:['shiokest-route-line']}).length > 0"
+  ]
+}

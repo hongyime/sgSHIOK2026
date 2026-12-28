@@ -1,0 +1,502 @@
+[production-readiness] resolving active bundle and QA paths
+[production-readiness] validating static bundle artifacts
+[production-readiness] static artifacts: scanning JSON artifact files
+[production-readiness] static artifacts: scanned 4848 JSON artifact files
+[production-readiness] static artifacts: checking artifact file sizes
+[production-readiness] static artifacts: validating score index and shards
+[production-readiness] static artifacts: validating 304 score shards
+[production-readiness] static artifacts: validated 25/304 score shards
+[production-readiness] static artifacts: validated 50/304 score shards
+[production-readiness] static artifacts: validated 75/304 score shards
+[production-readiness] static artifacts: validated 100/304 score shards
+[production-readiness] static artifacts: validated 125/304 score shards
+[production-readiness] static artifacts: validated 150/304 score shards
+[production-readiness] static artifacts: validated 175/304 score shards
+[production-readiness] static artifacts: validated 200/304 score shards
+[production-readiness] static artifacts: validated 225/304 score shards
+[production-readiness] static artifacts: validated 250/304 score shards
+[production-readiness] static artifacts: validated 275/304 score shards
+[production-readiness] static artifacts: validated 300/304 score shards
+[production-readiness] static artifacts: validated 304/304 score shards
+[production-readiness] static artifacts: validated 124443 indexed score records
+[production-readiness] static artifacts: validating manifest references
+[production-readiness] static artifacts: validating geometry index and shards
+[production-readiness] static artifacts: validating 3453 geometry shards
+[production-readiness] static artifacts: validated 250/3453 geometry shards
+[production-readiness] static artifacts: validated 500/3453 geometry shards
+[production-readiness] static artifacts: validated 750/3453 geometry shards
+[production-readiness] static artifacts: validated 1000/3453 geometry shards
+[production-readiness] static artifacts: validated 1250/3453 geometry shards
+[production-readiness] static artifacts: validated 1500/3453 geometry shards
+[production-readiness] static artifacts: validated 1750/3453 geometry shards
+[production-readiness] static artifacts: validated 2000/3453 geometry shards
+[production-readiness] static artifacts: validated 2250/3453 geometry shards
+[production-readiness] static artifacts: validated 2500/3453 geometry shards
+[production-readiness] static artifacts: validated 2750/3453 geometry shards
+[production-readiness] static artifacts: validated 3000/3453 geometry shards
+[production-readiness] static artifacts: validated 3250/3453 geometry shards
+[production-readiness] static artifacts: validated 3453/3453 geometry shards
+[production-readiness] static artifacts: validated 114140 geometry records
+[production-readiness] static artifacts: validating transit POI artifact
+[production-readiness] auditing bundle state
+[production-readiness] validating island network QA
+[production-readiness] building dry-run batch plan
+[production-readiness] checking Vercel, environment, source freshness, and lamp overlay
+[production-readiness] checking bundle freshness and score provenance
+[production-readiness] checking OneMap validation status
+[production-readiness] summarizing feature policy
+[production-readiness] readiness report complete
+{
+  "errors": [],
+  "generated_at": "2026-08-25T04:18:26.812242+00:00",
+  "ok": true,
+  "release_gate_passed": false,
+  "release_gate_status": "blocked",
+  "release_gate_summary": {
+    "active_bundle": "generated_20260805_prefer_scored_routed",
+    "checks": {
+      "infrastructure_readiness": true,
+      "lamp_overlay_artifact": true,
+      "onemap_validation_same_bundle_fresh": false,
+      "onemap_validation_waived": false,
+      "scoring_fingerprints": true,
+      "state_counts_match_manifest": true,
+      "static_artifact_validation": true,
+      "vercel_root_directory": true
+    },
+    "lamp_overlay_artifact": {
+      "artifact_dir": "C:\\sgSHIOK2026\\web\\public\\data\\lamp_posts_v1",
+      "h3_resolution": 8,
+      "local_tile_bytes": 3026077,
+      "manifest_path": "C:\\sgSHIOK2026\\web\\public\\data\\lamp_posts_v1\\manifest.json",
+      "missing_tile_count": 0,
+      "missing_tiles_sample": [],
+      "ok": true,
+      "point_count": 126144,
+      "size_mismatch_count": 0,
+      "size_mismatches_sample": [],
+      "source_bytes": 41907845,
+      "source_sha256": "2b552c1429aaf93c544209df3da68838d708a78ec5ae86dcd2852c10b0589f29",
+      "state": "passed",
+      "tile_bytes": 3026077,
+      "tile_count": 700,
+      "tile_index_count": 700,
+      "warning": null
+    },
+    "manifest_path": "C:\\sgSHIOK2026\\web\\public\\data\\generated_20260805_prefer_scored_routed\\manifest.json",
+    "onemap_validation": {
+      "active_bundle": "generated_20260805_prefer_scored_routed",
+      "bundle": "generated_20260805_prefer_scored_routed",
+      "bundle_matches_active": true,
+      "cached_results": 95095,
+      "failing_subset_order": [
+        {
+          "count": 8283,
+          "median_abs_delta_m": 43.8,
+          "median_abs_pct_delta": 23.19,
+          "p95_abs_delta_m": 452.0,
+          "p95_abs_pct_delta": 80.206,
+          "subset": "endpoint_connector"
+        },
+        {
+          "count": 31330,
+          "median_abs_delta_m": 27.9,
+          "median_abs_pct_delta": 15.988,
+          "p95_abs_delta_m": 265.9,
+          "p95_abs_pct_delta": 76.321,
+          "subset": "graph_routed_bus_stop"
+        },
+        {
+          "count": 8030,
+          "median_abs_delta_m": 42.8,
+          "median_abs_pct_delta": 22.228,
+          "p95_abs_delta_m": 461.4,
+          "p95_abs_pct_delta": 74.611,
+          "subset": "endpoint_connector_plausible_onemap_distance"
+        },
+        {
+          "count": 30176,
+          "median_abs_delta_m": 26.8,
+          "median_abs_pct_delta": 15.242,
+          "p95_abs_delta_m": 276.9,
+          "p95_abs_pct_delta": 67.965,
+          "subset": "graph_routed_bus_stop_plausible_onemap_distance"
+        }
+      ],
+      "fresh_for_active_bundle": true,
+      "freshness": {
+        "bundle_generated_at": "2026-08-05T14:00:15.974693+00:00",
+        "fresh_after": "2026-08-05T14:00:56+00:00",
+        "manifest_mtime": "2026-08-05T14:00:56+00:00",
+        "manifest_path": "C:\\sgSHIOK2026\\web\\public\\data\\generated_20260805_prefer_scored_routed\\manifest.json"
+      },
+      "gate_passed": false,
+      "generated_at": "2026-08-10T18:14:29.330832+00:00",
+      "invalid_cache_results": 62,
+      "latest_any_report_path": "C:\\sgSHIOK2026\\qa\\releases\\20260811-full-onemap\\onemap_validation_cached_report_full_scored_prefer_scored_routed_20260811.json",
+      "median_abs_pct_delta": 11.884,
+      "missing_cache_results": 0,
+      "p95_abs_pct_delta": 69.861,
+      "report_path": "C:\\sgSHIOK2026\\qa\\releases\\20260811-full-onemap\\onemap_validation_cached_report_full_scored_prefer_scored_routed_20260811.json",
+      "same_bundle_fresh_gate_passed": false,
+      "sample_size": 95157,
+      "state": "failed",
+      "subset_summary": {
+        "all_valid_cached": {
+          "count": 95095,
+          "median_abs_delta_m": 42.2,
+          "median_abs_pct_delta": 11.884,
+          "over_25_pct_count": 25975,
+          "over_50_pct_count": 10055,
+          "p95_abs_delta_m": 372.4,
+          "p95_abs_pct_delta": 69.861,
+          "thresholds_passed": true
+        },
+        "endpoint_connector": {
+          "count": 8283,
+          "median_abs_delta_m": 43.8,
+          "median_abs_pct_delta": 23.19,
+          "over_25_pct_count": 3968,
+          "over_50_pct_count": 1741,
+          "p95_abs_delta_m": 452.0,
+          "p95_abs_pct_delta": 80.206,
+          "thresholds_passed": false
+        },
+        "endpoint_connector_plausible_onemap_distance": {
+          "count": 8030,
+          "median_abs_delta_m": 42.8,
+          "median_abs_pct_delta": 22.228,
+          "over_25_pct_count": 3728,
+          "over_50_pct_count": 1530,
+          "p95_abs_delta_m": 461.4,
+          "p95_abs_pct_delta": 74.611,
+          "thresholds_passed": false
+        },
+        "graph_routed_bus_stop": {
+          "count": 31330,
+          "median_abs_delta_m": 27.9,
+          "median_abs_pct_delta": 15.988,
+          "over_25_pct_count": 10612,
+          "over_50_pct_count": 4338,
+          "p95_abs_delta_m": 265.9,
+          "p95_abs_pct_delta": 76.321,
+          "thresholds_passed": false
+        },
+        "graph_routed_bus_stop_plausible_onemap_distance": {
+          "count": 30176,
+          "median_abs_delta_m": 26.8,
+          "median_abs_pct_delta": 15.242,
+          "over_25_pct_count": 9514,
+          "over_50_pct_count": 3466,
+          "p95_abs_delta_m": 276.9,
+          "p95_abs_pct_delta": 67.965,
+          "thresholds_passed": false
+        },
+        "graph_routed_mrt_lrt": {
+          "count": 55482,
+          "median_abs_delta_m": 56.1,
+          "median_abs_pct_delta": 8.834,
+          "over_25_pct_count": 11395,
+          "over_50_pct_count": 3976,
+          "p95_abs_delta_m": 394.6,
+          "p95_abs_pct_delta": 60.029,
+          "thresholds_passed": true
+        },
+        "graph_routed_mrt_lrt_plausible_onemap_distance": {
+          "count": 55276,
+          "median_abs_delta_m": 55.9,
+          "median_abs_pct_delta": 8.782,
+          "over_25_pct_count": 11195,
+          "over_50_pct_count": 3815,
+          "p95_abs_delta_m": 393.3,
+          "p95_abs_pct_delta": 58.571,
+          "thresholds_passed": true
+        },
+        "graph_routed_without_endpoint_connector": {
+          "count": 86812,
+          "median_abs_delta_m": 42.1,
+          "median_abs_pct_delta": 11.204,
+          "over_25_pct_count": 22007,
+          "over_50_pct_count": 8314,
+          "p95_abs_delta_m": 365.7,
+          "p95_abs_pct_delta": 67.764,
+          "thresholds_passed": true
+        },
+        "graph_routed_without_endpoint_connector_plausible_onemap_distance": {
+          "count": 85452,
+          "median_abs_delta_m": 41.5,
+          "median_abs_pct_delta": 10.929,
+          "over_25_pct_count": 20709,
+          "over_50_pct_count": 7281,
+          "p95_abs_delta_m": 366.4,
+          "p95_abs_pct_delta": 63.153,
+          "thresholds_passed": true
+        },
+        "non_tiny_onemap_walk_gt_20m": {
+          "count": 94851,
+          "median_abs_delta_m": 42.1,
+          "median_abs_pct_delta": 11.842,
+          "over_25_pct_count": 25732,
+          "over_50_pct_count": 9813,
+          "p95_abs_delta_m": 372.8,
+          "p95_abs_pct_delta": 68.644,
+          "thresholds_passed": true
+        },
+        "plausible_onemap_distance": {
+          "count": 93482,
+          "median_abs_delta_m": 41.6,
+          "median_abs_pct_delta": 11.558,
+          "over_25_pct_count": 24437,
+          "over_50_pct_count": 8811,
+          "p95_abs_delta_m": 373.9,
+          "p95_abs_pct_delta": 64.983,
+          "thresholds_passed": true
+        }
+      },
+      "summary": "latest cached 95,157-row OneMap walk validation failed: median abs delta 11.884% (max 12.0%), p95 abs delta 69.861% (max 100.0%), missing cache results 0, invalid cache results 62; failing criteria: complete cache coverage, subset thresholds; failing subsets: endpoint_connector, graph_routed_bus_stop, endpoint_connector_plausible_onemap_distance, graph_routed_bus_stop_plausible_onemap_distance",
+      "thresholds": {
+        "median_abs_pct_delta_max": 12.0,
+        "p95_abs_pct_delta_max": 100.0
+      }
+    },
+    "owner_approvals": {
+      "note": "",
+      "production_deploy": false
+    },
+    "required_owner_approvals": [
+      "production_deploy"
+    ],
+    "scoring_fingerprint_status": {
+      "blocking_provenance_signals": [],
+      "expected_score_source_hash_keys": [
+        "bus_routes",
+        "bus_services",
+        "bus_stops",
+        "covered_linkway",
+        "mrt_lrt_exits",
+        "nparks_heritage_road_green_buffers",
+        "nparks_heritage_trees",
+        "nparks_nature_ways",
+        "nparks_park_connector_loop",
+        "nparks_tracks",
+        "osm_extract",
+        "overhead_bridge_underpass",
+        "traffic_signals"
+      ],
+      "incomplete_network_provenance": false,
+      "incomplete_scoring_fingerprint_provenance": false,
+      "incomplete_scoring_input_provenance": false,
+      "legacy_missing_capabilities": [
+        "full 18-file scoring fingerprint set",
+        "record-level scoring fingerprint digests",
+        "record-level scoring input provenance",
+        "record-level network provenance"
+      ],
+      "manifest_path": "C:\\sgSHIOK2026\\web\\public\\data\\generated_20260805_prefer_scored_routed\\manifest.json",
+      "missing_expected_score_source_hashes": [],
+      "missing_scoring_fingerprints": [
+        "pipeline\\bus.py",
+        "pipeline\\bus_arrivals.py",
+        "pipeline\\connector_candidates.py",
+        "pipeline\\export.py",
+        "pipeline\\fetch.py",
+        "pipeline\\geocode.py",
+        "pipeline\\geocode_universe.py",
+        "pipeline\\network.py",
+        "pipeline\\osm_tags.py",
+        "pipeline\\postal_universe.py",
+        "pipeline\\score_batch.py",
+        "pipeline\\shade.py",
+        "run.py"
+      ],
+      "missing_subscore_status": [],
+      "mixed_network_digests": false,
+      "mixed_scoring_fingerprint_digests": false,
+      "mixed_scoring_input_digests": false,
+      "network_changed_during_run": false,
+      "non_score_reference_source_hashes": [
+        "leaf_area_index"
+      ],
+      "ok": true,
+      "scoring_fingerprint_changed_during_run": false,
+      "scoring_fingerprint_count": 5,
+      "scoring_input_changed_during_run": false,
+      "source_hash_count": 14,
+      "source_hash_keys": [
+        "bus_routes",
+        "bus_services",
+        "bus_stops",
+        "covered_linkway",
+        "leaf_area_index",
+        "mrt_lrt_exits",
+        "nparks_heritage_road_green_buffers",
+        "nparks_heritage_trees",
+        "nparks_nature_ways",
+        "nparks_park_connector_loop",
+        "nparks_tracks",
+        "osm_extract",
+        "overhead_bridge_underpass",
+        "traffic_signals"
+      ],
+      "state": "legacy",
+      "subscore_status_keys": [
+        "access",
+        "bus",
+        "crossing",
+        "heat",
+        "rain"
+      ],
+      "unexpected_source_hashes": [
+        "leaf_area_index"
+      ],
+      "warning": "active bundle uses legacy provenance schema; missing capability: full 18-file scoring fingerprint set, record-level scoring fingerprint digests, record-level scoring input provenance, record-level network provenance; score values may be used as a verified legacy artifact, but this bundle cannot provide full record-level provenance evidence; non-score reference source hashes present: leaf_area_index (NParks Leaf Area Index)",
+      "warning_provenance_signals": []
+    },
+    "source_freshness": {
+      "by_status": {
+        "current": [
+          "building_points",
+          "bus_routes",
+          "bus_services",
+          "bus_stops",
+          "covered_linkway",
+          "lamp_posts",
+          "leaf_area_index",
+          "mrt_lrt_exits",
+          "nparks_park_connector_loop",
+          "overhead_bridge_underpass",
+          "sla_dwelling_information",
+          "ura_no_dwelling_units"
+        ],
+        "stale": [
+          "nparks_heritage_road_green_buffers",
+          "nparks_heritage_trees",
+          "nparks_nature_ways",
+          "nparks_tracks",
+          "planning_area_boundary",
+          "traffic_signals"
+        ],
+        "unknown_age": [
+          "overture_addresses_sg_candidate"
+        ],
+        "unknown_policy": []
+      },
+      "checked_at": "2026-08-25T04:18:21.347404+00:00",
+      "config_path": "C:\\sgSHIOK2026\\pipeline\\config\\sources.yaml",
+      "counts": {
+        "current": 12,
+        "manual": 2,
+        "stale": 6,
+        "unknown_age": 1,
+        "unknown_policy": 0
+      },
+      "manifest_path": "C:\\sgSHIOK2026\\raw\\manifest.json",
+      "most_overdue_stale_source": {
+        "age_basis": "last_modified",
+        "age_days": 263.090571,
+        "days_past_stale": 143.090571,
+        "expected_cadence": "quarterly",
+        "name": "Planning Area Boundaries (MP2019 No Sea)",
+        "source_key": "planning_area_boundary",
+        "stale_after_days": 120
+      },
+      "nearest_current_source_to_stale": {
+        "age_basis": "last_modified",
+        "age_days": 116.850201,
+        "days_until_stale": 3.149799,
+        "expected_cadence": "quarterly",
+        "name": "NParks Leaf Area Index",
+        "source_key": "leaf_area_index",
+        "stale_after_days": 120,
+        "status": "current"
+      },
+      "ok": true,
+      "oldest_current_source": "Oldest current source: leaf_area_index (NParks Leaf Area Index, 116.9d of 120d threshold, 3.1d until stale)",
+      "scope": "manifest_only",
+      "stale_sources": [
+        {
+          "age_basis": "last_modified",
+          "age_days": 263.090571,
+          "days_past_stale": 143.090571,
+          "expected_cadence": "quarterly",
+          "name": "Planning Area Boundaries (MP2019 No Sea)",
+          "source_key": "planning_area_boundary",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 243.091266,
+          "days_past_stale": 123.091266,
+          "expected_cadence": "quarterly",
+          "name": "NParks Tracks",
+          "source_key": "nparks_tracks",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 205.091323,
+          "days_past_stale": 85.091323,
+          "expected_cadence": "quarterly",
+          "name": "NParks Heritage Road Green Buffers",
+          "source_key": "nparks_heritage_road_green_buffers",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 171.829402,
+          "days_past_stale": 51.829402,
+          "expected_cadence": "quarterly",
+          "name": "Traffic Signals",
+          "source_key": "traffic_signals",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 146.091393,
+          "days_past_stale": 26.091393,
+          "expected_cadence": "quarterly",
+          "name": "NParks Heritage Trees",
+          "source_key": "nparks_heritage_trees",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 131.091358,
+          "days_past_stale": 11.091358,
+          "expected_cadence": "quarterly",
+          "name": "NParks Nature Ways",
+          "source_key": "nparks_nature_ways",
+          "stale_after_days": 120
+        }
+      ],
+      "state": "reported",
+      "summary": "manifest-only source freshness checked at 2026-08-25T04:18:21.347404+00:00: current 12, stale 6, manual 2, unknown_policy 0, unknown_age 1",
+      "upstream_urls_probed": false,
+      "warning": "source freshness warning: stale sources: nparks_heritage_road_green_buffers (NParks Heritage Road Green Buffers), nparks_heritage_trees (NParks Heritage Trees), nparks_nature_ways (NParks Nature Ways), nparks_tracks (NParks Tracks), planning_area_boundary (Planning Area Boundaries (MP2019 No Sea)), traffic_signals (Traffic Signals); unknown_age sources: overture_addresses_sg_candidate (Overture Maps Addresses \u2014 Singapore candidate); Stale freshness action: report and plan a versioned refresh; do not mutate frozen v1 in place."
+    },
+    "state_counts": {
+      "NOT_YET_SCORED": 476,
+      "NO_TRANSIT_IN_RANGE": 9827,
+      "SCORED": 95157,
+      "SCORED_PARTIAL": 18983
+    },
+    "static_artifact_validation": {
+      "errors": [],
+      "ok": true,
+      "warnings": []
+    },
+    "unresolved_warnings": [
+      "Vercel project is not linked in this local checkout",
+      "source freshness warning: stale sources: nparks_heritage_road_green_buffers (NParks Heritage Road Green Buffers), nparks_heritage_trees (NParks Heritage Trees), nparks_nature_ways (NParks Nature Ways), nparks_tracks (NParks Tracks), planning_area_boundary (Planning Area Boundaries (MP2019 No Sea)), traffic_signals (Traffic Signals); unknown_age sources: overture_addresses_sg_candidate (Overture Maps Addresses \u2014 Singapore candidate); Stale freshness action: report and plan a versioned refresh; do not mutate frozen v1 in place.",
+      "active bundle uses legacy provenance schema; missing capability: full 18-file scoring fingerprint set, record-level scoring fingerprint digests, record-level scoring input provenance, record-level network provenance; score values may be used as a verified legacy artifact, but this bundle cannot provide full record-level provenance evidence; non-score reference source hashes present: leaf_area_index (NParks Leaf Area Index)",
+      "latest cached 95,157-row OneMap walk validation failed: median abs delta 11.884% (max 12.0%), p95 abs delta 69.861% (max 100.0%), missing cache results 0, invalid cache results 62; failing criteria: complete cache coverage, subset thresholds; failing subsets: endpoint_connector, graph_routed_bus_stop, endpoint_connector_plausible_onemap_distance, graph_routed_bus_stop_plausible_onemap_distance"
+    ],
+    "vercel_root_directory": null
+  },
+  "warnings": [
+    "Vercel project is not linked in this local checkout",
+    "source freshness warning: stale sources: nparks_heritage_road_green_buffers (NParks Heritage Road Green Buffers), nparks_heritage_trees (NParks Heritage Trees), nparks_nature_ways (NParks Nature Ways), nparks_tracks (NParks Tracks), planning_area_boundary (Planning Area Boundaries (MP2019 No Sea)), traffic_signals (Traffic Signals); unknown_age sources: overture_addresses_sg_candidate (Overture Maps Addresses \u2014 Singapore candidate); Stale freshness action: report and plan a versioned refresh; do not mutate frozen v1 in place.",
+    "active bundle uses legacy provenance schema; missing capability: full 18-file scoring fingerprint set, record-level scoring fingerprint digests, record-level scoring input provenance, record-level network provenance; score values may be used as a verified legacy artifact, but this bundle cannot provide full record-level provenance evidence; non-score reference source hashes present: leaf_area_index (NParks Leaf Area Index)",
+    "latest cached 95,157-row OneMap walk validation failed: median abs delta 11.884% (max 12.0%), p95 abs delta 69.861% (max 100.0%), missing cache results 0, invalid cache results 62; failing criteria: complete cache coverage, subset thresholds; failing subsets: endpoint_connector, graph_routed_bus_stop, endpoint_connector_plausible_onemap_distance, graph_routed_bus_stop_plausible_onemap_distance"
+  ]
+}

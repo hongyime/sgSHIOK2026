@@ -89,3 +89,4 @@ Machine-specific values in this document use privacy placeholders.
 - 2026-10-10 15:47:41 +08:00 [PRAWN-E14/codex/session-start] branch=main head=7c70852f dirty=970
 - 2026-10-10 16:46:21 +08:00 [PRAWN-E14/codex/session-start] branch=main head=eaa677ae dirty=0
 - 2026-10-10 17:13:48 +08:00 [PRAWN-E14/codex/session-start] branch=main head=eaa677ae dirty=0
+- 2026-12-28: added QA evidence that existed only on the 3410 repos drive; key-bearing captures, logs with private addresses and extracted build assets left out.

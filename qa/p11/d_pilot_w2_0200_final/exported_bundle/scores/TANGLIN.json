@@ -1,0 +1,1666 @@
+[
+  {
+    "best_node": {
+      "exit": "Exit B",
+      "name": "REDHILL MRT STATION Exit B",
+      "routed_m": 742.0,
+      "snap_distance_m": 6.8,
+      "station": "REDHILL MRT STATION",
+      "straight_line_m": 569.0,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 569.0,
+        "geometry_ref": "159187_mrt:21463",
+        "node_id": "mrt:21463",
+        "node_name": "REDHILL MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.429,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.022,
+          "sheltered_m": 742.0,
+          "shortest_m": 742.0
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 590.8,
+        "geometry_ref": "159187_mrt:21462",
+        "node_id": "mrt:21462",
+        "node_name": "REDHILL MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.46,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.021,
+          "sheltered_m": 774.5,
+          "shortest_m": 774.5
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.29267, 103.81875",
+        "len_m": 400.6,
+        "location": {
+          "lat": 1.292668,
+          "lon": 103.818747
+        }
+      },
+      {
+        "label": "exposed gap near 1.29016, 103.81746",
+        "len_m": 16.3,
+        "location": {
+          "lat": 1.290157,
+          "lon": 103.817455
+        }
+      },
+      {
+        "label": "exposed gap near 1.28949, 103.81722",
+        "len_m": 6.8,
+        "location": {
+          "lat": 1.289487,
+          "lon": 103.817219
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 318.4,
+      "covered_ratio": 0.429,
+      "destination_snap_connector_m": 6.8,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 22.5,
+      "heat_comfort_m": 326.4,
+      "heat_comfort_ratio": 0.44,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 15.7,
+      "routing_type": "sheltered",
+      "shade_m": 16.1,
+      "shade_ratio": 0.022,
+      "sheltered_m": 742.0,
+      "shortest_covered_ratio": 0.429,
+      "shortest_m": 742.0,
+      "shortest_shade_ratio": 0.022
+    },
+    "postal": "159187",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 0
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 15.7,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 2,
+        "candidate_scores": 2,
+        "nearest_routed_m": 719.5,
+        "route_results": 2,
+        "routes_within_access_range": 2
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "faff1a44cfd0efaa2bf342c9",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 0,
+        "mrt_lrt_exit_candidates": 2
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "REDHILL MRT STATION Exit B",
+          "routed_m": 742.0,
+          "snap_distance_m": 6.8,
+          "station": "REDHILL MRT STATION",
+          "straight_line_m": 569.0,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29267, 103.81875",
+            "len_m": 400.6,
+            "location": {
+              "lat": 1.292668,
+              "lon": 103.818747
+            }
+          },
+          {
+            "label": "exposed gap near 1.29016, 103.81746",
+            "len_m": 16.3,
+            "location": {
+              "lat": 1.290157,
+              "lon": 103.817455
+            }
+          },
+          {
+            "label": "exposed gap near 1.28949, 103.81722",
+            "len_m": 6.8,
+            "location": {
+              "lat": 1.289487,
+              "lon": 103.817219
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 318.4,
+          "covered_ratio": 0.429,
+          "destination_snap_connector_m": 6.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 22.5,
+          "heat_comfort_m": 326.4,
+          "heat_comfort_ratio": 0.44,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 15.7,
+          "routing_type": "sheltered",
+          "shade_m": 16.1,
+          "shade_ratio": 0.022,
+          "sheltered_m": 742.0,
+          "shortest_covered_ratio": 0.429,
+          "shortest_m": 742.0,
+          "shortest_shade_ratio": 0.022
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 48.7,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 44.0,
+          "rain": 42.9
+        },
+        "total": 38.4
+      },
+      "bus": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "REDHILL MRT STATION Exit B",
+          "routed_m": 742.0,
+          "snap_distance_m": 6.8,
+          "station": "REDHILL MRT STATION",
+          "straight_line_m": 569.0,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29267, 103.81875",
+            "len_m": 400.6,
+            "location": {
+              "lat": 1.292668,
+              "lon": 103.818747
+            }
+          },
+          {
+            "label": "exposed gap near 1.29016, 103.81746",
+            "len_m": 16.3,
+            "location": {
+              "lat": 1.290157,
+              "lon": 103.817455
+            }
+          },
+          {
+            "label": "exposed gap near 1.28949, 103.81722",
+            "len_m": 6.8,
+            "location": {
+              "lat": 1.289487,
+              "lon": 103.817219
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 318.4,
+          "covered_ratio": 0.429,
+          "destination_snap_connector_m": 6.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 22.5,
+          "heat_comfort_m": 326.4,
+          "heat_comfort_ratio": 0.44,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 15.7,
+          "routing_type": "sheltered",
+          "shade_m": 16.1,
+          "shade_ratio": 0.022,
+          "sheltered_m": 742.0,
+          "shortest_covered_ratio": 0.429,
+          "shortest_m": 742.0,
+          "shortest_shade_ratio": 0.022
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 48.7,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 44.0,
+          "rain": 42.9
+        },
+        "total": 38.4
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 48.7,
+      "bus": 0.0,
+      "crossing": 80.0,
+      "heat": 44.0,
+      "rain": 42.9
+    },
+    "total": 38.4
+  },
+  {
+    "best_node": {
+      "exit": "Exit B",
+      "name": "REDHILL MRT STATION Exit B",
+      "routed_m": 750.6,
+      "snap_distance_m": 6.8,
+      "station": "REDHILL MRT STATION",
+      "straight_line_m": 567.4,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 567.4,
+        "geometry_ref": "159188_mrt:21463",
+        "node_id": "mrt:21463",
+        "node_name": "REDHILL MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.424,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.021,
+          "sheltered_m": 750.6,
+          "shortest_m": 750.6
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 588.5,
+        "geometry_ref": "159188_mrt:21462",
+        "node_id": "mrt:21462",
+        "node_name": "REDHILL MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.455,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.021,
+          "sheltered_m": 783.1,
+          "shortest_m": 783.1
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.29270, 103.81875",
+        "len_m": 409.2,
+        "location": {
+          "lat": 1.292703,
+          "lon": 103.818746
+        }
+      },
+      {
+        "label": "exposed gap near 1.29016, 103.81746",
+        "len_m": 16.3,
+        "location": {
+          "lat": 1.290157,
+          "lon": 103.817455
+        }
+      },
+      {
+        "label": "exposed gap near 1.28949, 103.81722",
+        "len_m": 6.8,
+        "location": {
+          "lat": 1.289487,
+          "lon": 103.817219
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 318.4,
+      "covered_ratio": 0.424,
+      "destination_snap_connector_m": 6.8,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 31.0,
+      "heat_comfort_m": 326.4,
+      "heat_comfort_ratio": 0.435,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 24.3,
+      "routing_type": "sheltered",
+      "shade_m": 16.1,
+      "shade_ratio": 0.021,
+      "sheltered_m": 750.6,
+      "shortest_covered_ratio": 0.424,
+      "shortest_m": 750.6,
+      "shortest_shade_ratio": 0.021
+    },
+    "postal": "159188",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 0
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 24.3,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 2,
+        "candidate_scores": 2,
+        "nearest_routed_m": 719.5,
+        "route_results": 2,
+        "routes_within_access_range": 2
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "c414a291814de303e1cae20a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 0,
+        "mrt_lrt_exit_candidates": 2
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "REDHILL MRT STATION Exit B",
+          "routed_m": 750.6,
+          "snap_distance_m": 6.8,
+          "station": "REDHILL MRT STATION",
+          "straight_line_m": 567.4,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29270, 103.81875",
+            "len_m": 409.2,
+            "location": {
+              "lat": 1.292703,
+              "lon": 103.818746
+            }
+          },
+          {
+            "label": "exposed gap near 1.29016, 103.81746",
+            "len_m": 16.3,
+            "location": {
+              "lat": 1.290157,
+              "lon": 103.817455
+            }
+          },
+          {
+            "label": "exposed gap near 1.28949, 103.81722",
+            "len_m": 6.8,
+            "location": {
+              "lat": 1.289487,
+              "lon": 103.817219
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 318.4,
+          "covered_ratio": 0.424,
+          "destination_snap_connector_m": 6.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 31.0,
+          "heat_comfort_m": 326.4,
+          "heat_comfort_ratio": 0.435,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 24.3,
+          "routing_type": "sheltered",
+          "shade_m": 16.1,
+          "shade_ratio": 0.021,
+          "sheltered_m": 750.6,
+          "shortest_covered_ratio": 0.424,
+          "shortest_m": 750.6,
+          "shortest_shade_ratio": 0.021
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 47.4,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 43.5,
+          "rain": 42.4
+        },
+        "total": 37.7
+      },
+      "bus": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "REDHILL MRT STATION Exit B",
+          "routed_m": 750.6,
+          "snap_distance_m": 6.8,
+          "station": "REDHILL MRT STATION",
+          "straight_line_m": 567.4,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29270, 103.81875",
+            "len_m": 409.2,
+            "location": {
+              "lat": 1.292703,
+              "lon": 103.818746
+            }
+          },
+          {
+            "label": "exposed gap near 1.29016, 103.81746",
+            "len_m": 16.3,
+            "location": {
+              "lat": 1.290157,
+              "lon": 103.817455
+            }
+          },
+          {
+            "label": "exposed gap near 1.28949, 103.81722",
+            "len_m": 6.8,
+            "location": {
+              "lat": 1.289487,
+              "lon": 103.817219
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 318.4,
+          "covered_ratio": 0.424,
+          "destination_snap_connector_m": 6.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 31.0,
+          "heat_comfort_m": 326.4,
+          "heat_comfort_ratio": 0.435,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 24.3,
+          "routing_type": "sheltered",
+          "shade_m": 16.1,
+          "shade_ratio": 0.021,
+          "sheltered_m": 750.6,
+          "shortest_covered_ratio": 0.424,
+          "shortest_m": 750.6,
+          "shortest_shade_ratio": 0.021
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 47.4,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 43.5,
+          "rain": 42.4
+        },
+        "total": 37.7
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 47.4,
+      "bus": 0.0,
+      "crossing": 80.0,
+      "heat": 43.5,
+      "rain": 42.4
+    },
+    "total": 37.7
+  },
+  {
+    "best_node": {
+      "exit": "Exit A",
+      "name": "REDHILL MRT STATION Exit A",
+      "routed_m": 839.3,
+      "snap_distance_m": 1.5,
+      "station": "REDHILL MRT STATION",
+      "straight_line_m": 590.1,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 569.5,
+        "geometry_ref": "159189_mrt:21463",
+        "node_id": "mrt:21463",
+        "node_name": "REDHILL MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.395,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.02,
+          "sheltered_m": 806.8,
+          "shortest_m": 806.8
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 590.1,
+        "geometry_ref": "159189_mrt:21462",
+        "node_id": "mrt:21462",
+        "node_name": "REDHILL MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.424,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.019,
+          "sheltered_m": 839.3,
+          "shortest_m": 839.3
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.29289, 103.81872",
+        "len_m": 465.4,
+        "location": {
+          "lat": 1.292891,
+          "lon": 103.818724
+        }
+      },
+      {
+        "label": "exposed gap near 1.29016, 103.81746",
+        "len_m": 16.3,
+        "location": {
+          "lat": 1.290157,
+          "lon": 103.817455
+        }
+      },
+      {
+        "label": "exposed gap near 1.28936, 103.81700",
+        "len_m": 1.5,
+        "location": {
+          "lat": 1.289364,
+          "lon": 103.816997
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 356.1,
+      "covered_ratio": 0.424,
+      "destination_snap_connector_m": 1.5,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 34.0,
+      "heat_comfort_m": 364.1,
+      "heat_comfort_ratio": 0.434,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 32.5,
+      "routing_type": "sheltered",
+      "shade_m": 16.1,
+      "shade_ratio": 0.019,
+      "sheltered_m": 839.3,
+      "shortest_covered_ratio": 0.424,
+      "shortest_m": 839.3,
+      "shortest_shade_ratio": 0.019
+    },
+    "postal": "159189",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 0
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 32.5,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 2,
+        "candidate_scores": 2,
+        "nearest_routed_m": 767.5,
+        "route_results": 2,
+        "routes_within_access_range": 2
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "faff1a44cfd0efaa2bf342c9",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 0,
+        "mrt_lrt_exit_candidates": 2
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "REDHILL MRT STATION Exit A",
+          "routed_m": 839.3,
+          "snap_distance_m": 1.5,
+          "station": "REDHILL MRT STATION",
+          "straight_line_m": 590.1,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29289, 103.81872",
+            "len_m": 465.4,
+            "location": {
+              "lat": 1.292891,
+              "lon": 103.818724
+            }
+          },
+          {
+            "label": "exposed gap near 1.29016, 103.81746",
+            "len_m": 16.3,
+            "location": {
+              "lat": 1.290157,
+              "lon": 103.817455
+            }
+          },
+          {
+            "label": "exposed gap near 1.28936, 103.81700",
+            "len_m": 1.5,
+            "location": {
+              "lat": 1.289364,
+              "lon": 103.816997
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 356.1,
+          "covered_ratio": 0.424,
+          "destination_snap_connector_m": 1.5,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 34.0,
+          "heat_comfort_m": 364.1,
+          "heat_comfort_ratio": 0.434,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 32.5,
+          "routing_type": "sheltered",
+          "shade_m": 16.1,
+          "shade_ratio": 0.019,
+          "sheltered_m": 839.3,
+          "shortest_covered_ratio": 0.424,
+          "shortest_m": 839.3,
+          "shortest_shade_ratio": 0.019
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 36.1,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 43.4,
+          "rain": 42.4
+        },
+        "total": 33.7
+      },
+      "bus": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "REDHILL MRT STATION Exit A",
+          "routed_m": 839.3,
+          "snap_distance_m": 1.5,
+          "station": "REDHILL MRT STATION",
+          "straight_line_m": 590.1,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29289, 103.81872",
+            "len_m": 465.4,
+            "location": {
+              "lat": 1.292891,
+              "lon": 103.818724
+            }
+          },
+          {
+            "label": "exposed gap near 1.29016, 103.81746",
+            "len_m": 16.3,
+            "location": {
+              "lat": 1.290157,
+              "lon": 103.817455
+            }
+          },
+          {
+            "label": "exposed gap near 1.28936, 103.81700",
+            "len_m": 1.5,
+            "location": {
+              "lat": 1.289364,
+              "lon": 103.816997
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 356.1,
+          "covered_ratio": 0.424,
+          "destination_snap_connector_m": 1.5,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 34.0,
+          "heat_comfort_m": 364.1,
+          "heat_comfort_ratio": 0.434,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 32.5,
+          "routing_type": "sheltered",
+          "shade_m": 16.1,
+          "shade_ratio": 0.019,
+          "sheltered_m": 839.3,
+          "shortest_covered_ratio": 0.424,
+          "shortest_m": 839.3,
+          "shortest_shade_ratio": 0.019
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 36.1,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 43.4,
+          "rain": 42.4
+        },
+        "total": 33.7
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 36.1,
+      "bus": 0.0,
+      "crossing": 80.0,
+      "heat": 43.4,
+      "rain": 42.4
+    },
+    "total": 33.7
+  },
+  {
+    "best_node": {
+      "exit": "Exit B",
+      "name": "REDHILL MRT STATION Exit B",
+      "routed_m": 796.9,
+      "snap_distance_m": 6.8,
+      "station": "REDHILL MRT STATION",
+      "straight_line_m": 563.7,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 300.9,
+        "geometry_ref": "159190_bus:10321",
+        "node_id": "bus:10321",
+        "node_name": "Opp Grace Ably of God Ch",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 300.9,
+          "shortest_m": 300.9
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 301.8,
+        "geometry_ref": "159190_bus:10329",
+        "node_id": "bus:10329",
+        "node_name": "Crescent Girls' Sch",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 301.8,
+          "shortest_m": 301.8
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 563.7,
+        "geometry_ref": "159190_mrt:21463",
+        "node_id": "mrt:21463",
+        "node_name": "REDHILL MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.399,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.02,
+          "sheltered_m": 796.9,
+          "shortest_m": 796.9
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 583.9,
+        "geometry_ref": "159190_mrt:21462",
+        "node_id": "mrt:21462",
+        "node_name": "REDHILL MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.429,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.019,
+          "sheltered_m": 829.4,
+          "shortest_m": 829.4
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.29286, 103.81872",
+        "len_m": 455.5,
+        "location": {
+          "lat": 1.292859,
+          "lon": 103.818724
+        }
+      },
+      {
+        "label": "exposed gap near 1.29016, 103.81746",
+        "len_m": 16.3,
+        "location": {
+          "lat": 1.290157,
+          "lon": 103.817455
+        }
+      },
+      {
+        "label": "exposed gap near 1.28949, 103.81722",
+        "len_m": 6.8,
+        "location": {
+          "lat": 1.289487,
+          "lon": 103.817219
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 318.4,
+      "covered_ratio": 0.399,
+      "destination_snap_connector_m": 6.8,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 29.4,
+      "heat_comfort_m": 326.4,
+      "heat_comfort_ratio": 0.41,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 22.6,
+      "routing_type": "sheltered",
+      "shade_m": 16.1,
+      "shade_ratio": 0.02,
+      "sheltered_m": 796.9,
+      "shortest_covered_ratio": 0.399,
+      "shortest_m": 796.9,
+      "shortest_shade_ratio": 0.02
+    },
+    "postal": "159190",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 2
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 1.615,
+        "candidate_count": 2,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 300.9,
+        "nearest_graph_routed_m": 706.5,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 2
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 22.6,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 4,
+        "candidate_scores": 4,
+        "nearest_routed_m": 677.3,
+        "route_results": 4,
+        "routes_within_access_range": 4
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "c414a291814de303e1cae20a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 2
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "REDHILL MRT STATION Exit B",
+          "routed_m": 796.9,
+          "snap_distance_m": 6.8,
+          "station": "REDHILL MRT STATION",
+          "straight_line_m": 563.7,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29286, 103.81872",
+            "len_m": 455.5,
+            "location": {
+              "lat": 1.292859,
+              "lon": 103.818724
+            }
+          },
+          {
+            "label": "exposed gap near 1.29016, 103.81746",
+            "len_m": 16.3,
+            "location": {
+              "lat": 1.290157,
+              "lon": 103.817455
+            }
+          },
+          {
+            "label": "exposed gap near 1.28949, 103.81722",
+            "len_m": 6.8,
+            "location": {
+              "lat": 1.289487,
+              "lon": 103.817219
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 318.4,
+          "covered_ratio": 0.399,
+          "destination_snap_connector_m": 6.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 29.4,
+          "heat_comfort_m": 326.4,
+          "heat_comfort_ratio": 0.41,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 22.6,
+          "routing_type": "sheltered",
+          "shade_m": 16.1,
+          "shade_ratio": 0.02,
+          "sheltered_m": 796.9,
+          "shortest_covered_ratio": 0.399,
+          "shortest_m": 796.9,
+          "shortest_shade_ratio": 0.02
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 40.5,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 41.0,
+          "rain": 39.9
+        },
+        "total": 34.3
+      },
+      "bus": {
+        "best_node": {
+          "exit": "10321",
+          "name": "Opp Grace Ably of God Ch",
+          "routed_m": null,
+          "snap_distance_m": 4.6,
+          "station": "Opp Grace Ably of God Ch",
+          "straight_line_m": 300.9,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 300.9,
+          "shortest_m": 300.9
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 55.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "REDHILL MRT STATION Exit B",
+          "routed_m": 796.9,
+          "snap_distance_m": 6.8,
+          "station": "REDHILL MRT STATION",
+          "straight_line_m": 563.7,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29286, 103.81872",
+            "len_m": 455.5,
+            "location": {
+              "lat": 1.292859,
+              "lon": 103.818724
+            }
+          },
+          {
+            "label": "exposed gap near 1.29016, 103.81746",
+            "len_m": 16.3,
+            "location": {
+              "lat": 1.290157,
+              "lon": 103.817455
+            }
+          },
+          {
+            "label": "exposed gap near 1.28949, 103.81722",
+            "len_m": 6.8,
+            "location": {
+              "lat": 1.289487,
+              "lon": 103.817219
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 318.4,
+          "covered_ratio": 0.399,
+          "destination_snap_connector_m": 6.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 29.4,
+          "heat_comfort_m": 326.4,
+          "heat_comfort_ratio": 0.41,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 22.6,
+          "routing_type": "sheltered",
+          "shade_m": 16.1,
+          "shade_ratio": 0.02,
+          "sheltered_m": 796.9,
+          "shortest_covered_ratio": 0.399,
+          "shortest_m": 796.9,
+          "shortest_shade_ratio": 0.02
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 40.5,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 41.0,
+          "rain": 39.9
+        },
+        "total": 34.3
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 40.5,
+      "bus": 0.0,
+      "crossing": 80.0,
+      "heat": 41.0,
+      "rain": 39.9
+    },
+    "total": 34.3
+  },
+  {
+    "best_node": {
+      "exit": "Exit B",
+      "name": "REDHILL MRT STATION Exit B",
+      "routed_m": 793.6,
+      "snap_distance_m": 6.8,
+      "station": "REDHILL MRT STATION",
+      "straight_line_m": 561.3,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 292.7,
+        "geometry_ref": "159191_bus:10321",
+        "node_id": "bus:10321",
+        "node_name": "Opp Grace Ably of God Ch",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 292.7,
+          "shortest_m": 292.7
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 293.8,
+        "geometry_ref": "159191_bus:10329",
+        "node_id": "bus:10329",
+        "node_name": "Crescent Girls' Sch",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 293.8,
+          "shortest_m": 293.8
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 561.3,
+        "geometry_ref": "159191_mrt:21463",
+        "node_id": "mrt:21463",
+        "node_name": "REDHILL MRT STATION Exit B",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.401,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.02,
+          "sheltered_m": 793.6,
+          "shortest_m": 793.6
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 581.2,
+        "geometry_ref": "159191_mrt:21462",
+        "node_id": "mrt:21462",
+        "node_name": "REDHILL MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.431,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.02,
+          "sheltered_m": 826.1,
+          "shortest_m": 826.1
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.29285, 103.81872",
+        "len_m": 452.2,
+        "location": {
+          "lat": 1.292848,
+          "lon": 103.818724
+        }
+      },
+      {
+        "label": "exposed gap near 1.29016, 103.81746",
+        "len_m": 16.3,
+        "location": {
+          "lat": 1.290157,
+          "lon": 103.817455
+        }
+      },
+      {
+        "label": "exposed gap near 1.28949, 103.81722",
+        "len_m": 6.8,
+        "location": {
+          "lat": 1.289487,
+          "lon": 103.817219
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 318.4,
+      "covered_ratio": 0.401,
+      "destination_snap_connector_m": 6.8,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 26.1,
+      "heat_comfort_m": 326.4,
+      "heat_comfort_ratio": 0.411,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 19.3,
+      "routing_type": "sheltered",
+      "shade_m": 16.1,
+      "shade_ratio": 0.02,
+      "sheltered_m": 793.6,
+      "shortest_covered_ratio": 0.401,
+      "shortest_m": 793.6,
+      "shortest_shade_ratio": 0.02
+    },
+    "postal": "159191",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 2
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 1.615,
+        "candidate_count": 2,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 292.7,
+        "nearest_graph_routed_m": 703.2,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 2
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 19.3,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 4,
+        "candidate_scores": 4,
+        "nearest_routed_m": 677.3,
+        "route_results": 4,
+        "routes_within_access_range": 4
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "faff1a44cfd0efaa2bf342c9",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 2
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "REDHILL MRT STATION Exit B",
+          "routed_m": 793.6,
+          "snap_distance_m": 6.8,
+          "station": "REDHILL MRT STATION",
+          "straight_line_m": 561.3,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29285, 103.81872",
+            "len_m": 452.2,
+            "location": {
+              "lat": 1.292848,
+              "lon": 103.818724
+            }
+          },
+          {
+            "label": "exposed gap near 1.29016, 103.81746",
+            "len_m": 16.3,
+            "location": {
+              "lat": 1.290157,
+              "lon": 103.817455
+            }
+          },
+          {
+            "label": "exposed gap near 1.28949, 103.81722",
+            "len_m": 6.8,
+            "location": {
+              "lat": 1.289487,
+              "lon": 103.817219
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 318.4,
+          "covered_ratio": 0.401,
+          "destination_snap_connector_m": 6.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 26.1,
+          "heat_comfort_m": 326.4,
+          "heat_comfort_ratio": 0.411,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 19.3,
+          "routing_type": "sheltered",
+          "shade_m": 16.1,
+          "shade_ratio": 0.02,
+          "sheltered_m": 793.6,
+          "shortest_covered_ratio": 0.401,
+          "shortest_m": 793.6,
+          "shortest_shade_ratio": 0.02
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 41.0,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 41.1,
+          "rain": 40.1
+        },
+        "total": 34.5
+      },
+      "bus": {
+        "best_node": {
+          "exit": "10321",
+          "name": "Opp Grace Ably of God Ch",
+          "routed_m": null,
+          "snap_distance_m": 4.6,
+          "station": "Opp Grace Ably of God Ch",
+          "straight_line_m": 292.7,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 292.7,
+          "shortest_m": 292.7
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 55.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit B",
+          "name": "REDHILL MRT STATION Exit B",
+          "routed_m": 793.6,
+          "snap_distance_m": 6.8,
+          "station": "REDHILL MRT STATION",
+          "straight_line_m": 561.3,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.29285, 103.81872",
+            "len_m": 452.2,
+            "location": {
+              "lat": 1.292848,
+              "lon": 103.818724
+            }
+          },
+          {
+            "label": "exposed gap near 1.29016, 103.81746",
+            "len_m": 16.3,
+            "location": {
+              "lat": 1.290157,
+              "lon": 103.817455
+            }
+          },
+          {
+            "label": "exposed gap near 1.28949, 103.81722",
+            "len_m": 6.8,
+            "location": {
+              "lat": 1.289487,
+              "lon": 103.817219
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 318.4,
+          "covered_ratio": 0.401,
+          "destination_snap_connector_m": 6.8,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 26.1,
+          "heat_comfort_m": 326.4,
+          "heat_comfort_ratio": 0.411,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 19.3,
+          "routing_type": "sheltered",
+          "shade_m": 16.1,
+          "shade_ratio": 0.02,
+          "sheltered_m": 793.6,
+          "shortest_covered_ratio": 0.401,
+          "shortest_m": 793.6,
+          "shortest_shade_ratio": 0.02
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 41.0,
+          "bus": 0.0,
+          "crossing": 80.0,
+          "heat": 41.1,
+          "rain": 40.1
+        },
+        "total": 34.5
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 41.0,
+      "bus": 0.0,
+      "crossing": 80.0,
+      "heat": 41.1,
+      "rain": 40.1
+    },
+    "total": 34.5
+  }
+]

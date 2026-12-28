@@ -1,0 +1,237 @@
+{
+  "phase": "preview-checks",
+  "url": "http://localhost:4318/",
+  "captures": [
+    {
+      "name": "empty-desktop",
+      "time": 5667.5,
+      "width": 1440,
+      "height": 950,
+      "counts": {
+        "shiokest-route-line": 0,
+        "shortest-route-line": 0
+      },
+      "url": "http://localhost:4318/",
+      "camera": null,
+      "identity": {
+        "x": 16,
+        "y": 14,
+        "width": 89.828125,
+        "height": 32,
+        "bottom": 46,
+        "right": 105.828125
+      },
+      "search": {
+        "x": 499,
+        "y": 14,
+        "width": 360,
+        "height": 42,
+        "bottom": 56,
+        "right": 859
+      },
+      "panel": null,
+      "metrics": [],
+      "attribution": null,
+      "status": "idle",
+      "overflow": false,
+      "text": "SHIOK.\nSearch\nAbout the data\n\nMap waiting",
+      "screenshotEnd": {
+        "time": 6588.599999904633,
+        "width": 1440,
+        "height": 950,
+        "count": 0
+      },
+      "sameCaptureState": true
+    },
+    {
+      "name": "loaded-390x667",
+      "time": 15490.199999928474,
+      "width": 390,
+      "height": 667,
+      "counts": {
+        "shiokest-route-line": 4,
+        "shortest-route-line": 0
+      },
+      "debug": {
+        "routeKey": "1:shiokest:primary",
+        "padding": {
+          "top": 106,
+          "right": 12,
+          "bottom": 221,
+          "left": 12
+        },
+        "mode": "shiokest",
+        "routeCount": 1,
+        "sourceFeatureCounts": {
+          "shortest": 0,
+          "shiokest": 4,
+          "exposure": 3,
+          "transit": 1,
+          "activeGap": 0,
+          "lamp": 0
+        },
+        "lampStatus": "off",
+        "summary": "Shelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 exposed gaps, and 7 MRT or LRT stations, 34 exits, and 27 bus stops."
+      },
+      "url": "http://localhost:4318/?postal=018956",
+      "camera": {
+        "center": {
+          "lng": 103.86003,
+          "lat": 1.2824930944615005
+        },
+        "zoom": 16.6,
+        "padding": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "moving": false,
+        "loaded": true,
+        "sourceCount": 8,
+        "sample": [
+          {
+            "properties": {
+              "kind": "sheltered",
+              "is_covered": 0,
+              "len_m": 16.3,
+              "segment_index": 0,
+              "source_class": "exposed",
+              "source_layer": "origin_graph_snap_connector",
+              "synth_class": "ORIGIN_GRAPH_SNAP_CONNECTOR",
+              "confidence": "inferred_endpoint_snap",
+              "source_summary": "exposed:1",
+              "route_id": "primary",
+              "route_label": "Postal 018956",
+              "color": "#008f86",
+              "render_key": "1:shiokest:primary"
+            },
+            "projected": [
+              {
+                "x": 195.0140921284353,
+                "y": 312.7590425139603
+              },
+              {
+                "x": 179.4779973218347,
+                "y": 298.64393198603335
+              }
+            ]
+          }
+        ]
+      },
+      "identity": {
+        "x": 10,
+        "y": 10,
+        "width": 77,
+        "height": 26.6875,
+        "bottom": 36.6875,
+        "right": 87
+      },
+      "search": {
+        "x": 10,
+        "y": 54,
+        "width": 297,
+        "height": 40,
+        "bottom": 94,
+        "right": 307
+      },
+      "panel": {
+        "x": 8,
+        "y": 458,
+        "width": 374,
+        "height": 171,
+        "bottom": 629,
+        "right": 382
+      },
+      "metrics": [
+        {
+          "text": "81 m\nWalk distance",
+          "bottom": 618
+        },
+        {
+          "text": "55%\nCovered",
+          "bottom": 618
+        },
+        {
+          "text": "37 m\nUncovered",
+          "bottom": 618
+        },
+        {
+          "text": "20 m\nLongest gap",
+          "bottom": 618
+        }
+      ],
+      "attribution": {
+        "x": 114,
+        "y": 639,
+        "width": 268,
+        "height": 24,
+        "bottom": 663,
+        "right": 382
+      },
+      "status": "ready",
+      "overflow": false,
+      "text": " \nOneMap\n © contributors | \nSingapore Land Authority\n\nShelter-map view for Postal 018956. Showing 4 sheltered-walk segments, 3 exposed gaps, and 7 MRT or LRT stations, 34 exits, and 27 bus stops.\n\nSHIOK.\nSearch\n\nMap ready\n\nWalk details\nPostal 018956\n\nWalk to\nBayfront Stn Exit B/MBS\n\n81 m\nWalk distance\n55%\nCovered\n37 m\nUncovered\n20 m\nLongest gap",
+      "screenshotEnd": {
+        "time": 16465.399999976158,
+        "width": 390,
+        "height": 667,
+        "key": "1:shiokest:primary",
+        "center": {
+          "lng": 103.86003,
+          "lat": 1.2824930944615005
+        },
+        "zoom": 16.6,
+        "count": 4
+      },
+      "sameCaptureState": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "M01/M02/M13/M15 390x667",
+      "ok": true,
+      "detail": {
+        "shiokest-route-line": 4,
+        "shortest-route-line": 0
+      }
+    },
+    {
+      "name": "M04 non-tile errors are not suppressed",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "resourceErrors": [
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:4318/data/generated_20260805_prefer_scored_routed/scores/prefix-index.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:4318/data/generated_20260805_prefer_scored_routed/geom/h3/886520db39fffff.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:4318/data/generated_20260805_prefer_scored_routed/scores/DOWNTOWN_CORE_PART_001.json.gz"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:4318/data/generated_20260805_prefer_scored_routed/transit/h3/886520db3dfffff.json.gz"
+    }
+  ],
+  "serviceWorker": "bypassed for deterministic network failure and HTTP cache measurement",
+  "lastState": {
+    "text": "Bayfront MRT Station Exit D\nMRT/LRT exit\nStation\nBayfront MRT Station\nExit\nExit D\nSystem\nMRT\nCodes\nCE1, DT16\nLines\nCircle Line Extension, Downtown Line\nBayfront MRT Station Exit D\nMRT/LRT exit\nStation\nBayfront MRT Station\nExit\nExit D\nSystem\nMRT\nCodes\nCE1, DT16\nLines\nCircle Line Extension, Downtown Line\n \nOneMap\n © contributors | \nSingapore Land Authority\n\nShelter-map view for Postal 018956. Showing 3 sheltered-walk segments, 3 exposed gaps, and 7 MRT or LRT stations, 34 exits, and 27 bus stops.\n\nSHIOK.\nSearch\n\nMap ready\n\nWalk details\nPostal 018956\n\nWalk to\nBAYFRONT MRT STATION Exit D\n\n110 m\nWalk distance\n0%\nCovered\n37 m\nUncovered\n20 m\nLongest gap",
+    "input": "018956",
+    "url": "http://localhost:4318/?postal=018956&stop=mrt%3A21678",
+    "moving": false,
+    "key": "2:shiokest:primary",
+    "features": [
+      "2:shiokest:primary",
+      "2:shiokest:primary",
+      "2:shiokest:primary"
+    ]
+  },
+  "failure": "Timed out: document.body.innerText.includes('Retry preview')"
+}

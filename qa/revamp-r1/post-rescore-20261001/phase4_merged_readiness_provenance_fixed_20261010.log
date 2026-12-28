@@ -1,0 +1,554 @@
+{
+  "errors": [],
+  "generated_at": "2026-10-10T08:59:47.153450+00:00",
+  "ok": true,
+  "release_gate_passed": false,
+  "release_gate_status": "blocked",
+  "release_gate_summary": {
+    "active_bundle": "generated_20261010_full_rescore_phase4_merged",
+    "blocking_checks": [
+      "onemap_validation_same_bundle_fresh",
+      "onemap_validation_waived"
+    ],
+    "checks": {
+      "infrastructure_readiness": true,
+      "lamp_overlay_artifact": true,
+      "onemap_validation_same_bundle_fresh": false,
+      "onemap_validation_waived": false,
+      "scoring_fingerprints": true,
+      "state_counts_match_manifest": true,
+      "static_artifact_validation": true,
+      "vercel_root_directory": true
+    },
+    "lamp_overlay_artifact": {
+      "artifact_dir": "C:\\sgSHIOK2026\\web\\public\\data\\lamp_posts_v1",
+      "h3_resolution": 8,
+      "local_tile_bytes": 3026077,
+      "manifest_path": "C:\\sgSHIOK2026\\web\\public\\data\\lamp_posts_v1\\manifest.json",
+      "missing_tile_count": 0,
+      "missing_tiles_sample": [],
+      "ok": true,
+      "point_count": 126144,
+      "size_mismatch_count": 0,
+      "size_mismatches_sample": [],
+      "source_bytes": 41907845,
+      "source_sha256": "2b552c1429aaf93c544209df3da68838d708a78ec5ae86dcd2852c10b0589f29",
+      "state": "passed",
+      "tile_bytes": 3026077,
+      "tile_count": 700,
+      "tile_index_count": 700,
+      "warning": null
+    },
+    "manifest_path": "web\\public\\data\\generated_20261010_full_rescore_phase4_merged\\manifest.json",
+    "onemap_validation": {
+      "active_bundle": "generated_20261010_full_rescore_phase4_merged",
+      "bundle": "generated_20261010_full_rescore_phase4_merged",
+      "bundle_matches_active": true,
+      "cached_results": 1999,
+      "failing_subset_order": [
+        {
+          "count": 1013,
+          "median_abs_delta_m": 32.6,
+          "median_abs_pct_delta": 20.797,
+          "p95_abs_delta_m": 375.5,
+          "p95_abs_pct_delta": 90.059,
+          "subset": "graph_routed_bus_stop"
+        },
+        {
+          "count": 263,
+          "median_abs_delta_m": 43.8,
+          "median_abs_pct_delta": 23.383,
+          "p95_abs_delta_m": 560.2,
+          "p95_abs_pct_delta": 86.973,
+          "subset": "endpoint_connector"
+        },
+        {
+          "count": 1999,
+          "median_abs_delta_m": 41.8,
+          "median_abs_pct_delta": 17.647,
+          "p95_abs_delta_m": 392.0,
+          "p95_abs_pct_delta": 80.323,
+          "subset": "all_valid_cached"
+        },
+        {
+          "count": 252,
+          "median_abs_delta_m": 42.9,
+          "median_abs_pct_delta": 22.036,
+          "p95_abs_delta_m": 566.2,
+          "p95_abs_pct_delta": 80.126,
+          "subset": "endpoint_connector_plausible_onemap_distance"
+        },
+        {
+          "count": 1736,
+          "median_abs_delta_m": 41.2,
+          "median_abs_pct_delta": 17.016,
+          "p95_abs_delta_m": 361.8,
+          "p95_abs_pct_delta": 79.403,
+          "subset": "graph_routed_without_endpoint_connector"
+        },
+        {
+          "count": 1984,
+          "median_abs_delta_m": 41.2,
+          "median_abs_pct_delta": 17.331,
+          "p95_abs_delta_m": 392.4,
+          "p95_abs_pct_delta": 78.57,
+          "subset": "non_tiny_onemap_walk_gt_20m"
+        },
+        {
+          "count": 941,
+          "median_abs_delta_m": 30.1,
+          "median_abs_pct_delta": 18.712,
+          "p95_abs_delta_m": 414.0,
+          "p95_abs_pct_delta": 76.591,
+          "subset": "graph_routed_bus_stop_plausible_onemap_distance"
+        },
+        {
+          "count": 1904,
+          "median_abs_delta_m": 40.3,
+          "median_abs_pct_delta": 16.233,
+          "p95_abs_delta_m": 393.6,
+          "p95_abs_pct_delta": 73.487,
+          "subset": "plausible_onemap_distance"
+        },
+        {
+          "count": 1652,
+          "median_abs_delta_m": 39.3,
+          "median_abs_pct_delta": 15.354,
+          "p95_abs_delta_m": 372.9,
+          "p95_abs_pct_delta": 70.408,
+          "subset": "graph_routed_without_endpoint_connector_plausible_onemap_distance"
+        }
+      ],
+      "fresh_for_active_bundle": true,
+      "freshness": {
+        "bundle_generated_at": "2026-10-10T06:24:31.581852+00:00",
+        "fresh_after": "2026-10-10T06:24:34.885193+00:00",
+        "manifest_mtime": "2026-10-10T06:24:34.885193+00:00",
+        "manifest_path": "web\\public\\data\\generated_20261010_full_rescore_phase4_merged\\manifest.json"
+      },
+      "gate_passed": false,
+      "generated_at": "2026-10-10T08:56:11.653303+00:00",
+      "invalid_cache_results": 1,
+      "latest_any_report_path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\post-rescore-20261001\\onemap_validation_cached_report_provenance_fixed_20261010.json",
+      "median_abs_pct_delta": 17.647,
+      "missing_cache_results": 0,
+      "p95_abs_pct_delta": 80.323,
+      "report_path": "C:\\sgSHIOK2026\\qa\\revamp-r1\\post-rescore-20261001\\onemap_validation_cached_report_provenance_fixed_20261010.json",
+      "same_bundle_fresh_gate_passed": false,
+      "sample_size": 2000,
+      "state": "failed",
+      "subset_summary": {
+        "all_valid_cached": {
+          "count": 1999,
+          "median_abs_delta_m": 41.8,
+          "median_abs_pct_delta": 17.647,
+          "over_25_pct_count": 754,
+          "over_50_pct_count": 320,
+          "p95_abs_delta_m": 392.0,
+          "p95_abs_pct_delta": 80.323,
+          "thresholds_passed": false
+        },
+        "endpoint_connector": {
+          "count": 263,
+          "median_abs_delta_m": 43.8,
+          "median_abs_pct_delta": 23.383,
+          "over_25_pct_count": 127,
+          "over_50_pct_count": 61,
+          "p95_abs_delta_m": 560.2,
+          "p95_abs_pct_delta": 86.973,
+          "thresholds_passed": false
+        },
+        "endpoint_connector_plausible_onemap_distance": {
+          "count": 252,
+          "median_abs_delta_m": 42.9,
+          "median_abs_pct_delta": 22.036,
+          "over_25_pct_count": 118,
+          "over_50_pct_count": 53,
+          "p95_abs_delta_m": 566.2,
+          "p95_abs_pct_delta": 80.126,
+          "thresholds_passed": false
+        },
+        "graph_routed_bus_stop": {
+          "count": 1013,
+          "median_abs_delta_m": 32.6,
+          "median_abs_pct_delta": 20.797,
+          "over_25_pct_count": 423,
+          "over_50_pct_count": 203,
+          "p95_abs_delta_m": 375.5,
+          "p95_abs_pct_delta": 90.059,
+          "thresholds_passed": false
+        },
+        "graph_routed_bus_stop_plausible_onemap_distance": {
+          "count": 941,
+          "median_abs_delta_m": 30.1,
+          "median_abs_pct_delta": 18.712,
+          "over_25_pct_count": 354,
+          "over_50_pct_count": 146,
+          "p95_abs_delta_m": 414.0,
+          "p95_abs_pct_delta": 76.591,
+          "thresholds_passed": false
+        },
+        "graph_routed_mrt_lrt": {
+          "count": 723,
+          "median_abs_delta_m": 64.9,
+          "median_abs_pct_delta": 11.594,
+          "over_25_pct_count": 204,
+          "over_50_pct_count": 56,
+          "p95_abs_delta_m": 360.4,
+          "p95_abs_pct_delta": 60.693,
+          "thresholds_passed": true
+        },
+        "graph_routed_mrt_lrt_plausible_onemap_distance": {
+          "count": 711,
+          "median_abs_delta_m": 63.9,
+          "median_abs_pct_delta": 11.533,
+          "over_25_pct_count": 195,
+          "over_50_pct_count": 50,
+          "p95_abs_delta_m": 353.6,
+          "p95_abs_pct_delta": 58.882,
+          "thresholds_passed": true
+        },
+        "graph_routed_without_endpoint_connector": {
+          "count": 1736,
+          "median_abs_delta_m": 41.2,
+          "median_abs_pct_delta": 17.016,
+          "over_25_pct_count": 627,
+          "over_50_pct_count": 259,
+          "p95_abs_delta_m": 361.8,
+          "p95_abs_pct_delta": 79.403,
+          "thresholds_passed": false
+        },
+        "graph_routed_without_endpoint_connector_plausible_onemap_distance": {
+          "count": 1652,
+          "median_abs_delta_m": 39.3,
+          "median_abs_pct_delta": 15.354,
+          "over_25_pct_count": 549,
+          "over_50_pct_count": 196,
+          "p95_abs_delta_m": 372.9,
+          "p95_abs_pct_delta": 70.408,
+          "thresholds_passed": false
+        },
+        "non_tiny_onemap_walk_gt_20m": {
+          "count": 1984,
+          "median_abs_delta_m": 41.2,
+          "median_abs_pct_delta": 17.331,
+          "over_25_pct_count": 739,
+          "over_50_pct_count": 305,
+          "p95_abs_delta_m": 392.4,
+          "p95_abs_pct_delta": 78.57,
+          "thresholds_passed": false
+        },
+        "plausible_onemap_distance": {
+          "count": 1904,
+          "median_abs_delta_m": 40.3,
+          "median_abs_pct_delta": 16.233,
+          "over_25_pct_count": 667,
+          "over_50_pct_count": 249,
+          "p95_abs_delta_m": 393.6,
+          "p95_abs_pct_delta": 73.487,
+          "thresholds_passed": false
+        }
+      },
+      "summary": "latest cached 2,000-row OneMap walk validation failed: median abs delta 17.647% (max 12.0%), p95 abs delta 80.323% (max 100.0%), missing cache results 0, invalid cache results 1; failing criteria: complete cache coverage, median abs delta threshold, subset thresholds; failing subsets: graph_routed_bus_stop, endpoint_connector, all_valid_cached, endpoint_connector_plausible_onemap_distance, graph_routed_without_endpoint_connector, non_tiny_onemap_walk_gt_20m, graph_routed_bus_stop_plausible_onemap_distance, plausible_onemap_distance, graph_routed_without_endpoint_connector_plausible_onemap_distance",
+      "thresholds": {
+        "median_abs_pct_delta_max": 12.0,
+        "p95_abs_pct_delta_max": 100.0
+      }
+    },
+    "owner_approvals": {
+      "note": "",
+      "production_deploy": false
+    },
+    "required_owner_approvals": [
+      "production_deploy"
+    ],
+    "scoring_fingerprint_status": {
+      "blocking_provenance_signals": [],
+      "expected_score_source_hash_keys": [
+        "bus_routes",
+        "bus_services",
+        "bus_stops",
+        "covered_linkway",
+        "mrt_lrt_exits",
+        "nparks_heritage_road_green_buffers",
+        "nparks_heritage_trees",
+        "nparks_nature_ways",
+        "nparks_park_connector_loop",
+        "nparks_tracks",
+        "osm_extract",
+        "overhead_bridge_underpass",
+        "traffic_signals"
+      ],
+      "incomplete_network_provenance": false,
+      "incomplete_scoring_fingerprint_provenance": false,
+      "incomplete_scoring_input_provenance": false,
+      "legacy_missing_capabilities": [],
+      "manifest_path": "web\\public\\data\\generated_20261010_full_rescore_phase4_merged\\manifest.json",
+      "missing_expected_score_source_hashes": [],
+      "missing_network_provenance_fields": [],
+      "missing_scoring_fingerprints": [],
+      "missing_scoring_input_provenance_fields": [],
+      "missing_scoring_provenance_fields": [],
+      "missing_subscore_status": [],
+      "mixed_network_digests": false,
+      "mixed_scoring_fingerprint_digests": true,
+      "mixed_scoring_input_digests": true,
+      "network_changed_during_run": false,
+      "network_digests_missing_maps": [],
+      "non_score_reference_source_hashes": [],
+      "ok": true,
+      "records_missing_network_digest": 0,
+      "records_missing_scoring_fingerprint_digest": 0,
+      "records_missing_scoring_input_digest": 0,
+      "scoring_fingerprint_changed_during_run": true,
+      "scoring_fingerprint_count": 18,
+      "scoring_fingerprint_digests_missing_maps": [],
+      "scoring_fingerprint_equivalence_reason": "all complete fingerprint maps agree on score-affecting files",
+      "scoring_fingerprint_equivalence_verified": true,
+      "scoring_fingerprint_non_scoring_files": [
+        "pipeline\\export.py",
+        "pipeline\\score_batch.py"
+      ],
+      "scoring_input_changed_during_run": true,
+      "scoring_input_digests_missing_maps": [],
+      "source_hash_count": 13,
+      "source_hash_keys": [
+        "bus_routes",
+        "bus_services",
+        "bus_stops",
+        "covered_linkway",
+        "mrt_lrt_exits",
+        "nparks_heritage_road_green_buffers",
+        "nparks_heritage_trees",
+        "nparks_nature_ways",
+        "nparks_park_connector_loop",
+        "nparks_tracks",
+        "osm_extract",
+        "overhead_bridge_underpass",
+        "traffic_signals"
+      ],
+      "state": "passed",
+      "subscore_status_keys": [
+        "access",
+        "bus",
+        "crossing",
+        "heat",
+        "rain"
+      ],
+      "unexpected_source_hashes": [],
+      "warning": "active bundle manifest has non-blocking provenance signals: non-blocking provenance signals: scoring fingerprint snapshots differ only in non-scoring files, record scoring fingerprints differ only in non-scoring files, scoring input changed during run, mixed scoring input digests; verify digest maps before treating it as single-input evidence",
+      "warning_provenance_signals": [
+        "scoring_fingerprint_changed_during_run",
+        "mixed_scoring_fingerprint_digests",
+        "scoring_input_changed_during_run",
+        "mixed_scoring_input_digests"
+      ]
+    },
+    "source_freshness": {
+      "by_status": {
+        "current": [
+          "acra_registered_entities",
+          "building_points",
+          "lamp_posts",
+          "mrt_lrt_exits",
+          "nparks_park_connector_loop",
+          "other_uen_registered_entities",
+          "sla_dwelling_information",
+          "ura_no_dwelling_units"
+        ],
+        "stale": [
+          "bus_routes",
+          "bus_services",
+          "bus_stops",
+          "covered_linkway",
+          "leaf_area_index",
+          "nparks_heritage_road_green_buffers",
+          "nparks_heritage_trees",
+          "nparks_nature_ways",
+          "nparks_tracks",
+          "overhead_bridge_underpass",
+          "planning_area_boundary",
+          "traffic_signals"
+        ],
+        "unknown_age": [
+          "overture_addresses_sg_candidate"
+        ],
+        "unknown_policy": []
+      },
+      "checked_at": "2026-10-10T08:59:38.367037+00:00",
+      "config_path": "C:\\sgSHIOK2026\\pipeline\\config\\sources.yaml",
+      "counts": {
+        "current": 8,
+        "manual": 3,
+        "stale": 12,
+        "unknown_age": 1,
+        "unknown_policy": 0
+      },
+      "manifest_path": "C:\\sgSHIOK2026\\raw\\manifest.json",
+      "most_overdue_stale_source": {
+        "age_basis": "last_modified",
+        "age_days": 309.285907,
+        "days_past_stale": 189.285907,
+        "expected_cadence": "quarterly",
+        "name": "Planning Area Boundaries (MP2019 No Sea)",
+        "source_key": "planning_area_boundary",
+        "stale_after_days": 120
+      },
+      "nearest_current_source_to_stale": {
+        "age_basis": "last_modified",
+        "age_days": 111.286717,
+        "days_until_stale": 8.713283,
+        "expected_cadence": "quarterly",
+        "name": "HDB Existing Building",
+        "source_key": "building_points",
+        "stale_after_days": 120,
+        "status": "current"
+      },
+      "ok": true,
+      "oldest_current_source": "Oldest current source: building_points (HDB Existing Building, 111.3d of 120d threshold, 8.7d until stale)",
+      "scope": "manifest_only",
+      "stale_sources": [
+        {
+          "age_basis": "last_modified",
+          "age_days": 309.285907,
+          "days_past_stale": 189.285907,
+          "expected_cadence": "quarterly",
+          "name": "Planning Area Boundaries (MP2019 No Sea)",
+          "source_key": "planning_area_boundary",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 289.286601,
+          "days_past_stale": 169.286601,
+          "expected_cadence": "quarterly",
+          "name": "NParks Tracks",
+          "source_key": "nparks_tracks",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 251.286659,
+          "days_past_stale": 131.286659,
+          "expected_cadence": "quarterly",
+          "name": "NParks Heritage Road Green Buffers",
+          "source_key": "nparks_heritage_road_green_buffers",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 218.024738,
+          "days_past_stale": 98.024738,
+          "expected_cadence": "quarterly",
+          "name": "Traffic Signals",
+          "source_key": "traffic_signals",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 218.024715,
+          "days_past_stale": 98.024715,
+          "expected_cadence": "quarterly",
+          "name": "Pedestrian Overhead Bridge / Underpass",
+          "source_key": "overhead_bridge_underpass",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 218.024495,
+          "days_past_stale": 98.024495,
+          "expected_cadence": "quarterly",
+          "name": "Covered Linkway",
+          "source_key": "covered_linkway",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 192.286729,
+          "days_past_stale": 72.286729,
+          "expected_cadence": "quarterly",
+          "name": "NParks Heritage Trees",
+          "source_key": "nparks_heritage_trees",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 177.286694,
+          "days_past_stale": 57.286694,
+          "expected_cadence": "quarterly",
+          "name": "NParks Nature Ways",
+          "source_key": "nparks_nature_ways",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "last_modified",
+          "age_days": 163.045537,
+          "days_past_stale": 43.045537,
+          "expected_cadence": "quarterly",
+          "name": "NParks Leaf Area Index",
+          "source_key": "leaf_area_index",
+          "stale_after_days": 120
+        },
+        {
+          "age_basis": "fetched_at",
+          "age_days": 71.214215,
+          "days_past_stale": 41.214215,
+          "expected_cadence": "weekly",
+          "name": "Bus Stops",
+          "source_key": "bus_stops",
+          "stale_after_days": 30
+        },
+        {
+          "age_basis": "fetched_at",
+          "age_days": 71.21421,
+          "days_past_stale": 41.21421,
+          "expected_cadence": "weekly",
+          "name": "Bus Services",
+          "source_key": "bus_services",
+          "stale_after_days": 30
+        },
+        {
+          "age_basis": "fetched_at",
+          "age_days": 71.214037,
+          "days_past_stale": 41.214037,
+          "expected_cadence": "weekly",
+          "name": "Bus Routes",
+          "source_key": "bus_routes",
+          "stale_after_days": 30
+        }
+      ],
+      "state": "reported",
+      "summary": "manifest-only source freshness checked at 2026-10-10T08:59:38.367037+00:00: current 8, stale 12, manual 3, unknown_policy 0, unknown_age 1",
+      "unconfigured_manifest_sources": [],
+      "upstream_urls_probed": false,
+      "warning": "source freshness warning: stale sources: planning_area_boundary (Planning Area Boundaries (MP2019 No Sea)), nparks_tracks (NParks Tracks), nparks_heritage_road_green_buffers (NParks Heritage Road Green Buffers), traffic_signals (Traffic Signals), overhead_bridge_underpass (Pedestrian Overhead Bridge / Underpass), covered_linkway (Covered Linkway), nparks_heritage_trees (NParks Heritage Trees), nparks_nature_ways (NParks Nature Ways), leaf_area_index (NParks Leaf Area Index), bus_stops (Bus Stops), bus_services (Bus Services), bus_routes (Bus Routes); unknown_age sources: overture_addresses_sg_candidate (Overture Maps Addresses \u2014 Singapore candidate); Stale freshness action: report and plan a versioned refresh; do not mutate frozen v1 in place."
+    },
+    "state_counts": {
+      "NOT_YET_SCORED": 475,
+      "NO_TRANSIT_IN_RANGE": 1251,
+      "SCORED": 57300,
+      "SCORED_PARTIAL": 65417
+    },
+    "static_artifact_validation": {
+      "errors": [],
+      "ok": true,
+      "warnings": []
+    },
+    "unresolved_warnings": [
+      "source freshness warning: stale sources: planning_area_boundary (Planning Area Boundaries (MP2019 No Sea)), nparks_tracks (NParks Tracks), nparks_heritage_road_green_buffers (NParks Heritage Road Green Buffers), traffic_signals (Traffic Signals), overhead_bridge_underpass (Pedestrian Overhead Bridge / Underpass), covered_linkway (Covered Linkway), nparks_heritage_trees (NParks Heritage Trees), nparks_nature_ways (NParks Nature Ways), leaf_area_index (NParks Leaf Area Index), bus_stops (Bus Stops), bus_services (Bus Services), bus_routes (Bus Routes); unknown_age sources: overture_addresses_sg_candidate (Overture Maps Addresses \u2014 Singapore candidate); Stale freshness action: report and plan a versioned refresh; do not mutate frozen v1 in place.",
+      "active bundle manifest has non-blocking provenance signals: non-blocking provenance signals: scoring fingerprint snapshots differ only in non-scoring files, record scoring fingerprints differ only in non-scoring files, scoring input changed during run, mixed scoring input digests; verify digest maps before treating it as single-input evidence",
+      "latest cached 2,000-row OneMap walk validation failed: median abs delta 17.647% (max 12.0%), p95 abs delta 80.323% (max 100.0%), missing cache results 0, invalid cache results 1; failing criteria: complete cache coverage, median abs delta threshold, subset thresholds; failing subsets: graph_routed_bus_stop, endpoint_connector, all_valid_cached, endpoint_connector_plausible_onemap_distance, graph_routed_without_endpoint_connector, non_tiny_onemap_walk_gt_20m, graph_routed_bus_stop_plausible_onemap_distance, plausible_onemap_distance, graph_routed_without_endpoint_connector_plausible_onemap_distance"
+    ],
+    "vercel_root_directory": "web",
+    "warning_checks": [
+      "source_freshness",
+      "scoring_fingerprints",
+      "onemap_validation"
+    ]
+  },
+  "warnings": [
+    "source freshness warning: stale sources: planning_area_boundary (Planning Area Boundaries (MP2019 No Sea)), nparks_tracks (NParks Tracks), nparks_heritage_road_green_buffers (NParks Heritage Road Green Buffers), traffic_signals (Traffic Signals), overhead_bridge_underpass (Pedestrian Overhead Bridge / Underpass), covered_linkway (Covered Linkway), nparks_heritage_trees (NParks Heritage Trees), nparks_nature_ways (NParks Nature Ways), leaf_area_index (NParks Leaf Area Index), bus_stops (Bus Stops), bus_services (Bus Services), bus_routes (Bus Routes); unknown_age sources: overture_addresses_sg_candidate (Overture Maps Addresses \u2014 Singapore candidate); Stale freshness action: report and plan a versioned refresh; do not mutate frozen v1 in place.",
+    "active bundle manifest has non-blocking provenance signals: non-blocking provenance signals: scoring fingerprint snapshots differ only in non-scoring files, record scoring fingerprints differ only in non-scoring files, scoring input changed during run, mixed scoring input digests; verify digest maps before treating it as single-input evidence",
+    "latest cached 2,000-row OneMap walk validation failed: median abs delta 17.647% (max 12.0%), p95 abs delta 80.323% (max 100.0%), missing cache results 0, invalid cache results 1; failing criteria: complete cache coverage, median abs delta threshold, subset thresholds; failing subsets: graph_routed_bus_stop, endpoint_connector, all_valid_cached, endpoint_connector_plausible_onemap_distance, graph_routed_without_endpoint_connector, non_tiny_onemap_walk_gt_20m, graph_routed_bus_stop_plausible_onemap_distance, plausible_onemap_distance, graph_routed_without_endpoint_connector_plausible_onemap_distance"
+  ]
+}

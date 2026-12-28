@@ -1,0 +1,149 @@
+{
+  "assertions": {
+    "a_bus_zero_decreases_or_stable": true,
+    "b_no_positive_to_zero_bus_regression": true,
+    "c_median_abs_total_le_5": false,
+    "d_no_missing_from_published": true
+  },
+  "bus_positive_to_zero": 0,
+  "bus_zero_count_new": 0,
+  "bus_zero_count_old": 0,
+  "bus_zero_to_positive": 0,
+  "covered_ratio_max_absdiff": 0.569,
+  "covered_ratio_mismatch_count": 10,
+  "covered_ratio_mismatch_sample": [
+    {
+      "absdiff": 0.25999999999999995,
+      "new": 0.336,
+      "old": 0.596,
+      "postal": "068811"
+    },
+    {
+      "new": 0.02,
+      "old": null,
+      "postal": "079000"
+    },
+    {
+      "absdiff": 0.40399999999999997,
+      "new": 0.016,
+      "old": 0.42,
+      "postal": "089665"
+    },
+    {
+      "new": null,
+      "old": 0.0,
+      "postal": "138538"
+    },
+    {
+      "absdiff": 0.028000000000000025,
+      "new": 0.683,
+      "old": 0.655,
+      "postal": "178882"
+    },
+    {
+      "absdiff": 0.569,
+      "new": 0.897,
+      "old": 0.328,
+      "postal": "189685"
+    },
+    {
+      "new": 0.48,
+      "old": null,
+      "postal": "207663"
+    },
+    {
+      "absdiff": 0.28,
+      "new": 0.0,
+      "old": 0.28,
+      "postal": "348548"
+    },
+    {
+      "new": 0.0,
+      "old": null,
+      "postal": "388700"
+    },
+    {
+      "new": 0.296,
+      "old": null,
+      "postal": "757869"
+    }
+  ],
+  "fallback_records_new": 9,
+  "fallback_records_old": 8,
+  "largest_total_score_changes": [
+    {
+      "abs_delta": 25.099999999999994,
+      "new_total": 77.8,
+      "old_total": 52.7,
+      "postal": "189685"
+    },
+    {
+      "abs_delta": 16.199999999999996,
+      "new_total": 60.6,
+      "old_total": 76.8,
+      "postal": "089665"
+    },
+    {
+      "abs_delta": 15.399999999999999,
+      "new_total": 44.6,
+      "old_total": 60.0,
+      "postal": "138538"
+    },
+    {
+      "abs_delta": 13.200000000000003,
+      "new_total": 58.0,
+      "old_total": 71.2,
+      "postal": "348548"
+    },
+    {
+      "abs_delta": 9.399999999999991,
+      "new_total": 72.4,
+      "old_total": 81.8,
+      "postal": "068811"
+    },
+    {
+      "abs_delta": 5.200000000000003,
+      "new_total": 60.2,
+      "old_total": 55.0,
+      "postal": "388700"
+    },
+    {
+      "abs_delta": 4.5,
+      "new_total": 50.5,
+      "old_total": 55.0,
+      "postal": "207663"
+    },
+    {
+      "abs_delta": 1.3999999999999986,
+      "new_total": 55.0,
+      "old_total": 53.6,
+      "postal": "828837"
+    },
+    {
+      "abs_delta": 1.0999999999999943,
+      "new_total": 87.3,
+      "old_total": 86.2,
+      "postal": "178882"
+    }
+  ],
+  "matched_in_published": 12,
+  "max_abs_total_delta": 25.099999999999994,
+  "median_abs_total_delta": 9.399999999999991,
+  "missing_count": 0,
+  "missing_in_published": [],
+  "new_records_loaded": 12,
+  "new_state_counts": {
+    "SCORED": 7,
+    "SCORED_PARTIAL": 5
+  },
+  "pairs_both_scored": 9,
+  "state_transitions": {
+    "NOT_YET_SCORED->SCORED_PARTIAL": 1,
+    "NO_TRANSIT_IN_RANGE->SCORED": 1,
+    "NO_TRANSIT_IN_RANGE->SCORED_PARTIAL": 1,
+    "SCORED->SCORED_PARTIAL": 1,
+    "SCORED_PARTIAL->SCORED": 1
+  },
+  "task": "phase4_12_records",
+  "totals_changed_rows_gt_1e-9": 9
+}

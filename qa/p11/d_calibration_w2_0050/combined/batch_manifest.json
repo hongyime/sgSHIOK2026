@@ -1,0 +1,99 @@
+{
+  "chunk_count": 2,
+  "networks_by_digest": {
+    "e459daf2085fc291773765c1": {
+      "network_algorithm": "sha256-json-sort-keys-24hex",
+      "networks": [
+        {
+          "path": "processed\\network_island.parquet",
+          "row_count": 896830,
+          "sha256": "19f3b55847cd1ad74878cdec580f07f5cc3110d1eb252b5b1ffe4c5c38b4ab65"
+        }
+      ],
+      "total_rows": 896830
+    }
+  },
+  "ok": true,
+  "records": 50,
+  "scoring_fingerprints_by_digest": {
+    "1e312a49f13cdc8a42902b1e": {
+      "pipeline\\bus.py": "6134d0a40ea0f22042523604ae7ce117203a750c58760107ad9ae63336813573",
+      "pipeline\\bus_arrivals.py": "105953816ead1fa685714d659cd48d587fa9e06ad6b7e08a0f81c62068c00c6b",
+      "pipeline\\config\\params.yaml": "a05e9e9aac805de4a12217214ee574f6dc8813054d2fa8993a73e7d649bb1ce1",
+      "pipeline\\config\\weights.yaml": "5c62ac5f62e91f777a82f0dfa98eafba11ef47500c9f7822a81a31eae7d2cbec",
+      "pipeline\\connector_candidates.py": "84ecba57d6480b766f4bca655dea3d1d9b86eade5e13fdd3e5a596d242a48e55",
+      "pipeline\\export.py": "86ce19db3bcafa8e2dc9f439ed1ff08f8d98bdf111f3a02f8f121e8d0b65b14b",
+      "pipeline\\fetch.py": "d4907049095fa6c46171f8748d1b8a490ece27acc14cde3a300bdb07c017e8e7",
+      "pipeline\\geocode.py": "dd11f23f8a854a37069a8481d8585585c008045aab4a2f85be1075a8ff4b8f41",
+      "pipeline\\geocode_universe.py": "c377aa696dc51085d7bc4a32724e77e830ec31fb61966ba4381dddbf413e2b0b",
+      "pipeline\\network.py": "b4530c4f448ccea121c6f395ced5a9967017dd2f717c12b99c7a0d4312370c88",
+      "pipeline\\osm_tags.py": "cfdee9e89f58b96b075ba8e0aae421fabe0fef7daaa1ffc3f686d0546cb92be5",
+      "pipeline\\postal_universe.py": "6c07bd1a094cb2f94480f64c89f41e470ce0a4f1decf0aee25ce262beed8f672",
+      "pipeline\\routing.py": "3d16db9f83b0bf566844570217044a2adbda968d3e7a25b586cd5ebb1b18694c",
+      "pipeline\\score_batch.py": "28dc5bc769744a993e26d1d03c70a6abe677eaf20a42d12ffd848a668a0776d0",
+      "pipeline\\scoring.py": "255b4a225a625848e150673b01bccfbc679eea668a254667a9b01c2179bf610c",
+      "pipeline\\scoring_integration.py": "29a24ee7f4613c811f4418ae3b8fdb0b28407d33ca51818fa216cfff2006e84d",
+      "pipeline\\shade.py": "493e5c96db973687ffb5095741fdcac27f6ff928f852189aebf9060fc71b472a",
+      "run.py": "2cd24279208230165927dd86e7ed035a9369808c252b4a3f23807db5486b713f"
+    }
+  },
+  "scoring_inputs_by_digest": {
+    "65e854f32789404586589357": {
+      "inputs": [
+        {
+          "path": "qa\\p11\\d_calibration_w2_0050\\partitions\\part01_of02.parquet",
+          "row_count": 25,
+          "sha256": "079fe0c1971122bfa5532e387e5df31a337514f1c752469b7f67e243773856d4"
+        }
+      ],
+      "scoring_input_algorithm": "sha256-json-sort-keys-24hex",
+      "total_rows": 25
+    },
+    "f222a679eee23c36b9201a2f": {
+      "inputs": [
+        {
+          "path": "qa\\p11\\d_calibration_w2_0050\\partitions\\part02_of02.parquet",
+          "row_count": 25,
+          "sha256": "903205a464afd9655c34c4d0db300872c5d474a21a085b4039efb425b55b7f92"
+        }
+      ],
+      "scoring_input_algorithm": "sha256-json-sort-keys-24hex",
+      "total_rows": 25
+    }
+  },
+  "scoring_provenance_at_start": {
+    "git": {
+      "commit": "3ae01f1014e2d9c26c5b0704cadffa2ed46531f7",
+      "dirty": false,
+      "dirty_paths": []
+    },
+    "network_digest": "e459daf2085fc291773765c1",
+    "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+    "scoring_fingerprints": {
+      "pipeline\\bus.py": "6134d0a40ea0f22042523604ae7ce117203a750c58760107ad9ae63336813573",
+      "pipeline\\bus_arrivals.py": "105953816ead1fa685714d659cd48d587fa9e06ad6b7e08a0f81c62068c00c6b",
+      "pipeline\\config\\params.yaml": "a05e9e9aac805de4a12217214ee574f6dc8813054d2fa8993a73e7d649bb1ce1",
+      "pipeline\\config\\weights.yaml": "5c62ac5f62e91f777a82f0dfa98eafba11ef47500c9f7822a81a31eae7d2cbec",
+      "pipeline\\connector_candidates.py": "84ecba57d6480b766f4bca655dea3d1d9b86eade5e13fdd3e5a596d242a48e55",
+      "pipeline\\export.py": "86ce19db3bcafa8e2dc9f439ed1ff08f8d98bdf111f3a02f8f121e8d0b65b14b",
+      "pipeline\\fetch.py": "d4907049095fa6c46171f8748d1b8a490ece27acc14cde3a300bdb07c017e8e7",
+      "pipeline\\geocode.py": "dd11f23f8a854a37069a8481d8585585c008045aab4a2f85be1075a8ff4b8f41",
+      "pipeline\\geocode_universe.py": "c377aa696dc51085d7bc4a32724e77e830ec31fb61966ba4381dddbf413e2b0b",
+      "pipeline\\network.py": "b4530c4f448ccea121c6f395ced5a9967017dd2f717c12b99c7a0d4312370c88",
+      "pipeline\\osm_tags.py": "cfdee9e89f58b96b075ba8e0aae421fabe0fef7daaa1ffc3f686d0546cb92be5",
+      "pipeline\\postal_universe.py": "6c07bd1a094cb2f94480f64c89f41e470ce0a4f1decf0aee25ce262beed8f672",
+      "pipeline\\routing.py": "3d16db9f83b0bf566844570217044a2adbda968d3e7a25b586cd5ebb1b18694c",
+      "pipeline\\score_batch.py": "28dc5bc769744a993e26d1d03c70a6abe677eaf20a42d12ffd848a668a0776d0",
+      "pipeline\\scoring.py": "255b4a225a625848e150673b01bccfbc679eea668a254667a9b01c2179bf610c",
+      "pipeline\\scoring_integration.py": "29a24ee7f4613c811f4418ae3b8fdb0b28407d33ca51818fa216cfff2006e84d",
+      "pipeline\\shade.py": "493e5c96db973687ffb5095741fdcac27f6ff928f852189aebf9060fc71b472a",
+      "run.py": "2cd24279208230165927dd86e7ed035a9369808c252b4a3f23807db5486b713f"
+    },
+    "scoring_input_digest": "65e854f32789404586589357"
+  },
+  "state_counts": {
+    "NO_TRANSIT_IN_RANGE": 5,
+    "SCORED": 44,
+    "SCORED_PARTIAL": 1
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "bundle": "generated_20261010_full_rescore_phase4_merged",
+  "checks": {
+    "artifact_validation": {
+      "ok": true,
+      "overlay": {
+        "artifact_dir": "C:\\sgSHIOK2026\\tmp\\vercel_source_0e4e47e80825498596b96d18e21adbb2\\web\\public\\data\\lamp_posts_v1",
+        "h3_resolution": 8,
+        "local_tile_bytes": 3026077,
+        "manifest_path": "C:\\sgSHIOK2026\\tmp\\vercel_source_0e4e47e80825498596b96d18e21adbb2\\web\\public\\data\\lamp_posts_v1\\manifest.json",
+        "missing_tile_count": 0,
+        "missing_tiles_sample": [],
+        "ok": true,
+        "point_count": 126144,
+        "size_mismatch_count": 0,
+        "size_mismatches_sample": [],
+        "source_bytes": 41907845,
+        "source_sha256": "2b552c1429aaf93c544209df3da68838d708a78ec5ae86dcd2852c10b0589f29",
+        "state": "passed",
+        "tile_bytes": 3026077,
+        "tile_count": 700,
+        "tile_index_count": 700,
+        "warning": null
+      },
+      "static": {
+        "errors": [],
+        "file_count": 6296,
+        "geometry_postals": 122717,
+        "geometry_postals_with_route_segments": 122717,
+        "indexed_postals": 124443,
+        "input_dir": "C:\\sgSHIOK2026\\tmp\\vercel_source_0e4e47e80825498596b96d18e21adbb2\\web\\public\\data\\generated_20261010_full_rescore_phase4_merged",
+        "ok": true,
+        "score_prefixes": 542,
+        "transit_features": 6011,
+        "warnings": []
+      }
+    },
+    "input_identity": {
+      "filesVerified": 7223,
+      "generatedFilePolicy": [
+        "web/next-env.d.ts",
+        "web/tsconfig.tsbuildinfo"
+      ],
+      "generatedTreePolicy": [
+        "web/.next",
+        "web/node_modules"
+      ],
+      "ok": true,
+      "releaseManifestSha256": "d493768ece57859afcb63adbf89963c17fa1decadaefadcaeab010b29d33e1d4",
+      "sourceRevision": "f6a0376ac30de1ef4a90cf13f42f8c815333c99c",
+      "stageRoot": "C:\\sgSHIOK2026\\tmp\\vercel_source_0e4e47e80825498596b96d18e21adbb2",
+      "status": "verified_not_deployed"
+    },
+    "npm_audit": {
+      "cleanup_complete": null,
+      "error": null,
+      "ok": true,
+      "returncode": 0,
+      "vulnerability_count": 0
+    },
+    "remote_configuration": {
+      "ok": true,
+      "outputDirectory": null,
+      "production_variable_keys_checked": [],
+      "project": {
+        "accountId": "team_ARK7HKobyCMp0PCArQTLxbz6",
+        "framework": "nextjs",
+        "id": "prj_y6GIQUdEyXXmtg3UTWkcJECKHdEE",
+        "name": "sgshiok",
+        "rootDirectory": "web"
+      }
+    },
+    "web_tests": {
+      "cleanup_complete": null,
+      "error": null,
+      "ok": false,
+      "returncode": 1
+    }
+  },
+  "deploy_executed": false,
+  "deploy_source_dir": "C:\\sgSHIOK2026\\tmp\\vercel_source_0e4e47e80825498596b96d18e21adbb2",
+  "errors": [
+    "web_tests failed"
+  ],
+  "failed_step": "web_tests",
+  "mode": "production",
+  "ok": false,
+  "overlay": "lamp_posts_v1",
+  "production_smoke_verified": false,
+  "ready_to_submit": false,
+  "release_manifest_sha256": "d493768ece57859afcb63adbf89963c17fa1decadaefadcaeab010b29d33e1d4",
+  "source_revision": "f6a0376ac30de1ef4a90cf13f42f8c815333c99c",
+  "state": "blocked_before_submission",
+  "target": {
+    "project": "sgshiok",
+    "scope": "theprawnvercel"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-09-09T00:00:00+00:00",
+  "catalogSha256": "37e1cd125bd1a8e1de103e515052b3c92954fb4d9163be894295600c6f5d4f32",
+  "baselineMeaning": "Fixture input metadata only",
+  "stateRestored": false,
+  "previousStateSha256": null,
+  "noticeDelivery": "not_configured",
+  "sources": [
+    {
+      "key": "rail",
+      "name": "Rail",
+      "adapter": "datagov_metadata",
+      "result": {
+        "outcome": "observed",
+        "attempted": true,
+        "statusCode": 200,
+        "metadata": {
+          "kind": "catalogue_revision",
+          "publisherUpdatedAt": "2026-08-01T00:00:00+00:00",
+          "etag": null,
+          "identity": "c511df975b8821d69003084e6ea3b1f70ce18afb872e54478bd9c6b78928ecc9"
+        }
+      },
+      "state": {
+        "version": 1,
+        "sourceKey": "rail",
+        "sourceContext": "f731c9cc3e632a54923c8512555ff0d65a4bfe4737b00ad10b81d3842fb68577",
+        "evaluatedAt": "2026-09-09T00:00:00Z",
+        "lastAttemptAt": "2026-09-09T00:00:00Z",
+        "lastSuccessfulCheckAt": "2026-09-09T00:00:00Z",
+        "availability": "available",
+        "availabilityReason": null,
+        "statusCode": 200,
+        "retryAt": null,
+        "freshness": {
+          "status": "stale",
+          "publisherUpdatedAt": "2025-01-01T00:00:00Z",
+          "ageDays": 616.0,
+          "staleAfterDays": 120
+        },
+        "observedFreshness": {
+          "status": "current",
+          "publisherUpdatedAt": "2026-08-01T00:00:00Z",
+          "ageDays": 39.0,
+          "staleAfterDays": 120
+        },
+        "latestObservation": {
+          "identity": "c511df975b8821d69003084e6ea3b1f70ce18afb872e54478bd9c6b78928ecc9",
+          "publisherUpdatedAt": "2026-08-01T00:00:00Z",
+          "kind": "catalogue_revision",
+          "etag": null,
+          "observedAt": "2026-09-09T00:00:00Z"
+        },
+        "lastKnownRevision": {
+          "identity": "c511df975b8821d69003084e6ea3b1f70ce18afb872e54478bd9c6b78928ecc9",
+          "publisherUpdatedAt": "2026-08-01T00:00:00Z",
+          "kind": "catalogue_revision",
+          "etag": null,
+          "observedAt": "2026-09-09T00:00:00Z"
+        },
+        "comparison": "first_observation",
+        "priorStateInvalid": false,
+        "episode": 1,
+        "conditionId": "4f0e8d9b3eaf23a4055764e2b8df898cebfb3d66d2c24d96fa27525e6e01ad95",
+        "pendingNotices": [
+          {
+            "id": "rail:1:4f0e8d9b3eaf23a4055764e2b8df898cebfb3d66d2c24d96fa27525e6e01ad95",
+            "sourceKey": "rail",
+            "episode": 1,
+            "kind": "action",
+            "reasons": [
+              "baseline_stale"
+            ],
+            "createdAt": "2026-09-09T00:00:00Z"
+          }
+        ],
+        "lastAcknowledgedAt": null
+      }
+    }
+  ],
+  "bounds": {
+    "maxRequests": 24,
+    "maxSeconds": 300,
+    "maxBytesPerResponse": 262144,
+    "requestSeconds": 10,
+    "perHostIntervalSeconds": 13
+  },
+  "finishedAt": "2026-09-09T00:00:00+00:00",
+  "elapsedSeconds": 0.031000000002677552,
+  "transport": {
+    "requests": 1,
+    "bodyBytes": 0,
+    "responses": []
+  },
+  "pendingNotices": [
+    {
+      "id": "rail:1:4f0e8d9b3eaf23a4055764e2b8df898cebfb3d66d2c24d96fa27525e6e01ad95",
+      "sourceKey": "rail",
+      "episode": 1,
+      "kind": "action",
+      "reasons": [
+        "baseline_stale"
+      ],
+      "createdAt": "2026-09-09T00:00:00Z"
+    }
+  ],
+  "counts": {
+    "sources": 1,
+    "attempted": 1,
+    "outcomes": {
+      "observed": 1
+    }
+  },
+  "checkCompleted": true,
+  "integrity": {
+    "status": "ok",
+    "before": {
+      "pipeline/config/sources.yaml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "raw/manifest.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "after": {
+      "pipeline/config/sources.yaml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "raw/manifest.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  },
+  "persistence": {
+    "status": "verified",
+    "stateSha256": "1ef30f9c97150e14d7dd6dbc9c21039d2a0de7fbce03efca8fb3efce0b531701"
+  },
+  "exitCode": 1,
+  "runStatus": "attention_required"
+}

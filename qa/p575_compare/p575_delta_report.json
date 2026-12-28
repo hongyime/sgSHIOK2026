@@ -1,0 +1,48 @@
+{
+  "assertions": {
+    "a_bus_zero_decreases": true,
+    "b_covered_ratio_stable": false,
+    "c_median_abs_total_le_5": true
+  },
+  "bus_positive_to_zero": 0,
+  "bus_zero_count_new": 174,
+  "bus_zero_count_old": 208,
+  "bus_zero_to_positive": 34,
+  "covered_ratio_max_absdiff": 0.097,
+  "covered_ratio_mismatch_count": 3,
+  "covered_ratio_mismatch_sample": [
+    {
+      "absdiff": 0.097,
+      "new": 0.304,
+      "old": 0.207,
+      "postal": "018936"
+    },
+    {
+      "absdiff": 0.04200000000000001,
+      "new": 0.25,
+      "old": 0.208,
+      "postal": "058841"
+    },
+    {
+      "new": null,
+      "old": 0.73,
+      "postal": "059804"
+    }
+  ],
+  "fallback_records_new": 692,
+  "fallback_records_old": 695,
+  "matched_in_published": 1200,
+  "max_abs_total_delta": 22.799999999999997,
+  "median_abs_total_delta": 0.0,
+  "missing_count": 0,
+  "missing_in_published": [],
+  "newly_routed_from_zero_no_fallback": 23,
+  "pairs_both_scored": 1199,
+  "state_transitions": {
+    "SCORED->NO_TRANSIT_IN_RANGE": 1
+  },
+  "still_fallback_and_zero": 146,
+  "subset_size": 1200,
+  "task": "P575",
+  "totals_changed_rows_gt_1e-9": 46
+}

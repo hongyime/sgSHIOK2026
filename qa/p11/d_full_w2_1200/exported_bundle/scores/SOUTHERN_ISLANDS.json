@@ -1,0 +1,5898 @@
+[
+  {
+    "best_node": null,
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": null,
+    "paths": null,
+    "postal": "009901",
+    "provenance": {
+      "access_zero_credit_m": 1200.0,
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 0
+      },
+      "manifest": "raw/manifest.json",
+      "nearest_routed_m": 3330.4,
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 4.8,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "reason": "all_routed_transit_candidates_beyond_access_range",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 6,
+        "candidate_scores": 1,
+        "nearest_routed_m": 3330.4,
+        "route_results": 1,
+        "routes_within_access_range": 0
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 0,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "state": "NO_TRANSIT_IN_RANGE",
+    "subscores": null,
+    "total": null
+  },
+  {
+    "best_node": {
+      "exit": "14529",
+      "name": "Opp Village Hotel",
+      "routed_m": null,
+      "snap_distance_m": 13.3,
+      "station": "Opp Village Hotel",
+      "straight_line_m": 229.5,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 201.1,
+        "geometry_ref": "098008_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.523,
+          "detour_pct": 2.7,
+          "shade_ratio": 0.0,
+          "sheltered_m": 338.3,
+          "shortest_m": 329.5
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 229.5,
+        "geometry_ref": "098008_bus:14529",
+        "node_id": "bus:14529",
+        "node_name": "Opp Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 229.5,
+          "shortest_m": 229.5
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 249.3,
+        "geometry_ref": "098008_bus:14521",
+        "node_id": "bus:14521",
+        "node_name": "Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 249.3,
+          "shortest_m": 249.3
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [],
+    "paths": {
+      "detour_pct": 0.0,
+      "routing_type": "direct_bus_fallback_unrouted",
+      "sheltered_m": 229.5,
+      "shortest_m": 229.5
+    },
+    "postal": "098008",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 3
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 2,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 2,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 6.0,
+        "candidate_count": 2,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 229.5,
+        "nearest_graph_routed_m": 595.3,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 2
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 49.6,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 9,
+        "candidate_scores": 4,
+        "nearest_routed_m": 271.9,
+        "route_results": 4,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14529",
+          "name": "Opp Village Hotel",
+          "routed_m": null,
+          "snap_distance_m": 13.3,
+          "station": "Opp Village Hotel",
+          "straight_line_m": 229.5,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 229.5,
+          "shortest_m": 229.5
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 69.2,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 48.8
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14529",
+          "name": "Opp Village Hotel",
+          "routed_m": null,
+          "snap_distance_m": 13.3,
+          "station": "Opp Village Hotel",
+          "straight_line_m": 229.5,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 229.5,
+          "shortest_m": 229.5
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 69.2,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 48.8
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED_PARTIAL",
+    "subscores": {
+      "access": 100.0,
+      "bus": 69.2,
+      "crossing": null,
+      "heat": null,
+      "rain": null
+    },
+    "total": 48.8
+  },
+  {
+    "best_node": null,
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": null,
+    "paths": null,
+    "postal": "098027",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 0
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_resnap": {
+        "max_distance_m": 50.0,
+        "reason": "no_transit_reachable_component_within_resnap_cap"
+      },
+      "origin_snap_distance_m": 48.3,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "reason": "transit_candidates_graph_disconnected",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 9,
+        "candidate_scores": 0,
+        "nearest_routed_m": null,
+        "route_results": 0,
+        "routes_within_access_range": 0
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 0,
+        "mrt_lrt_exit_candidates": 9
+      }
+    },
+    "state": "NO_TRANSIT_IN_RANGE",
+    "subscores": null,
+    "total": null
+  },
+  {
+    "best_node": null,
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": null,
+    "paths": null,
+    "postal": "098028",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 0
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_resnap": {
+        "max_distance_m": 50.0,
+        "reason": "no_transit_reachable_component_within_resnap_cap"
+      },
+      "origin_snap_distance_m": 33.3,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "reason": "transit_candidates_graph_disconnected",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 9,
+        "candidate_scores": 0,
+        "nearest_routed_m": null,
+        "route_results": 0,
+        "routes_within_access_range": 0
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 0,
+        "mrt_lrt_exit_candidates": 9
+      }
+    },
+    "state": "NO_TRANSIT_IN_RANGE",
+    "subscores": null,
+    "total": null
+  },
+  {
+    "best_node": {
+      "exit": "14539",
+      "name": "Beach Stn Ter",
+      "routed_m": null,
+      "snap_distance_m": 7.9,
+      "station": "Beach Stn Ter",
+      "straight_line_m": 110.1,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 110.1,
+        "geometry_ref": "098033_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 110.1,
+          "shortest_m": 110.1
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [],
+    "paths": {
+      "detour_pct": 0.0,
+      "routing_type": "direct_bus_fallback_unrouted",
+      "sheltered_m": 110.1,
+      "shortest_m": 110.1
+    },
+    "postal": "098033",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 3.061,
+        "nearest_routed_m": 204.7,
+        "routed_stop_count": 1,
+        "service_count": 2,
+        "straight_line_stop_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 3.061,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 110.1,
+        "nearest_graph_routed_m": 231.7,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 19.1,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 2,
+        "nearest_routed_m": 204.7,
+        "route_results": 2,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": null,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 110.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 110.1,
+          "shortest_m": 110.1
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 53.4
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": null,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 110.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 110.1,
+          "shortest_m": 110.1
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 53.4
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED_PARTIAL",
+    "subscores": {
+      "access": 100.0,
+      "bus": 91.8,
+      "crossing": null,
+      "heat": null,
+      "rain": null
+    },
+    "total": 53.4
+  },
+  {
+    "best_node": {
+      "exit": "14529",
+      "name": "Opp Village Hotel",
+      "routed_m": null,
+      "snap_distance_m": 13.3,
+      "station": "Opp Village Hotel",
+      "straight_line_m": 254.8,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 254.8,
+        "geometry_ref": "098034_bus:14529",
+        "node_id": "bus:14529",
+        "node_name": "Opp Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 254.8,
+          "shortest_m": 254.8
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 291.8,
+        "geometry_ref": "098034_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.65,
+          "detour_pct": 1.3,
+          "shade_ratio": 0.0,
+          "sheltered_m": 421.2,
+          "shortest_m": 416.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [],
+    "paths": {
+      "detour_pct": 0.0,
+      "routing_type": "direct_bus_fallback_unrouted",
+      "sheltered_m": 254.8,
+      "shortest_m": 254.8
+    },
+    "postal": "098034",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 2
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 1,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 2,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 6.0,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 254.8,
+        "nearest_graph_routed_m": 514.6,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 22.3,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 8,
+        "candidate_scores": 3,
+        "nearest_routed_m": 385.7,
+        "route_results": 3,
+        "routes_within_access_range": 2
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14529",
+          "name": "Opp Village Hotel",
+          "routed_m": null,
+          "snap_distance_m": 13.3,
+          "station": "Opp Village Hotel",
+          "straight_line_m": 254.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 254.8,
+          "shortest_m": 254.8
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 69.2,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 48.8
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14529",
+          "name": "Opp Village Hotel",
+          "routed_m": null,
+          "snap_distance_m": 13.3,
+          "station": "Opp Village Hotel",
+          "straight_line_m": 254.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 254.8,
+          "shortest_m": 254.8
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 69.2,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 48.8
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED_PARTIAL",
+    "subscores": {
+      "access": 100.0,
+      "bus": 69.2,
+      "crossing": null,
+      "heat": null,
+      "rain": null
+    },
+    "total": 48.8
+  },
+  {
+    "best_node": {
+      "exit": "14529",
+      "name": "Opp Village Hotel",
+      "routed_m": 568.2,
+      "snap_distance_m": 13.3,
+      "station": "Opp Village Hotel",
+      "straight_line_m": 300.6,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 300.6,
+        "geometry_ref": "098035_bus:14529",
+        "node_id": "bus:14529",
+        "node_name": "Opp Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.07,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 568.2,
+          "shortest_m": 568.2
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25044, 103.82135",
+        "len_m": 18.8,
+        "location": {
+          "lat": 1.250437,
+          "lon": 103.821347
+        }
+      },
+      {
+        "label": "exposed gap near 1.25193, 103.82138",
+        "len_m": 496.2,
+        "location": {
+          "lat": 1.251933,
+          "lon": 103.821383
+        }
+      },
+      {
+        "label": "exposed gap near 1.25328, 103.82120",
+        "len_m": 13.3,
+        "location": {
+          "lat": 1.253283,
+          "lon": 103.821197
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 39.8,
+      "covered_ratio": 0.07,
+      "destination_snap_connector_m": 13.3,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 32.1,
+      "heat_comfort_m": 39.8,
+      "heat_comfort_ratio": 0.07,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 18.8,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 568.2,
+      "shortest_covered_ratio": 0.07,
+      "shortest_m": 568.2,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098035",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 1
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 18.8,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 2,
+        "nearest_routed_m": 536.1,
+        "route_results": 2,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14529",
+          "name": "Opp Village Hotel",
+          "routed_m": 568.2,
+          "snap_distance_m": 13.3,
+          "station": "Opp Village Hotel",
+          "straight_line_m": 300.6,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25044, 103.82135",
+            "len_m": 18.8,
+            "location": {
+              "lat": 1.250437,
+              "lon": 103.821347
+            }
+          },
+          {
+            "label": "exposed gap near 1.25193, 103.82138",
+            "len_m": 496.2,
+            "location": {
+              "lat": 1.251933,
+              "lon": 103.821383
+            }
+          },
+          {
+            "label": "exposed gap near 1.25328, 103.82120",
+            "len_m": 13.3,
+            "location": {
+              "lat": 1.253283,
+              "lon": 103.821197
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 39.8,
+          "covered_ratio": 0.07,
+          "destination_snap_connector_m": 13.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 32.1,
+          "heat_comfort_m": 39.8,
+          "heat_comfort_ratio": 0.07,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 18.8,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 568.2,
+          "shortest_covered_ratio": 0.07,
+          "shortest_m": 568.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 74.8,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 7.0,
+          "rain": 7.0
+        },
+        "total": 34.0
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14529",
+          "name": "Opp Village Hotel",
+          "routed_m": 568.2,
+          "snap_distance_m": 13.3,
+          "station": "Opp Village Hotel",
+          "straight_line_m": 300.6,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25044, 103.82135",
+            "len_m": 18.8,
+            "location": {
+              "lat": 1.250437,
+              "lon": 103.821347
+            }
+          },
+          {
+            "label": "exposed gap near 1.25193, 103.82138",
+            "len_m": 496.2,
+            "location": {
+              "lat": 1.251933,
+              "lon": 103.821383
+            }
+          },
+          {
+            "label": "exposed gap near 1.25328, 103.82120",
+            "len_m": 13.3,
+            "location": {
+              "lat": 1.253283,
+              "lon": 103.821197
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 39.8,
+          "covered_ratio": 0.07,
+          "destination_snap_connector_m": 13.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 32.1,
+          "heat_comfort_m": 39.8,
+          "heat_comfort_ratio": 0.07,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 18.8,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 568.2,
+          "shortest_covered_ratio": 0.07,
+          "shortest_m": 568.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 74.8,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 7.0,
+          "rain": 7.0
+        },
+        "total": 34.0
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 74.8,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 7.0,
+      "rain": 7.0
+    },
+    "total": 34.0
+  },
+  {
+    "best_node": {
+      "exit": "Exit A",
+      "name": "HARBOURFRONT MRT STATION Exit A",
+      "routed_m": 915.1,
+      "snap_distance_m": 6.7,
+      "station": "HARBOURFRONT MRT STATION",
+      "straight_line_m": 755.8,
+      "type": "mrt_lrt_exit"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 755.8,
+        "geometry_ref": "098072_mrt:21599",
+        "node_id": "mrt:21599",
+        "node_name": "HARBOURFRONT MRT STATION Exit A",
+        "node_type": "mrt_lrt_exit",
+        "paths": {
+          "covered_ratio": 0.025,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 915.1,
+          "shortest_m": 915.1
+        },
+        "route_trust": "graph_routed_mrt_lrt_exit",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.26120, 103.82363",
+        "len_m": 670.5,
+        "location": {
+          "lat": 1.261204,
+          "lon": 103.823633
+        }
+      },
+      {
+        "label": "exposed gap near 1.26497, 103.82333",
+        "len_m": 221.4,
+        "location": {
+          "lat": 1.264972,
+          "lon": 103.823334
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 23.2,
+      "covered_ratio": 0.025,
+      "destination_snap_connector_m": 6.7,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 55.1,
+      "heat_comfort_m": 23.2,
+      "heat_comfort_ratio": 0.025,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 48.4,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 915.1,
+      "shortest_covered_ratio": 0.025,
+      "shortest_m": 915.1,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098072",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 0
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 48.4,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 6,
+        "candidate_scores": 1,
+        "nearest_routed_m": 859.9,
+        "route_results": 1,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 0,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "HARBOURFRONT MRT STATION Exit A",
+          "routed_m": 915.1,
+          "snap_distance_m": 6.7,
+          "station": "HARBOURFRONT MRT STATION",
+          "straight_line_m": 755.8,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.26120, 103.82363",
+            "len_m": 670.5,
+            "location": {
+              "lat": 1.261204,
+              "lon": 103.823633
+            }
+          },
+          {
+            "label": "exposed gap near 1.26497, 103.82333",
+            "len_m": 221.4,
+            "location": {
+              "lat": 1.264972,
+              "lon": 103.823334
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 23.2,
+          "covered_ratio": 0.025,
+          "destination_snap_connector_m": 6.7,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 55.1,
+          "heat_comfort_m": 23.2,
+          "heat_comfort_ratio": 0.025,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 48.4,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 915.1,
+          "shortest_covered_ratio": 0.025,
+          "shortest_m": 915.1,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 28.5,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 2.5,
+          "rain": 2.5
+        },
+        "total": 16.0
+      },
+      "bus": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "HARBOURFRONT MRT STATION Exit A",
+          "routed_m": 915.1,
+          "snap_distance_m": 6.7,
+          "station": "HARBOURFRONT MRT STATION",
+          "straight_line_m": 755.8,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.26120, 103.82363",
+            "len_m": 670.5,
+            "location": {
+              "lat": 1.261204,
+              "lon": 103.823633
+            }
+          },
+          {
+            "label": "exposed gap near 1.26497, 103.82333",
+            "len_m": 221.4,
+            "location": {
+              "lat": 1.264972,
+              "lon": 103.823334
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 23.2,
+          "covered_ratio": 0.025,
+          "destination_snap_connector_m": 6.7,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 55.1,
+          "heat_comfort_m": 23.2,
+          "heat_comfort_ratio": 0.025,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 48.4,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 915.1,
+          "shortest_covered_ratio": 0.025,
+          "shortest_m": 915.1,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 28.5,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 2.5,
+          "rain": 2.5
+        },
+        "total": 16.0
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 28.5,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 2.5,
+      "rain": 2.5
+    },
+    "total": 16.0
+  },
+  {
+    "best_node": {
+      "exit": "14519",
+      "name": "Resorts World Sentosa",
+      "routed_m": null,
+      "snap_distance_m": 39.3,
+      "station": "Resorts World Sentosa",
+      "straight_line_m": 185.5,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 185.5,
+        "geometry_ref": "098137_bus:14519",
+        "node_id": "bus:14519",
+        "node_name": "Resorts World Sentosa",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 185.5,
+          "shortest_m": 185.5
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [],
+    "paths": {
+      "detour_pct": 0.0,
+      "routing_type": "direct_bus_fallback_unrouted",
+      "sheltered_m": 185.5,
+      "shortest_m": 185.5
+    },
+    "postal": "098137",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 6.25,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 185.5,
+        "nearest_graph_routed_m": 510.5,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 38.5,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 2,
+        "nearest_routed_m": 432.7,
+        "route_results": 2,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14519",
+          "name": "Resorts World Sentosa",
+          "routed_m": null,
+          "snap_distance_m": 39.3,
+          "station": "Resorts World Sentosa",
+          "straight_line_m": 185.5,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 185.5,
+          "shortest_m": 185.5
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 48.5
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14519",
+          "name": "Resorts World Sentosa",
+          "routed_m": null,
+          "snap_distance_m": 39.3,
+          "station": "Resorts World Sentosa",
+          "straight_line_m": 185.5,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [],
+        "paths": {
+          "detour_pct": 0.0,
+          "routing_type": "direct_bus_fallback_unrouted",
+          "sheltered_m": 185.5,
+          "shortest_m": 185.5
+        },
+        "state": "SCORED_PARTIAL",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": null,
+          "heat": null,
+          "rain": null
+        },
+        "total": 48.5
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED_PARTIAL",
+    "subscores": {
+      "access": 100.0,
+      "bus": 67.3,
+      "crossing": null,
+      "heat": null,
+      "rain": null
+    },
+    "total": 48.5
+  },
+  {
+    "best_node": {
+      "exit": "14519",
+      "name": "Resorts World Sentosa",
+      "routed_m": 166.5,
+      "snap_distance_m": 39.3,
+      "station": "Resorts World Sentosa",
+      "straight_line_m": 100.7,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 100.7,
+        "geometry_ref": "098138_bus:14519",
+        "node_id": "bus:14519",
+        "node_name": "Resorts World Sentosa",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.542,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 166.5,
+          "shortest_m": 166.5
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25629, 103.82010",
+        "len_m": 20.8,
+        "location": {
+          "lat": 1.256293,
+          "lon": 103.820103
+        }
+      },
+      {
+        "label": "exposed gap near 1.25650, 103.82073",
+        "len_m": 55.5,
+        "location": {
+          "lat": 1.256498,
+          "lon": 103.820731
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 90.2,
+      "covered_ratio": 0.542,
+      "destination_snap_connector_m": 39.3,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 60.1,
+      "heat_comfort_m": 90.2,
+      "heat_comfort_ratio": 0.542,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 20.8,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 166.5,
+      "shortest_covered_ratio": 0.542,
+      "shortest_m": 166.5,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098138",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 6.25,
+        "nearest_routed_m": 106.4,
+        "routed_stop_count": 1,
+        "service_count": 1,
+        "straight_line_stop_count": 1
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 20.8,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 2,
+        "nearest_routed_m": 106.4,
+        "route_results": 2,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14519",
+          "name": "Resorts World Sentosa",
+          "routed_m": 166.5,
+          "snap_distance_m": 39.3,
+          "station": "Resorts World Sentosa",
+          "straight_line_m": 100.7,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25629, 103.82010",
+            "len_m": 20.8,
+            "location": {
+              "lat": 1.256293,
+              "lon": 103.820103
+            }
+          },
+          {
+            "label": "exposed gap near 1.25650, 103.82073",
+            "len_m": 55.5,
+            "location": {
+              "lat": 1.256498,
+              "lon": 103.820731
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 90.2,
+          "covered_ratio": 0.542,
+          "destination_snap_connector_m": 39.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 60.1,
+          "heat_comfort_m": 90.2,
+          "heat_comfort_ratio": 0.542,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 20.8,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 166.5,
+          "shortest_covered_ratio": 0.542,
+          "shortest_m": 166.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 54.2,
+          "rain": 54.2
+        },
+        "total": 75.1
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14519",
+          "name": "Resorts World Sentosa",
+          "routed_m": 166.5,
+          "snap_distance_m": 39.3,
+          "station": "Resorts World Sentosa",
+          "straight_line_m": 100.7,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25629, 103.82010",
+            "len_m": 20.8,
+            "location": {
+              "lat": 1.256293,
+              "lon": 103.820103
+            }
+          },
+          {
+            "label": "exposed gap near 1.25650, 103.82073",
+            "len_m": 55.5,
+            "location": {
+              "lat": 1.256498,
+              "lon": 103.820731
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 90.2,
+          "covered_ratio": 0.542,
+          "destination_snap_connector_m": 39.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 60.1,
+          "heat_comfort_m": 90.2,
+          "heat_comfort_ratio": 0.542,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 20.8,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 166.5,
+          "shortest_covered_ratio": 0.542,
+          "shortest_m": 166.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 54.2,
+          "rain": 54.2
+        },
+        "total": 75.1
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 67.3,
+      "crossing": 100.0,
+      "heat": 54.2,
+      "rain": 54.2
+    },
+    "total": 75.1
+  },
+  {
+    "best_node": {
+      "exit": "14519",
+      "name": "Resorts World Sentosa",
+      "routed_m": 147.6,
+      "snap_distance_m": 39.3,
+      "station": "Resorts World Sentosa",
+      "straight_line_m": 133.2,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 133.2,
+        "geometry_ref": "098141_bus:14519",
+        "node_id": "bus:14519",
+        "node_name": "Resorts World Sentosa",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.571,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 147.6,
+          "shortest_m": 147.6
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 220.6,
+        "geometry_ref": "098141_bus:14521",
+        "node_id": "bus:14521",
+        "node_name": "Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 220.6,
+          "shortest_m": 220.6
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 254.7,
+        "geometry_ref": "098141_bus:14529",
+        "node_id": "bus:14529",
+        "node_name": "Opp Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 254.7,
+          "shortest_m": 254.7
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25555, 103.82095",
+        "len_m": 7.9,
+        "location": {
+          "lat": 1.255546,
+          "lon": 103.820947
+        }
+      },
+      {
+        "label": "exposed gap near 1.25650, 103.82073",
+        "len_m": 55.5,
+        "location": {
+          "lat": 1.256498,
+          "lon": 103.820731
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 84.2,
+      "covered_ratio": 0.571,
+      "destination_snap_connector_m": 39.3,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 47.2,
+      "heat_comfort_m": 84.2,
+      "heat_comfort_ratio": 0.571,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 7.9,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 147.6,
+      "shortest_covered_ratio": 0.571,
+      "shortest_m": 147.6,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098141",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 6.25,
+        "nearest_routed_m": 100.4,
+        "routed_stop_count": 1,
+        "service_count": 1,
+        "straight_line_stop_count": 3
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 6.0,
+        "candidate_count": 2,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 220.6,
+        "nearest_graph_routed_m": 495.1,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 2
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 7.9,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 9,
+        "candidate_scores": 4,
+        "nearest_routed_m": 100.4,
+        "route_results": 4,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14519",
+          "name": "Resorts World Sentosa",
+          "routed_m": 147.6,
+          "snap_distance_m": 39.3,
+          "station": "Resorts World Sentosa",
+          "straight_line_m": 133.2,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25555, 103.82095",
+            "len_m": 7.9,
+            "location": {
+              "lat": 1.255546,
+              "lon": 103.820947
+            }
+          },
+          {
+            "label": "exposed gap near 1.25650, 103.82073",
+            "len_m": 55.5,
+            "location": {
+              "lat": 1.256498,
+              "lon": 103.820731
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 84.2,
+          "covered_ratio": 0.571,
+          "destination_snap_connector_m": 39.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 47.2,
+          "heat_comfort_m": 84.2,
+          "heat_comfort_ratio": 0.571,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 7.9,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 147.6,
+          "shortest_covered_ratio": 0.571,
+          "shortest_m": 147.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 57.1,
+          "rain": 57.1
+        },
+        "total": 76.3
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14519",
+          "name": "Resorts World Sentosa",
+          "routed_m": 147.6,
+          "snap_distance_m": 39.3,
+          "station": "Resorts World Sentosa",
+          "straight_line_m": 133.2,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25555, 103.82095",
+            "len_m": 7.9,
+            "location": {
+              "lat": 1.255546,
+              "lon": 103.820947
+            }
+          },
+          {
+            "label": "exposed gap near 1.25650, 103.82073",
+            "len_m": 55.5,
+            "location": {
+              "lat": 1.256498,
+              "lon": 103.820731
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 84.2,
+          "covered_ratio": 0.571,
+          "destination_snap_connector_m": 39.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 47.2,
+          "heat_comfort_m": 84.2,
+          "heat_comfort_ratio": 0.571,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 7.9,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 147.6,
+          "shortest_covered_ratio": 0.571,
+          "shortest_m": 147.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 57.1,
+          "rain": 57.1
+        },
+        "total": 76.3
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 67.3,
+      "crossing": 100.0,
+      "heat": 57.1,
+      "rain": 57.1
+    },
+    "total": 76.3
+  },
+  {
+    "best_node": {
+      "exit": "14539",
+      "name": "Beach Stn Ter",
+      "routed_m": 312.3,
+      "snap_distance_m": 7.9,
+      "station": "Beach Stn Ter",
+      "straight_line_m": 157.2,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 157.2,
+        "geometry_ref": "098233_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.414,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 312.3,
+          "shortest_m": 312.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25067, 103.81992",
+        "len_m": 98.2,
+        "location": {
+          "lat": 1.250671,
+          "lon": 103.819916
+        }
+      },
+      {
+        "label": "exposed gap near 1.25103, 103.81932",
+        "len_m": 77.0,
+        "location": {
+          "lat": 1.251034,
+          "lon": 103.819316
+        }
+      },
+      {
+        "label": "exposed gap near 1.25139, 103.81853",
+        "len_m": 7.9,
+        "location": {
+          "lat": 1.251395,
+          "lon": 103.818529
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 129.2,
+      "covered_ratio": 0.414,
+      "destination_snap_connector_m": 7.9,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 23.4,
+      "heat_comfort_m": 129.2,
+      "heat_comfort_ratio": 0.414,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 15.5,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 312.3,
+      "shortest_covered_ratio": 0.414,
+      "shortest_m": 312.3,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098233",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 1
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 15.5,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 2,
+        "nearest_routed_m": 288.9,
+        "route_results": 2,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": 312.3,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 157.2,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25067, 103.81992",
+            "len_m": 98.2,
+            "location": {
+              "lat": 1.250671,
+              "lon": 103.819916
+            }
+          },
+          {
+            "label": "exposed gap near 1.25103, 103.81932",
+            "len_m": 77.0,
+            "location": {
+              "lat": 1.251034,
+              "lon": 103.819316
+            }
+          },
+          {
+            "label": "exposed gap near 1.25139, 103.81853",
+            "len_m": 7.9,
+            "location": {
+              "lat": 1.251395,
+              "lon": 103.818529
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 129.2,
+          "covered_ratio": 0.414,
+          "destination_snap_connector_m": 7.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 23.4,
+          "heat_comfort_m": 129.2,
+          "heat_comfort_ratio": 0.414,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 15.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 312.3,
+          "shortest_covered_ratio": 0.414,
+          "shortest_m": 312.3,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 41.4,
+          "rain": 41.4
+        },
+        "total": 56.5
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": 312.3,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 157.2,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25067, 103.81992",
+            "len_m": 98.2,
+            "location": {
+              "lat": 1.250671,
+              "lon": 103.819916
+            }
+          },
+          {
+            "label": "exposed gap near 1.25103, 103.81932",
+            "len_m": 77.0,
+            "location": {
+              "lat": 1.251034,
+              "lon": 103.819316
+            }
+          },
+          {
+            "label": "exposed gap near 1.25139, 103.81853",
+            "len_m": 7.9,
+            "location": {
+              "lat": 1.251395,
+              "lon": 103.818529
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 129.2,
+          "covered_ratio": 0.414,
+          "destination_snap_connector_m": 7.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 23.4,
+          "heat_comfort_m": 129.2,
+          "heat_comfort_ratio": 0.414,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 15.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 312.3,
+          "shortest_covered_ratio": 0.414,
+          "shortest_m": 312.3,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 41.4,
+          "rain": 41.4
+        },
+        "total": 56.5
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 41.4,
+      "rain": 41.4
+    },
+    "total": 56.5
+  },
+  {
+    "best_node": {
+      "exit": "14539",
+      "name": "Beach Stn Ter",
+      "routed_m": 299.1,
+      "snap_distance_m": 7.9,
+      "station": "Beach Stn Ter",
+      "straight_line_m": 178.8,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 178.8,
+        "geometry_ref": "098234_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.489,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 299.1,
+          "shortest_m": 299.1
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25049, 103.81986",
+        "len_m": 9.1,
+        "location": {
+          "lat": 1.25049,
+          "lon": 103.819862
+        }
+      },
+      {
+        "label": "exposed gap near 1.25062, 103.82003",
+        "len_m": 58.9,
+        "location": {
+          "lat": 1.250624,
+          "lon": 103.820035
+        }
+      },
+      {
+        "label": "exposed gap near 1.25103, 103.81932",
+        "len_m": 77.0,
+        "location": {
+          "lat": 1.251034,
+          "lon": 103.819316
+        }
+      },
+      {
+        "label": "exposed gap near 1.25139, 103.81853",
+        "len_m": 7.9,
+        "location": {
+          "lat": 1.251395,
+          "lon": 103.818529
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 146.2,
+      "covered_ratio": 0.489,
+      "destination_snap_connector_m": 7.9,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 17.0,
+      "heat_comfort_m": 146.2,
+      "heat_comfort_ratio": 0.489,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 9.1,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 299.1,
+      "shortest_covered_ratio": 0.489,
+      "shortest_m": 299.1,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098234",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 1
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 9.1,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 2,
+        "nearest_routed_m": 282.1,
+        "route_results": 2,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": 299.1,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 178.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25049, 103.81986",
+            "len_m": 9.1,
+            "location": {
+              "lat": 1.25049,
+              "lon": 103.819862
+            }
+          },
+          {
+            "label": "exposed gap near 1.25062, 103.82003",
+            "len_m": 58.9,
+            "location": {
+              "lat": 1.250624,
+              "lon": 103.820035
+            }
+          },
+          {
+            "label": "exposed gap near 1.25103, 103.81932",
+            "len_m": 77.0,
+            "location": {
+              "lat": 1.251034,
+              "lon": 103.819316
+            }
+          },
+          {
+            "label": "exposed gap near 1.25139, 103.81853",
+            "len_m": 7.9,
+            "location": {
+              "lat": 1.251395,
+              "lon": 103.818529
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 146.2,
+          "covered_ratio": 0.489,
+          "destination_snap_connector_m": 7.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 17.0,
+          "heat_comfort_m": 146.2,
+          "heat_comfort_ratio": 0.489,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 9.1,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 299.1,
+          "shortest_covered_ratio": 0.489,
+          "shortest_m": 299.1,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 48.9,
+          "rain": 48.9
+        },
+        "total": 59.6
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": 299.1,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 178.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25049, 103.81986",
+            "len_m": 9.1,
+            "location": {
+              "lat": 1.25049,
+              "lon": 103.819862
+            }
+          },
+          {
+            "label": "exposed gap near 1.25062, 103.82003",
+            "len_m": 58.9,
+            "location": {
+              "lat": 1.250624,
+              "lon": 103.820035
+            }
+          },
+          {
+            "label": "exposed gap near 1.25103, 103.81932",
+            "len_m": 77.0,
+            "location": {
+              "lat": 1.251034,
+              "lon": 103.819316
+            }
+          },
+          {
+            "label": "exposed gap near 1.25139, 103.81853",
+            "len_m": 7.9,
+            "location": {
+              "lat": 1.251395,
+              "lon": 103.818529
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 146.2,
+          "covered_ratio": 0.489,
+          "destination_snap_connector_m": 7.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 17.0,
+          "heat_comfort_m": 146.2,
+          "heat_comfort_ratio": 0.489,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 9.1,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 299.1,
+          "shortest_covered_ratio": 0.489,
+          "shortest_m": 299.1,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 48.9,
+          "rain": 48.9
+        },
+        "total": 59.6
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 48.9,
+      "rain": 48.9
+    },
+    "total": 59.6
+  },
+  {
+    "best_node": {
+      "exit": "14539",
+      "name": "Beach Stn Ter",
+      "routed_m": 281.3,
+      "snap_distance_m": 7.9,
+      "station": "Beach Stn Ter",
+      "straight_line_m": 199.9,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 199.9,
+        "geometry_ref": "098235_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.459,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 281.3,
+          "shortest_m": 281.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25060, 103.82003",
+        "len_m": 67.2,
+        "location": {
+          "lat": 1.250598,
+          "lon": 103.82003
+        }
+      },
+      {
+        "label": "exposed gap near 1.25103, 103.81932",
+        "len_m": 77.0,
+        "location": {
+          "lat": 1.251034,
+          "lon": 103.819316
+        }
+      },
+      {
+        "label": "exposed gap near 1.25139, 103.81853",
+        "len_m": 7.9,
+        "location": {
+          "lat": 1.251395,
+          "lon": 103.818529
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 129.2,
+      "covered_ratio": 0.459,
+      "destination_snap_connector_m": 7.9,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 16.2,
+      "heat_comfort_m": 129.2,
+      "heat_comfort_ratio": 0.459,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 8.3,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 281.3,
+      "shortest_covered_ratio": 0.459,
+      "shortest_m": 281.3,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098235",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 1
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 8.3,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 2,
+        "nearest_routed_m": 265.1,
+        "route_results": 2,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": 281.3,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 199.9,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25060, 103.82003",
+            "len_m": 67.2,
+            "location": {
+              "lat": 1.250598,
+              "lon": 103.82003
+            }
+          },
+          {
+            "label": "exposed gap near 1.25103, 103.81932",
+            "len_m": 77.0,
+            "location": {
+              "lat": 1.251034,
+              "lon": 103.819316
+            }
+          },
+          {
+            "label": "exposed gap near 1.25139, 103.81853",
+            "len_m": 7.9,
+            "location": {
+              "lat": 1.251395,
+              "lon": 103.818529
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 129.2,
+          "covered_ratio": 0.459,
+          "destination_snap_connector_m": 7.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 16.2,
+          "heat_comfort_m": 129.2,
+          "heat_comfort_ratio": 0.459,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 8.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 281.3,
+          "shortest_covered_ratio": 0.459,
+          "shortest_m": 281.3,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 45.9,
+          "rain": 45.9
+        },
+        "total": 58.4
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": 281.3,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 199.9,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25060, 103.82003",
+            "len_m": 67.2,
+            "location": {
+              "lat": 1.250598,
+              "lon": 103.82003
+            }
+          },
+          {
+            "label": "exposed gap near 1.25103, 103.81932",
+            "len_m": 77.0,
+            "location": {
+              "lat": 1.251034,
+              "lon": 103.819316
+            }
+          },
+          {
+            "label": "exposed gap near 1.25139, 103.81853",
+            "len_m": 7.9,
+            "location": {
+              "lat": 1.251395,
+              "lon": 103.818529
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 129.2,
+          "covered_ratio": 0.459,
+          "destination_snap_connector_m": 7.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 16.2,
+          "heat_comfort_m": 129.2,
+          "heat_comfort_ratio": 0.459,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 8.3,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 281.3,
+          "shortest_covered_ratio": 0.459,
+          "shortest_m": 281.3,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 0.0,
+          "crossing": 100.0,
+          "heat": 45.9,
+          "rain": 45.9
+        },
+        "total": 58.4
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 0.0,
+      "crossing": 100.0,
+      "heat": 45.9,
+      "rain": 45.9
+    },
+    "total": 58.4
+  },
+  {
+    "best_node": {
+      "exit": "14519",
+      "name": "Resorts World Sentosa",
+      "routed_m": 304.6,
+      "snap_distance_m": 39.3,
+      "station": "Resorts World Sentosa",
+      "straight_line_m": 200.1,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 193.6,
+        "geometry_ref": "098269_bus:14521",
+        "node_id": "bus:14521",
+        "node_name": "Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.629,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 308.0,
+          "shortest_m": 308.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 200.1,
+        "geometry_ref": "098269_bus:14519",
+        "node_id": "bus:14519",
+        "node_name": "Resorts World Sentosa",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.742,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 304.6,
+          "shortest_m": 304.6
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 271.8,
+        "geometry_ref": "098269_bus:14529",
+        "node_id": "bus:14529",
+        "node_name": "Opp Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.475,
+          "detour_pct": 17.1,
+          "shade_ratio": 0.0,
+          "sheltered_m": 424.7,
+          "shortest_m": 362.7
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25526, 103.81971",
+        "len_m": 23.2,
+        "location": {
+          "lat": 1.255257,
+          "lon": 103.819706
+        }
+      },
+      {
+        "label": "exposed gap near 1.25650, 103.82073",
+        "len_m": 55.5,
+        "location": {
+          "lat": 1.256498,
+          "lon": 103.820731
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 225.9,
+      "covered_ratio": 0.742,
+      "destination_snap_connector_m": 39.3,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 62.5,
+      "heat_comfort_m": 225.9,
+      "heat_comfort_ratio": 0.742,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 23.2,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 304.6,
+      "shortest_covered_ratio": 0.742,
+      "shortest_m": 304.6,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098269",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 6.25,
+        "nearest_routed_m": 242.1,
+        "routed_stop_count": 1,
+        "service_count": 1,
+        "straight_line_stop_count": 3
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 23.2,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 9,
+        "candidate_scores": 4,
+        "nearest_routed_m": 242.1,
+        "route_results": 4,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14519",
+          "name": "Resorts World Sentosa",
+          "routed_m": 304.6,
+          "snap_distance_m": 39.3,
+          "station": "Resorts World Sentosa",
+          "straight_line_m": 200.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25526, 103.81971",
+            "len_m": 23.2,
+            "location": {
+              "lat": 1.255257,
+              "lon": 103.819706
+            }
+          },
+          {
+            "label": "exposed gap near 1.25650, 103.82073",
+            "len_m": 55.5,
+            "location": {
+              "lat": 1.256498,
+              "lon": 103.820731
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 225.9,
+          "covered_ratio": 0.742,
+          "destination_snap_connector_m": 39.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 62.5,
+          "heat_comfort_m": 225.9,
+          "heat_comfort_ratio": 0.742,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 23.2,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 304.6,
+          "shortest_covered_ratio": 0.742,
+          "shortest_m": 304.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 74.2,
+          "rain": 74.2
+        },
+        "total": 83.1
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14519",
+          "name": "Resorts World Sentosa",
+          "routed_m": 304.6,
+          "snap_distance_m": 39.3,
+          "station": "Resorts World Sentosa",
+          "straight_line_m": 200.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25526, 103.81971",
+            "len_m": 23.2,
+            "location": {
+              "lat": 1.255257,
+              "lon": 103.819706
+            }
+          },
+          {
+            "label": "exposed gap near 1.25650, 103.82073",
+            "len_m": 55.5,
+            "location": {
+              "lat": 1.256498,
+              "lon": 103.820731
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 225.9,
+          "covered_ratio": 0.742,
+          "destination_snap_connector_m": 39.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 62.5,
+          "heat_comfort_m": 225.9,
+          "heat_comfort_ratio": 0.742,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 23.2,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 304.6,
+          "shortest_covered_ratio": 0.742,
+          "shortest_m": 304.6,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 74.2,
+          "rain": 74.2
+        },
+        "total": 83.1
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 67.3,
+      "crossing": 100.0,
+      "heat": 74.2,
+      "rain": 74.2
+    },
+    "total": 83.1
+  },
+  {
+    "best_node": {
+      "exit": "14519",
+      "name": "Resorts World Sentosa",
+      "routed_m": 262.2,
+      "snap_distance_m": 39.3,
+      "station": "Resorts World Sentosa",
+      "straight_line_m": 194.8,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 194.8,
+        "geometry_ref": "098270_bus:14519",
+        "node_id": "bus:14519",
+        "node_name": "Resorts World Sentosa",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.774,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 262.2,
+          "shortest_m": 262.2
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 232.7,
+        "geometry_ref": "098270_bus:14521",
+        "node_id": "bus:14521",
+        "node_name": "Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.695,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 311.5,
+          "shortest_m": 311.5
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25550, 103.81956",
+        "len_m": 3.8,
+        "location": {
+          "lat": 1.255496,
+          "lon": 103.819557
+        }
+      },
+      {
+        "label": "exposed gap near 1.25650, 103.82073",
+        "len_m": 55.5,
+        "location": {
+          "lat": 1.256498,
+          "lon": 103.820731
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 202.9,
+      "covered_ratio": 0.774,
+      "destination_snap_connector_m": 39.3,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 43.0,
+      "heat_comfort_m": 202.9,
+      "heat_comfort_ratio": 0.774,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 3.8,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 262.2,
+      "shortest_covered_ratio": 0.774,
+      "shortest_m": 262.2,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098270",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 6.25,
+        "nearest_routed_m": 219.1,
+        "routed_stop_count": 1,
+        "service_count": 1,
+        "straight_line_stop_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 3.8,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 8,
+        "candidate_scores": 3,
+        "nearest_routed_m": 219.1,
+        "route_results": 3,
+        "routes_within_access_range": 2
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 2,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14519",
+          "name": "Resorts World Sentosa",
+          "routed_m": 262.2,
+          "snap_distance_m": 39.3,
+          "station": "Resorts World Sentosa",
+          "straight_line_m": 194.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25550, 103.81956",
+            "len_m": 3.8,
+            "location": {
+              "lat": 1.255496,
+              "lon": 103.819557
+            }
+          },
+          {
+            "label": "exposed gap near 1.25650, 103.82073",
+            "len_m": 55.5,
+            "location": {
+              "lat": 1.256498,
+              "lon": 103.820731
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 202.9,
+          "covered_ratio": 0.774,
+          "destination_snap_connector_m": 39.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 43.0,
+          "heat_comfort_m": 202.9,
+          "heat_comfort_ratio": 0.774,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 3.8,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 262.2,
+          "shortest_covered_ratio": 0.774,
+          "shortest_m": 262.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 77.4,
+          "rain": 77.4
+        },
+        "total": 84.4
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14519",
+          "name": "Resorts World Sentosa",
+          "routed_m": 262.2,
+          "snap_distance_m": 39.3,
+          "station": "Resorts World Sentosa",
+          "straight_line_m": 194.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25550, 103.81956",
+            "len_m": 3.8,
+            "location": {
+              "lat": 1.255496,
+              "lon": 103.819557
+            }
+          },
+          {
+            "label": "exposed gap near 1.25650, 103.82073",
+            "len_m": 55.5,
+            "location": {
+              "lat": 1.256498,
+              "lon": 103.820731
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 202.9,
+          "covered_ratio": 0.774,
+          "destination_snap_connector_m": 39.3,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 43.0,
+          "heat_comfort_m": 202.9,
+          "heat_comfort_ratio": 0.774,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 3.8,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 262.2,
+          "shortest_covered_ratio": 0.774,
+          "shortest_m": 262.2,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 77.4,
+          "rain": 77.4
+        },
+        "total": 84.4
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 67.3,
+      "crossing": 100.0,
+      "heat": 77.4,
+      "rain": 77.4
+    },
+    "total": 84.4
+  },
+  {
+    "best_node": {
+      "exit": "14521",
+      "name": "Village Hotel",
+      "routed_m": 136.8,
+      "snap_distance_m": 0.9,
+      "station": "Village Hotel",
+      "straight_line_m": 115.0,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 115.0,
+        "geometry_ref": "098588_bus:14521",
+        "node_id": "bus:14521",
+        "node_name": "Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.326,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 136.8,
+          "shortest_m": 136.8
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 211.7,
+        "geometry_ref": "098588_bus:14529",
+        "node_id": "bus:14529",
+        "node_name": "Opp Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.208,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 253.5,
+          "shortest_m": 253.5
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 291.3,
+        "geometry_ref": "098588_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.205,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 516.5,
+          "shortest_m": 516.5
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25390, 103.81944",
+        "len_m": 1.0,
+        "location": {
+          "lat": 1.253899,
+          "lon": 103.819438
+        }
+      },
+      {
+        "label": "exposed gap near 1.25378, 103.81993",
+        "len_m": 90.3,
+        "location": {
+          "lat": 1.253779,
+          "lon": 103.819932
+        }
+      },
+      {
+        "label": "exposed gap near 1.25360, 103.82042",
+        "len_m": 0.9,
+        "location": {
+          "lat": 1.253595,
+          "lon": 103.820421
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 44.6,
+      "covered_ratio": 0.326,
+      "destination_snap_connector_m": 0.9,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 1.9,
+      "heat_comfort_m": 44.6,
+      "heat_comfort_ratio": 0.326,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 1.0,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 136.8,
+      "shortest_covered_ratio": 0.326,
+      "shortest_m": 136.8,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098588",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 3.061,
+        "nearest_routed_m": 134.9,
+        "routed_stop_count": 2,
+        "service_count": 2,
+        "straight_line_stop_count": 3
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 1,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 1.0,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 9,
+        "candidate_scores": 4,
+        "nearest_routed_m": 134.9,
+        "route_results": 4,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14521",
+          "name": "Village Hotel",
+          "routed_m": 136.8,
+          "snap_distance_m": 0.9,
+          "station": "Village Hotel",
+          "straight_line_m": 115.0,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25390, 103.81944",
+            "len_m": 1.0,
+            "location": {
+              "lat": 1.253899,
+              "lon": 103.819438
+            }
+          },
+          {
+            "label": "exposed gap near 1.25378, 103.81993",
+            "len_m": 90.3,
+            "location": {
+              "lat": 1.253779,
+              "lon": 103.819932
+            }
+          },
+          {
+            "label": "exposed gap near 1.25360, 103.82042",
+            "len_m": 0.9,
+            "location": {
+              "lat": 1.253595,
+              "lon": 103.820421
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 44.6,
+          "covered_ratio": 0.326,
+          "destination_snap_connector_m": 0.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 1.9,
+          "heat_comfort_m": 44.6,
+          "heat_comfort_ratio": 0.326,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 1.0,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 136.8,
+          "shortest_covered_ratio": 0.326,
+          "shortest_m": 136.8,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": 100.0,
+          "heat": 32.6,
+          "rain": 32.6
+        },
+        "total": 71.4
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14521",
+          "name": "Village Hotel",
+          "routed_m": 136.8,
+          "snap_distance_m": 0.9,
+          "station": "Village Hotel",
+          "straight_line_m": 115.0,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25390, 103.81944",
+            "len_m": 1.0,
+            "location": {
+              "lat": 1.253899,
+              "lon": 103.819438
+            }
+          },
+          {
+            "label": "exposed gap near 1.25378, 103.81993",
+            "len_m": 90.3,
+            "location": {
+              "lat": 1.253779,
+              "lon": 103.819932
+            }
+          },
+          {
+            "label": "exposed gap near 1.25360, 103.82042",
+            "len_m": 0.9,
+            "location": {
+              "lat": 1.253595,
+              "lon": 103.820421
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 44.6,
+          "covered_ratio": 0.326,
+          "destination_snap_connector_m": 0.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 1.9,
+          "heat_comfort_m": 44.6,
+          "heat_comfort_ratio": 0.326,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 1.0,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 136.8,
+          "shortest_covered_ratio": 0.326,
+          "shortest_m": 136.8,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": 100.0,
+          "heat": 32.6,
+          "rain": 32.6
+        },
+        "total": 71.4
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 91.8,
+      "crossing": 100.0,
+      "heat": 32.6,
+      "rain": 32.6
+    },
+    "total": 71.4
+  },
+  {
+    "best_node": {
+      "exit": "14539",
+      "name": "Beach Stn Ter",
+      "routed_m": 115.0,
+      "snap_distance_m": 7.9,
+      "station": "Beach Stn Ter",
+      "straight_line_m": 90.1,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 90.1,
+        "geometry_ref": "098604_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.657,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 115.0,
+          "shortest_m": 115.0
+        },
+        "route_trust": "graph_routed_bus_stop_with_access_connector",
+        "routing_type": "sheltered_with_bus_stop_access_connector",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25137, 103.81776",
+        "len_m": 7.2,
+        "location": {
+          "lat": 1.251373,
+          "lon": 103.817761
+        }
+      },
+      {
+        "label": "exposed gap near 1.25150, 103.81842",
+        "len_m": 32.3,
+        "location": {
+          "lat": 1.251495,
+          "lon": 103.818417
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 32.3,
+      "covered_m": 75.5,
+      "covered_ratio": 0.657,
+      "destination_snap_connector_m": 0.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 7.2,
+      "heat_comfort_m": 75.5,
+      "heat_comfort_ratio": 0.657,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 7.2,
+      "routing_type": "sheltered_with_bus_stop_access_connector",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 115.0,
+      "shortest_covered_ratio": 0.657,
+      "shortest_m": 115.0,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098604",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 1
+      },
+      "bus_stop_access_connector": {
+        "candidate_count": 1,
+        "examples": [
+          {
+            "bus_stop_code": "14539",
+            "connector_m": 32.3,
+            "direct_m": 90.1,
+            "name": "Beach Stn Ter",
+            "routed_m": 115.0
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_datamall_bus_stop",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 100.0,
+        "max_walk_m": 300.0,
+        "reason": "implausible_bus_stop_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "bus_stop_access_connector"
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 7.2,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 2,
+        "nearest_routed_m": 323.8,
+        "route_results": 2,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": 115.0,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 90.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25137, 103.81776",
+            "len_m": 7.2,
+            "location": {
+              "lat": 1.251373,
+              "lon": 103.817761
+            }
+          },
+          {
+            "label": "exposed gap near 1.25150, 103.81842",
+            "len_m": 32.3,
+            "location": {
+              "lat": 1.251495,
+              "lon": 103.818417
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 32.3,
+          "covered_m": 75.5,
+          "covered_ratio": 0.657,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 7.2,
+          "heat_comfort_m": 75.5,
+          "heat_comfort_ratio": 0.657,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 7.2,
+          "routing_type": "sheltered_with_bus_stop_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 115.0,
+          "shortest_covered_ratio": 0.657,
+          "shortest_m": 115.0,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": 100.0,
+          "heat": 65.7,
+          "rain": 65.7
+        },
+        "total": 84.6
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": 115.0,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 90.1,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25137, 103.81776",
+            "len_m": 7.2,
+            "location": {
+              "lat": 1.251373,
+              "lon": 103.817761
+            }
+          },
+          {
+            "label": "exposed gap near 1.25150, 103.81842",
+            "len_m": 32.3,
+            "location": {
+              "lat": 1.251495,
+              "lon": 103.818417
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 32.3,
+          "covered_m": 75.5,
+          "covered_ratio": 0.657,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 7.2,
+          "heat_comfort_m": 75.5,
+          "heat_comfort_ratio": 0.657,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 7.2,
+          "routing_type": "sheltered_with_bus_stop_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 115.0,
+          "shortest_covered_ratio": 0.657,
+          "shortest_m": 115.0,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": 100.0,
+          "heat": 65.7,
+          "rain": 65.7
+        },
+        "total": 84.6
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 91.8,
+      "crossing": 100.0,
+      "heat": 65.7,
+      "rain": 65.7
+    },
+    "total": 84.6
+  },
+  {
+    "best_node": {
+      "exit": "14521",
+      "name": "Village Hotel",
+      "routed_m": 160.3,
+      "snap_distance_m": 0.9,
+      "station": "Village Hotel",
+      "straight_line_m": 103.3,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 103.3,
+        "geometry_ref": "098679_bus:14521",
+        "node_id": "bus:14521",
+        "node_name": "Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.174,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 160.3,
+          "shortest_m": 160.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 185.2,
+        "geometry_ref": "098679_bus:14529",
+        "node_id": "bus:14529",
+        "node_name": "Opp Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.13,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 277.0,
+          "shortest_m": 277.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 233.1,
+        "geometry_ref": "098679_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.177,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 455.0,
+          "shortest_m": 455.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25337, 103.81951",
+        "len_m": 22.5,
+        "location": {
+          "lat": 1.253368,
+          "lon": 103.819512
+        }
+      },
+      {
+        "label": "exposed gap near 1.25370, 103.81986",
+        "len_m": 109.0,
+        "location": {
+          "lat": 1.253703,
+          "lon": 103.819859
+        }
+      },
+      {
+        "label": "exposed gap near 1.25360, 103.82042",
+        "len_m": 0.9,
+        "location": {
+          "lat": 1.253595,
+          "lon": 103.820421
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 27.9,
+      "covered_ratio": 0.174,
+      "destination_snap_connector_m": 0.9,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 23.4,
+      "heat_comfort_m": 27.9,
+      "heat_comfort_ratio": 0.174,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 22.5,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 160.3,
+      "shortest_covered_ratio": 0.174,
+      "shortest_m": 160.3,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098679",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 3.061,
+        "nearest_routed_m": 136.9,
+        "routed_stop_count": 2,
+        "service_count": 2,
+        "straight_line_stop_count": 3
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 1,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 2
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 22.5,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 9,
+        "candidate_scores": 4,
+        "nearest_routed_m": 136.9,
+        "route_results": 4,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14521",
+          "name": "Village Hotel",
+          "routed_m": 160.3,
+          "snap_distance_m": 0.9,
+          "station": "Village Hotel",
+          "straight_line_m": 103.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25337, 103.81951",
+            "len_m": 22.5,
+            "location": {
+              "lat": 1.253368,
+              "lon": 103.819512
+            }
+          },
+          {
+            "label": "exposed gap near 1.25370, 103.81986",
+            "len_m": 109.0,
+            "location": {
+              "lat": 1.253703,
+              "lon": 103.819859
+            }
+          },
+          {
+            "label": "exposed gap near 1.25360, 103.82042",
+            "len_m": 0.9,
+            "location": {
+              "lat": 1.253595,
+              "lon": 103.820421
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 27.9,
+          "covered_ratio": 0.174,
+          "destination_snap_connector_m": 0.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 23.4,
+          "heat_comfort_m": 27.9,
+          "heat_comfort_ratio": 0.174,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 22.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 160.3,
+          "shortest_covered_ratio": 0.174,
+          "shortest_m": 160.3,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": 100.0,
+          "heat": 17.4,
+          "rain": 17.4
+        },
+        "total": 65.3
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14521",
+          "name": "Village Hotel",
+          "routed_m": 160.3,
+          "snap_distance_m": 0.9,
+          "station": "Village Hotel",
+          "straight_line_m": 103.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25337, 103.81951",
+            "len_m": 22.5,
+            "location": {
+              "lat": 1.253368,
+              "lon": 103.819512
+            }
+          },
+          {
+            "label": "exposed gap near 1.25370, 103.81986",
+            "len_m": 109.0,
+            "location": {
+              "lat": 1.253703,
+              "lon": 103.819859
+            }
+          },
+          {
+            "label": "exposed gap near 1.25360, 103.82042",
+            "len_m": 0.9,
+            "location": {
+              "lat": 1.253595,
+              "lon": 103.820421
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 27.9,
+          "covered_ratio": 0.174,
+          "destination_snap_connector_m": 0.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 23.4,
+          "heat_comfort_m": 27.9,
+          "heat_comfort_ratio": 0.174,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 22.5,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 160.3,
+          "shortest_covered_ratio": 0.174,
+          "shortest_m": 160.3,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": 100.0,
+          "heat": 17.4,
+          "rain": 17.4
+        },
+        "total": 65.3
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 91.8,
+      "crossing": 100.0,
+      "heat": 17.4,
+      "rain": 17.4
+    },
+    "total": 65.3
+  },
+  {
+    "best_node": {
+      "exit": "14521",
+      "name": "Village Hotel",
+      "routed_m": 237.3,
+      "snap_distance_m": 0.9,
+      "station": "Village Hotel",
+      "straight_line_m": 188.3,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 188.3,
+        "geometry_ref": "098973_bus:14521",
+        "node_id": "bus:14521",
+        "node_name": "Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.473,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 237.3,
+          "shortest_m": 237.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 285.0,
+        "geometry_ref": "098973_bus:14529",
+        "node_id": "bus:14529",
+        "node_name": "Opp Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.34,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 354.0,
+          "shortest_m": 354.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 301.1,
+        "geometry_ref": "098973_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 301.1,
+          "shortest_m": 301.1
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25407, 103.81879",
+        "len_m": 14.7,
+        "location": {
+          "lat": 1.254075,
+          "lon": 103.818794
+        }
+      },
+      {
+        "label": "exposed gap near 1.25392, 103.81914",
+        "len_m": 19.2,
+        "location": {
+          "lat": 1.253919,
+          "lon": 103.819135
+        }
+      },
+      {
+        "label": "exposed gap near 1.25378, 103.81993",
+        "len_m": 90.3,
+        "location": {
+          "lat": 1.253779,
+          "lon": 103.819932
+        }
+      },
+      {
+        "label": "exposed gap near 1.25360, 103.82042",
+        "len_m": 0.9,
+        "location": {
+          "lat": 1.253595,
+          "lon": 103.820421
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 112.2,
+      "covered_ratio": 0.473,
+      "destination_snap_connector_m": 0.9,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 15.7,
+      "heat_comfort_m": 112.2,
+      "heat_comfort_ratio": 0.473,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 14.7,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 237.3,
+      "shortest_covered_ratio": 0.473,
+      "shortest_m": 237.3,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "098973",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 6.25,
+        "nearest_routed_m": 221.6,
+        "routed_stop_count": 1,
+        "service_count": 1,
+        "straight_line_stop_count": 3
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 2,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 3.061,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 301.1,
+        "nearest_graph_routed_m": 608.8,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 14.7,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 9,
+        "candidate_scores": 4,
+        "nearest_routed_m": 221.6,
+        "route_results": 4,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14521",
+          "name": "Village Hotel",
+          "routed_m": 237.3,
+          "snap_distance_m": 0.9,
+          "station": "Village Hotel",
+          "straight_line_m": 188.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25407, 103.81879",
+            "len_m": 14.7,
+            "location": {
+              "lat": 1.254075,
+              "lon": 103.818794
+            }
+          },
+          {
+            "label": "exposed gap near 1.25392, 103.81914",
+            "len_m": 19.2,
+            "location": {
+              "lat": 1.253919,
+              "lon": 103.819135
+            }
+          },
+          {
+            "label": "exposed gap near 1.25378, 103.81993",
+            "len_m": 90.3,
+            "location": {
+              "lat": 1.253779,
+              "lon": 103.819932
+            }
+          },
+          {
+            "label": "exposed gap near 1.25360, 103.82042",
+            "len_m": 0.9,
+            "location": {
+              "lat": 1.253595,
+              "lon": 103.820421
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 112.2,
+          "covered_ratio": 0.473,
+          "destination_snap_connector_m": 0.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 15.7,
+          "heat_comfort_m": 112.2,
+          "heat_comfort_ratio": 0.473,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 14.7,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 237.3,
+          "shortest_covered_ratio": 0.473,
+          "shortest_m": 237.3,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 47.3,
+          "rain": 47.3
+        },
+        "total": 72.4
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14521",
+          "name": "Village Hotel",
+          "routed_m": 237.3,
+          "snap_distance_m": 0.9,
+          "station": "Village Hotel",
+          "straight_line_m": 188.3,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25407, 103.81879",
+            "len_m": 14.7,
+            "location": {
+              "lat": 1.254075,
+              "lon": 103.818794
+            }
+          },
+          {
+            "label": "exposed gap near 1.25392, 103.81914",
+            "len_m": 19.2,
+            "location": {
+              "lat": 1.253919,
+              "lon": 103.819135
+            }
+          },
+          {
+            "label": "exposed gap near 1.25378, 103.81993",
+            "len_m": 90.3,
+            "location": {
+              "lat": 1.253779,
+              "lon": 103.819932
+            }
+          },
+          {
+            "label": "exposed gap near 1.25360, 103.82042",
+            "len_m": 0.9,
+            "location": {
+              "lat": 1.253595,
+              "lon": 103.820421
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 112.2,
+          "covered_ratio": 0.473,
+          "destination_snap_connector_m": 0.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 15.7,
+          "heat_comfort_m": 112.2,
+          "heat_comfort_ratio": 0.473,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 14.7,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 237.3,
+          "shortest_covered_ratio": 0.473,
+          "shortest_m": 237.3,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 47.3,
+          "rain": 47.3
+        },
+        "total": 72.4
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 67.3,
+      "crossing": 100.0,
+      "heat": 47.3,
+      "rain": 47.3
+    },
+    "total": 72.4
+  },
+  {
+    "best_node": {
+      "exit": "14539",
+      "name": "Beach Stn Ter",
+      "routed_m": 144.1,
+      "snap_distance_m": 7.9,
+      "station": "Beach Stn Ter",
+      "straight_line_m": 129.8,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 129.8,
+        "geometry_ref": "099010_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 144.1,
+          "shortest_m": 144.1
+        },
+        "route_trust": "graph_routed_bus_stop_with_access_connector",
+        "routing_type": "shortest_due_to_detour_with_bus_stop_access_connector",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25169, 103.81800",
+        "len_m": 144.1,
+        "location": {
+          "lat": 1.251686,
+          "lon": 103.818003
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 37.9,
+      "covered_m": 0.0,
+      "covered_ratio": 0.0,
+      "destination_snap_connector_m": 0.0,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 5.3,
+      "heat_comfort_m": 0.0,
+      "heat_comfort_ratio": 0.0,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 5.3,
+      "routing_type": "shortest_due_to_detour_with_bus_stop_access_connector",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 144.1,
+      "shortest_covered_ratio": 0.0,
+      "shortest_m": 144.1,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "099010",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": null,
+        "nearest_routed_m": null,
+        "routed_stop_count": 0,
+        "service_count": 0,
+        "straight_line_stop_count": 1
+      },
+      "bus_stop_access_connector": {
+        "candidate_count": 1,
+        "examples": [
+          {
+            "bus_stop_code": "14539",
+            "connector_m": 37.9,
+            "direct_m": 129.8,
+            "name": "Beach Stn Ter",
+            "routed_m": 144.1
+          }
+        ],
+        "geometry": "graph_route_plus_exposed_endpoint_connector_to_datamall_bus_stop",
+        "max_candidates": 24,
+        "max_direct_ratio": 2.5,
+        "max_extra_m": 100.0,
+        "max_walk_m": 300.0,
+        "reason": "implausible_bus_stop_graph_snap_replaced_by_nearby_graph_route_plus_exposed_connector",
+        "search_m": 50.0,
+        "source_layer": "bus_stop_access_connector"
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 5.3,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 7,
+        "candidate_scores": 2,
+        "nearest_routed_m": 358.1,
+        "route_results": 2,
+        "routes_within_access_range": 1
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 1,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": 144.1,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 129.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25169, 103.81800",
+            "len_m": 144.1,
+            "location": {
+              "lat": 1.251686,
+              "lon": 103.818003
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 37.9,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 5.3,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 5.3,
+          "routing_type": "shortest_due_to_detour_with_bus_stop_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 144.1,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 144.1,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 58.4
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14539",
+          "name": "Beach Stn Ter",
+          "routed_m": 144.1,
+          "snap_distance_m": 7.9,
+          "station": "Beach Stn Ter",
+          "straight_line_m": 129.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25169, 103.81800",
+            "len_m": 144.1,
+            "location": {
+              "lat": 1.251686,
+              "lon": 103.818003
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 37.9,
+          "covered_m": 0.0,
+          "covered_ratio": 0.0,
+          "destination_snap_connector_m": 0.0,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 5.3,
+          "heat_comfort_m": 0.0,
+          "heat_comfort_ratio": 0.0,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 5.3,
+          "routing_type": "shortest_due_to_detour_with_bus_stop_access_connector",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 144.1,
+          "shortest_covered_ratio": 0.0,
+          "shortest_m": 144.1,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": 100.0,
+          "heat": 0.0,
+          "rain": 0.0
+        },
+        "total": 58.4
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 91.8,
+      "crossing": 100.0,
+      "heat": 0.0,
+      "rain": 0.0
+    },
+    "total": 58.4
+  },
+  {
+    "best_node": {
+      "exit": "14521",
+      "name": "Village Hotel",
+      "routed_m": 231.0,
+      "snap_distance_m": 0.9,
+      "station": "Village Hotel",
+      "straight_line_m": 166.5,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 166.5,
+        "geometry_ref": "099951_bus:14521",
+        "node_id": "bus:14521",
+        "node_name": "Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.407,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 231.0,
+          "shortest_m": 231.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 178.4,
+        "geometry_ref": "099951_bus:14529",
+        "node_id": "bus:14529",
+        "node_name": "Opp Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.344,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 296.6,
+          "shortest_m": 296.6
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 183.0,
+        "geometry_ref": "099951_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 183.0,
+          "shortest_m": 183.0
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25219, 103.82012",
+        "len_m": 23.6,
+        "location": {
+          "lat": 1.252187,
+          "lon": 103.820124
+        }
+      },
+      {
+        "label": "exposed gap near 1.25324, 103.82047",
+        "len_m": 112.6,
+        "location": {
+          "lat": 1.253237,
+          "lon": 103.820471
+        }
+      },
+      {
+        "label": "exposed gap near 1.25360, 103.82042",
+        "len_m": 0.9,
+        "location": {
+          "lat": 1.253595,
+          "lon": 103.820421
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 93.9,
+      "covered_ratio": 0.407,
+      "destination_snap_connector_m": 0.9,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 24.5,
+      "heat_comfort_m": 93.9,
+      "heat_comfort_ratio": 0.407,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 23.6,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 231.0,
+      "shortest_covered_ratio": 0.407,
+      "shortest_m": 231.0,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "099951",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 6.25,
+        "nearest_routed_m": 206.5,
+        "routed_stop_count": 1,
+        "service_count": 1,
+        "straight_line_stop_count": 3
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 2,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 1
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 3.061,
+        "candidate_count": 1,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 183.0,
+        "nearest_graph_routed_m": 714.6,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 1
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 23.6,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part01_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 9,
+        "candidate_scores": 4,
+        "nearest_routed_m": 206.5,
+        "route_results": 4,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "876938d7a1cee98febc7234a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14521",
+          "name": "Village Hotel",
+          "routed_m": 231.0,
+          "snap_distance_m": 0.9,
+          "station": "Village Hotel",
+          "straight_line_m": 166.5,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25219, 103.82012",
+            "len_m": 23.6,
+            "location": {
+              "lat": 1.252187,
+              "lon": 103.820124
+            }
+          },
+          {
+            "label": "exposed gap near 1.25324, 103.82047",
+            "len_m": 112.6,
+            "location": {
+              "lat": 1.253237,
+              "lon": 103.820471
+            }
+          },
+          {
+            "label": "exposed gap near 1.25360, 103.82042",
+            "len_m": 0.9,
+            "location": {
+              "lat": 1.253595,
+              "lon": 103.820421
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 93.9,
+          "covered_ratio": 0.407,
+          "destination_snap_connector_m": 0.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 24.5,
+          "heat_comfort_m": 93.9,
+          "heat_comfort_ratio": 0.407,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 23.6,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 231.0,
+          "shortest_covered_ratio": 0.407,
+          "shortest_m": 231.0,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 40.7,
+          "rain": 40.7
+        },
+        "total": 69.7
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14521",
+          "name": "Village Hotel",
+          "routed_m": 231.0,
+          "snap_distance_m": 0.9,
+          "station": "Village Hotel",
+          "straight_line_m": 166.5,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25219, 103.82012",
+            "len_m": 23.6,
+            "location": {
+              "lat": 1.252187,
+              "lon": 103.820124
+            }
+          },
+          {
+            "label": "exposed gap near 1.25324, 103.82047",
+            "len_m": 112.6,
+            "location": {
+              "lat": 1.253237,
+              "lon": 103.820471
+            }
+          },
+          {
+            "label": "exposed gap near 1.25360, 103.82042",
+            "len_m": 0.9,
+            "location": {
+              "lat": 1.253595,
+              "lon": 103.820421
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 93.9,
+          "covered_ratio": 0.407,
+          "destination_snap_connector_m": 0.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 24.5,
+          "heat_comfort_m": 93.9,
+          "heat_comfort_ratio": 0.407,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 23.6,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 231.0,
+          "shortest_covered_ratio": 0.407,
+          "shortest_m": 231.0,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 67.3,
+          "crossing": 100.0,
+          "heat": 40.7,
+          "rain": 40.7
+        },
+        "total": 69.7
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 67.3,
+      "crossing": 100.0,
+      "heat": 40.7,
+      "rain": 40.7
+    },
+    "total": 69.7
+  },
+  {
+    "best_node": {
+      "exit": "14521",
+      "name": "Village Hotel",
+      "routed_m": 130.3,
+      "snap_distance_m": 0.9,
+      "station": "Village Hotel",
+      "straight_line_m": 77.8,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 73.4,
+        "geometry_ref": "099953_bus:14529",
+        "node_id": "bus:14529",
+        "node_name": "Opp Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 73.4,
+          "shortest_m": 73.4
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      },
+      {
+        "direct_distance_m": 77.8,
+        "geometry_ref": "099953_bus:14521",
+        "node_id": "bus:14521",
+        "node_name": "Village Hotel",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.017,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 130.3,
+          "shortest_m": 130.3
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 285.0,
+        "geometry_ref": "099953_bus:14539",
+        "node_id": "bus:14539",
+        "node_name": "Beach Stn Ter",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": null,
+          "detour_pct": 0.0,
+          "shade_ratio": null,
+          "sheltered_m": 285.0,
+          "shortest_m": 285.0
+        },
+        "route_trust": "direct_bus_fallback_unrouted",
+        "routing_type": "direct_bus_fallback_unrouted",
+        "state": "SCORED_PARTIAL"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.25321, 103.82049",
+        "len_m": 127.1,
+        "location": {
+          "lat": 1.253208,
+          "lon": 103.82049
+        }
+      },
+      {
+        "label": "exposed gap near 1.25360, 103.82042",
+        "len_m": 0.9,
+        "location": {
+          "lat": 1.253595,
+          "lon": 103.820421
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 2.3,
+      "covered_ratio": 0.017,
+      "destination_snap_connector_m": 0.9,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 29.7,
+      "heat_comfort_m": 2.3,
+      "heat_comfort_ratio": 0.017,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 28.8,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 130.3,
+      "shortest_covered_ratio": 0.017,
+      "shortest_m": 130.3,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "099953",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 3.061,
+        "nearest_routed_m": 100.6,
+        "routed_stop_count": 2,
+        "service_count": 2,
+        "straight_line_stop_count": 3
+      },
+      "direct_bus_fallback": {
+        "best_expected_wait_min": 3.061,
+        "candidate_count": 2,
+        "coordinate_tolerance_m": 5.0,
+        "detour_ratio_threshold": 3.0,
+        "geometry": "straight_line_origin_to_bus_stop_not_pedestrian_route",
+        "min_extra_m_threshold": 100.0,
+        "min_missing_m_threshold": 50.0,
+        "nearest_direct_m": 73.4,
+        "nearest_graph_routed_m": 173.8,
+        "radius_m": 300.0,
+        "reason": "implausible_graph_route_to_datamall_bus_stop_within_direct_radius",
+        "reason_counts": {
+          "implausible_graph_route_to_datamall_bus_stop_within_direct_radius": 2
+        },
+        "selection_radius_m": 305.0,
+        "shortcut_ratio_threshold": 0.5,
+        "untrusted_subscores": [
+          "rain",
+          "heat",
+          "crossing"
+        ]
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 28.8,
+      "postal_universe": "qa\\p11\\d_full_w2_1200\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 9,
+        "candidate_scores": 4,
+        "nearest_routed_m": 100.6,
+        "route_results": 4,
+        "routes_within_access_range": 3
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "9c21e3cbda6df3a062881188",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 3,
+        "mrt_lrt_exit_candidates": 6
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "14521",
+          "name": "Village Hotel",
+          "routed_m": 130.3,
+          "snap_distance_m": 0.9,
+          "station": "Village Hotel",
+          "straight_line_m": 77.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25321, 103.82049",
+            "len_m": 127.1,
+            "location": {
+              "lat": 1.253208,
+              "lon": 103.82049
+            }
+          },
+          {
+            "label": "exposed gap near 1.25360, 103.82042",
+            "len_m": 0.9,
+            "location": {
+              "lat": 1.253595,
+              "lon": 103.820421
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 2.3,
+          "covered_ratio": 0.017,
+          "destination_snap_connector_m": 0.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 29.7,
+          "heat_comfort_m": 2.3,
+          "heat_comfort_ratio": 0.017,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 28.8,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 130.3,
+          "shortest_covered_ratio": 0.017,
+          "shortest_m": 130.3,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": 100.0,
+          "heat": 1.7,
+          "rain": 1.7
+        },
+        "total": 59.1
+      },
+      "bus": {
+        "best_node": {
+          "exit": "14521",
+          "name": "Village Hotel",
+          "routed_m": 130.3,
+          "snap_distance_m": 0.9,
+          "station": "Village Hotel",
+          "straight_line_m": 77.8,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.25321, 103.82049",
+            "len_m": 127.1,
+            "location": {
+              "lat": 1.253208,
+              "lon": 103.82049
+            }
+          },
+          {
+            "label": "exposed gap near 1.25360, 103.82042",
+            "len_m": 0.9,
+            "location": {
+              "lat": 1.253595,
+              "lon": 103.820421
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 2.3,
+          "covered_ratio": 0.017,
+          "destination_snap_connector_m": 0.9,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 29.7,
+          "heat_comfort_m": 2.3,
+          "heat_comfort_ratio": 0.017,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 28.8,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 130.3,
+          "shortest_covered_ratio": 0.017,
+          "shortest_m": 130.3,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 91.8,
+          "crossing": 100.0,
+          "heat": 1.7,
+          "rain": 1.7
+        },
+        "total": 59.1
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "name": "No route found",
+          "routed_m": null,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": null,
+        "paths": null,
+        "state": "NO_TRANSIT_IN_RANGE",
+        "subscores": null,
+        "total": null
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 91.8,
+      "crossing": 100.0,
+      "heat": 1.7,
+      "rain": 1.7
+    },
+    "total": 59.1
+  }
+]

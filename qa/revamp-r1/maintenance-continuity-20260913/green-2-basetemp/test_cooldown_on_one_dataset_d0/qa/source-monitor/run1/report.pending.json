@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-09-09T00:00:00+00:00",
+  "catalogSha256": "d663db0045af10ce9ac9fbfb63d384dbdaaaa7fbddb389168531fae2e4b1c7b6",
+  "baselineMeaning": "Fixture input metadata only",
+  "stateRestored": false,
+  "previousStateSha256": null,
+  "noticeDelivery": "not_configured",
+  "sources": [
+    {
+      "key": "bus",
+      "name": "Bus",
+      "adapter": "datagov_metadata",
+      "result": {
+        "outcome": "rate_limited",
+        "attempted": true,
+        "statusCode": 429,
+        "retryAt": "2026-09-12T00:00:00Z"
+      },
+      "state": {
+        "version": 1,
+        "sourceKey": "bus",
+        "sourceContext": "4fb57cb8770ce69d390a498b2ff310df780ce7a0f74f59b6502591154a7d711d",
+        "evaluatedAt": "2026-09-09T00:00:00Z",
+        "lastAttemptAt": "2026-09-09T00:00:00Z",
+        "lastSuccessfulCheckAt": null,
+        "availability": "rate_limited",
+        "availabilityReason": null,
+        "statusCode": 429,
+        "retryAt": "2026-09-12T00:00:00Z",
+        "freshness": {
+          "status": "current",
+          "publisherUpdatedAt": "2026-08-01T00:00:00Z",
+          "ageDays": 39.0,
+          "staleAfterDays": 120
+        },
+        "observedFreshness": {
+          "status": "unknown",
+          "publisherUpdatedAt": null,
+          "ageDays": null,
+          "staleAfterDays": 120
+        },
+        "latestObservation": null,
+        "lastKnownRevision": null,
+        "comparison": "unknown",
+        "priorStateInvalid": false,
+        "episode": 1,
+        "conditionId": "055162ad1cb167861938f50bb6700d4d9d44a2426f04975d2f13c4b8e2a3da97",
+        "pendingNotices": [
+          {
+            "id": "bus:1:055162ad1cb167861938f50bb6700d4d9d44a2426f04975d2f13c4b8e2a3da97",
+            "sourceKey": "bus",
+            "episode": 1,
+            "kind": "action",
+            "reasons": [
+              "rate_limited"
+            ],
+            "createdAt": "2026-09-09T00:00:00Z"
+          }
+        ],
+        "lastAcknowledgedAt": null
+      }
+    },
+    {
+      "key": "rail",
+      "name": "Rail",
+      "adapter": "datagov_metadata",
+      "result": {
+        "outcome": "deferred",
+        "attempted": false,
+        "reason": "persisted_or_current_host_cooldown",
+        "retryAt": "2026-09-12T00:00:00Z"
+      },
+      "state": {
+        "version": 1,
+        "sourceKey": "rail",
+        "sourceContext": "c68c9b1eb12df5d532841fc5ade1687dbdc60766c37abda79a5f8cd1f5372672",
+        "evaluatedAt": "2026-09-09T00:00:00Z",
+        "lastAttemptAt": null,
+        "lastSuccessfulCheckAt": null,
+        "availability": "unknown",
+        "availabilityReason": "deferred",
+        "statusCode": null,
+        "retryAt": "2026-09-12T00:00:00Z",
+        "freshness": {
+          "status": "current",
+          "publisherUpdatedAt": "2026-08-01T00:00:00Z",
+          "ageDays": 39.0,
+          "staleAfterDays": 120
+        },
+        "observedFreshness": {
+          "status": "unknown",
+          "publisherUpdatedAt": null,
+          "ageDays": null,
+          "staleAfterDays": 120
+        },
+        "latestObservation": null,
+        "lastKnownRevision": null,
+        "comparison": "unknown",
+        "priorStateInvalid": false,
+        "episode": 1,
+        "conditionId": "16aad1c2dc52f3d21b196b216a6a6a0391bd6e5d42cf8b274ec334182ecca27f",
+        "pendingNotices": [
+          {
+            "id": "rail:1:16aad1c2dc52f3d21b196b216a6a6a0391bd6e5d42cf8b274ec334182ecca27f",
+            "sourceKey": "rail",
+            "episode": 1,
+            "kind": "action",
+            "reasons": [
+              "deferred"
+            ],
+            "createdAt": "2026-09-09T00:00:00Z"
+          }
+        ],
+        "lastAcknowledgedAt": null
+      }
+    }
+  ],
+  "bounds": {
+    "maxRequests": 24,
+    "maxSeconds": 300,
+    "maxBytesPerResponse": 262144,
+    "requestSeconds": 10,
+    "perHostIntervalSeconds": 13
+  },
+  "finishedAt": "2026-09-09T00:00:00+00:00",
+  "elapsedSeconds": 0.03200000000651926,
+  "transport": {
+    "requests": 1,
+    "bodyBytes": 0,
+    "responses": []
+  },
+  "pendingNotices": [
+    {
+      "id": "bus:1:055162ad1cb167861938f50bb6700d4d9d44a2426f04975d2f13c4b8e2a3da97",
+      "sourceKey": "bus",
+      "episode": 1,
+      "kind": "action",
+      "reasons": [
+        "rate_limited"
+      ],
+      "createdAt": "2026-09-09T00:00:00Z"
+    },
+    {
+      "id": "rail:1:16aad1c2dc52f3d21b196b216a6a6a0391bd6e5d42cf8b274ec334182ecca27f",
+      "sourceKey": "rail",
+      "episode": 1,
+      "kind": "action",
+      "reasons": [
+        "deferred"
+      ],
+      "createdAt": "2026-09-09T00:00:00Z"
+    }
+  ],
+  "counts": {
+    "sources": 2,
+    "attempted": 1,
+    "outcomes": {
+      "deferred": 1,
+      "rate_limited": 1
+    }
+  },
+  "checkCompleted": false,
+  "integrity": {
+    "status": "ok",
+    "before": {
+      "pipeline/config/sources.yaml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "raw/manifest.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "after": {
+      "pipeline/config/sources.yaml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "raw/manifest.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  },
+  "persistence": {
+    "status": "verified",
+    "stateSha256": "a6a860e067de400104955ab09c35dfed98fba4b68099c17193fa324e3aad4f39"
+  },
+  "exitCode": 1,
+  "runStatus": "attention_required"
+}

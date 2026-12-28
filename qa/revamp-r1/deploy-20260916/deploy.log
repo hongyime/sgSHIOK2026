@@ -1,0 +1,94 @@
+[START] 2026-09-16 19:37:37
+{
+  "bundle": "generated_20260805_prefer_scored_routed",
+  "checks": {
+    "artifact_validation": {
+      "ok": true,
+      "overlay": {
+        "artifact_dir": "C:\\sgSHIOK2026\\tmp\\vercel_source_a8b944f18b4d452da1d84353e1ddfb1e\\web\\public\\data\\lamp_posts_v1",
+        "h3_resolution": 8,
+        "local_tile_bytes": 3026077,
+        "manifest_path": "C:\\sgSHIOK2026\\tmp\\vercel_source_a8b944f18b4d452da1d84353e1ddfb1e\\web\\public\\data\\lamp_posts_v1\\manifest.json",
+        "missing_tile_count": 0,
+        "missing_tiles_sample": [],
+        "ok": true,
+        "point_count": 126144,
+        "size_mismatch_count": 0,
+        "size_mismatches_sample": [],
+        "source_bytes": 41907845,
+        "source_sha256": "2b552c1429aaf93c544209df3da68838d708a78ec5ae86dcd2852c10b0589f29",
+        "state": "passed",
+        "tile_bytes": 3026077,
+        "tile_count": 700,
+        "tile_index_count": 700,
+        "warning": null
+      },
+      "static": {
+        "errors": [],
+        "file_count": 4845,
+        "geometry_postals": 114140,
+        "geometry_postals_with_route_segments": 114140,
+        "indexed_postals": 124443,
+        "input_dir": "C:\\sgSHIOK2026\\tmp\\vercel_source_a8b944f18b4d452da1d84353e1ddfb1e\\web\\public\\data\\generated_20260805_prefer_scored_routed",
+        "ok": true,
+        "score_prefixes": 542,
+        "transit_features": 6011,
+        "warnings": []
+      }
+    },
+    "input_identity": {
+      "filesVerified": 5798,
+      "generatedFilePolicy": [
+        "web/next-env.d.ts",
+        "web/tsconfig.tsbuildinfo"
+      ],
+      "generatedTreePolicy": [
+        "web/.next",
+        "web/node_modules"
+      ],
+      "ok": true,
+      "releaseManifestSha256": "26f9dbebbad7bbcac3ed3f9ea69aebc3d4281b873f86bf0558861ca85cd035bd",
+      "sourceRevision": "4cff5ed62e486989e6534ee8a2f63c22587c0b10",
+      "stageRoot": "C:\\sgSHIOK2026\\tmp\\vercel_source_a8b944f18b4d452da1d84353e1ddfb1e",
+      "status": "verified_not_deployed"
+    },
+    "npm_audit": {
+      "cleanup_complete": null,
+      "error": null,
+      "ok": true,
+      "returncode": 0,
+      "vulnerability_count": 0
+    },
+    "remote_configuration": {
+      "ok": true,
+      "outputDirectory": null,
+      "production_variable_keys_checked": [],
+      "project": {
+        "accountId": "team_ARK7HKobyCMp0PCArQTLxbz6",
+        "framework": "nextjs",
+        "id": "prj_y6GIQUdEyXXmtg3UTWkcJECKHdEE",
+        "name": "sgshiok",
+        "rootDirectory": "web"
+      }
+    }
+  },
+  "deploy_executed": false,
+  "deploy_source_dir": "C:\\sgSHIOK2026\\tmp\\vercel_source_a8b944f18b4d452da1d84353e1ddfb1e",
+  "errors": [
+    "[WinError 1314] A required privilege is not held by the client: 'C:\\\\sgSHIOK2026\\\\web\\\\node_modules' -> 'C:\\\\sgSHIOK2026\\\\tmp\\\\vercel_source_a8b944f18b4d452da1d84353e1ddfb1e\\\\web\\\\node_modules'"
+  ],
+  "failed_step": "dependency_link",
+  "mode": "production",
+  "ok": false,
+  "overlay": "lamp_posts_v1",
+  "production_smoke_verified": false,
+  "ready_to_submit": false,
+  "release_manifest_sha256": "26f9dbebbad7bbcac3ed3f9ea69aebc3d4281b873f86bf0558861ca85cd035bd",
+  "source_revision": "4cff5ed62e486989e6534ee8a2f63c22587c0b10",
+  "state": "blocked_before_submission",
+  "target": {
+    "project": "sgshiok",
+    "scope": "theprawnvercel"
+  }
+}
+[EXIT 1] 2026-09-16 20:19:32

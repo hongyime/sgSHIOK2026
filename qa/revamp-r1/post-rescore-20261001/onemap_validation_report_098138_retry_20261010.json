@@ -1,0 +1,167 @@
+{
+  "area_summary": [],
+  "bundle": "generated_20261010_full_rescore_phase4_merged",
+  "cache_dir": "raw\\validation\\onemap_walk_od_retry_20261010",
+  "cached_results": 0,
+  "complete_cache_coverage": false,
+  "direction_summary": [],
+  "distance_sanity_summary": {},
+  "gate_metrics": {
+    "filter_excluded_count": 0,
+    "filtered_row_count": 0,
+    "median_abs_pct_delta": null,
+    "p95_abs_pct_delta": null,
+    "project_snap_bug_ratio": 0.98,
+    "require_distance_sanity_plausible": true
+  },
+  "gate_passed": false,
+  "generated_at": "2026-10-10T08:55:32.242226+00:00",
+  "invalid_cache_preview": [
+    {
+      "area": "SOUTHERN_ISLANDS",
+      "best_node_name": "Resorts World Sentosa",
+      "best_node_type": "bus_stop",
+      "cache_key": "dd683b3c37c522f8e67d329805d15665800c26dbeb945cded1d5fb36de88e388",
+      "endpoint_source": "postal_universe_to_transit_poi",
+      "onemap_walk_m": 0.0,
+      "postal": "098138",
+      "project_shortest_m": 166.5,
+      "reason": "missing_or_non_positive_distance"
+    }
+  ],
+  "invalid_cache_results": 1,
+  "median_abs_delta_m": null,
+  "median_abs_pct_delta": null,
+  "missing_cache_postals_preview": [],
+  "missing_cache_results": 0,
+  "ok": false,
+  "onemap_walk_bucket_summary": [],
+  "p95_abs_delta_m": null,
+  "p95_abs_pct_delta": null,
+  "results": [],
+  "results_preview": [],
+  "retryable_cache_preview": [],
+  "retryable_cache_results": 0,
+  "route_trust_summary": [],
+  "routing_type_summary": [],
+  "sample_size": 1,
+  "subset_summary": {
+    "all_valid_cached": {
+      "count": 0,
+      "median_abs_delta_m": null,
+      "median_abs_pct_delta": null,
+      "over_25_pct_count": 0,
+      "over_50_pct_count": 0,
+      "p95_abs_delta_m": null,
+      "p95_abs_pct_delta": null,
+      "thresholds_passed": null
+    },
+    "endpoint_connector": {
+      "count": 0,
+      "median_abs_delta_m": null,
+      "median_abs_pct_delta": null,
+      "over_25_pct_count": 0,
+      "over_50_pct_count": 0,
+      "p95_abs_delta_m": null,
+      "p95_abs_pct_delta": null,
+      "thresholds_passed": null
+    },
+    "endpoint_connector_plausible_onemap_distance": {
+      "count": 0,
+      "median_abs_delta_m": null,
+      "median_abs_pct_delta": null,
+      "over_25_pct_count": 0,
+      "over_50_pct_count": 0,
+      "p95_abs_delta_m": null,
+      "p95_abs_pct_delta": null,
+      "thresholds_passed": null
+    },
+    "graph_routed_bus_stop": {
+      "count": 0,
+      "median_abs_delta_m": null,
+      "median_abs_pct_delta": null,
+      "over_25_pct_count": 0,
+      "over_50_pct_count": 0,
+      "p95_abs_delta_m": null,
+      "p95_abs_pct_delta": null,
+      "thresholds_passed": null
+    },
+    "graph_routed_bus_stop_plausible_onemap_distance": {
+      "count": 0,
+      "median_abs_delta_m": null,
+      "median_abs_pct_delta": null,
+      "over_25_pct_count": 0,
+      "over_50_pct_count": 0,
+      "p95_abs_delta_m": null,
+      "p95_abs_pct_delta": null,
+      "thresholds_passed": null
+    },
+    "graph_routed_mrt_lrt": {
+      "count": 0,
+      "median_abs_delta_m": null,
+      "median_abs_pct_delta": null,
+      "over_25_pct_count": 0,
+      "over_50_pct_count": 0,
+      "p95_abs_delta_m": null,
+      "p95_abs_pct_delta": null,
+      "thresholds_passed": null
+    },
+    "graph_routed_mrt_lrt_plausible_onemap_distance": {
+      "count": 0,
+      "median_abs_delta_m": null,
+      "median_abs_pct_delta": null,
+      "over_25_pct_count": 0,
+      "over_50_pct_count": 0,
+      "p95_abs_delta_m": null,
+      "p95_abs_pct_delta": null,
+      "thresholds_passed": null
+    },
+    "graph_routed_without_endpoint_connector": {
+      "count": 0,
+      "median_abs_delta_m": null,
+      "median_abs_pct_delta": null,
+      "over_25_pct_count": 0,
+      "over_50_pct_count": 0,
+      "p95_abs_delta_m": null,
+      "p95_abs_pct_delta": null,
+      "thresholds_passed": null
+    },
+    "graph_routed_without_endpoint_connector_plausible_onemap_distance": {
+      "count": 0,
+      "median_abs_delta_m": null,
+      "median_abs_pct_delta": null,
+      "over_25_pct_count": 0,
+      "over_50_pct_count": 0,
+      "p95_abs_delta_m": null,
+      "p95_abs_pct_delta": null,
+      "thresholds_passed": null
+    },
+    "non_tiny_onemap_walk_gt_20m": {
+      "count": 0,
+      "median_abs_delta_m": null,
+      "median_abs_pct_delta": null,
+      "over_25_pct_count": 0,
+      "over_50_pct_count": 0,
+      "p95_abs_delta_m": null,
+      "p95_abs_pct_delta": null,
+      "thresholds_passed": null
+    },
+    "plausible_onemap_distance": {
+      "count": 0,
+      "median_abs_delta_m": null,
+      "median_abs_pct_delta": null,
+      "over_25_pct_count": 0,
+      "over_50_pct_count": 0,
+      "p95_abs_delta_m": null,
+      "p95_abs_pct_delta": null,
+      "thresholds_passed": null
+    }
+  },
+  "thresholds": {
+    "median_abs_pct_delta_max": 12.0,
+    "p95_abs_pct_delta_max": 100.0
+  },
+  "top_outliers_by_direction": {},
+  "top_outliers_preview": [],
+  "transit_type_summary": []
+}

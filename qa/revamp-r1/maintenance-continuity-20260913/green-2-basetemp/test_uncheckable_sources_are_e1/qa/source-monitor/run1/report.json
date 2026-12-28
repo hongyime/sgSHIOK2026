@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-09-09T00:00:00+00:00",
+  "catalogSha256": "02aaa1f9aaae565585ec35e975156d77092e138fda911448dac6a96160d4a3eb",
+  "baselineMeaning": "Fixture input metadata only",
+  "stateRestored": false,
+  "previousStateSha256": null,
+  "noticeDelivery": "not_configured",
+  "sources": [
+    {
+      "key": "rail",
+      "name": "Rail",
+      "adapter": "unsupported",
+      "result": {
+        "outcome": "unsupported",
+        "attempted": false
+      },
+      "state": {
+        "version": 1,
+        "sourceKey": "rail",
+        "sourceContext": "c68c9b1eb12df5d532841fc5ade1687dbdc60766c37abda79a5f8cd1f5372672",
+        "evaluatedAt": "2026-09-09T00:00:00Z",
+        "lastAttemptAt": null,
+        "lastSuccessfulCheckAt": null,
+        "availability": "unsupported",
+        "availabilityReason": null,
+        "statusCode": null,
+        "retryAt": null,
+        "freshness": {
+          "status": "current",
+          "publisherUpdatedAt": "2026-08-01T00:00:00Z",
+          "ageDays": 39.0,
+          "staleAfterDays": 120
+        },
+        "observedFreshness": {
+          "status": "unknown",
+          "publisherUpdatedAt": null,
+          "ageDays": null,
+          "staleAfterDays": 120
+        },
+        "latestObservation": null,
+        "lastKnownRevision": null,
+        "comparison": "unknown",
+        "priorStateInvalid": false,
+        "episode": 1,
+        "conditionId": "247321134709d43c53b480df431cd901d41bf0c5c59b462bcb300bb6bd58ae93",
+        "pendingNotices": [
+          {
+            "id": "rail:1:247321134709d43c53b480df431cd901d41bf0c5c59b462bcb300bb6bd58ae93",
+            "sourceKey": "rail",
+            "episode": 1,
+            "kind": "action",
+            "reasons": [
+              "unsupported"
+            ],
+            "createdAt": "2026-09-09T00:00:00Z"
+          }
+        ],
+        "lastAcknowledgedAt": null
+      }
+    }
+  ],
+  "bounds": {
+    "maxRequests": 24,
+    "maxSeconds": 300,
+    "maxBytesPerResponse": 262144,
+    "requestSeconds": 10,
+    "perHostIntervalSeconds": 13
+  },
+  "finishedAt": "2026-09-09T00:00:00+00:00",
+  "elapsedSeconds": 0.03200000000651926,
+  "transport": {
+    "requests": 0,
+    "bodyBytes": 0,
+    "responses": []
+  },
+  "pendingNotices": [
+    {
+      "id": "rail:1:247321134709d43c53b480df431cd901d41bf0c5c59b462bcb300bb6bd58ae93",
+      "sourceKey": "rail",
+      "episode": 1,
+      "kind": "action",
+      "reasons": [
+        "unsupported"
+      ],
+      "createdAt": "2026-09-09T00:00:00Z"
+    }
+  ],
+  "counts": {
+    "sources": 1,
+    "attempted": 0,
+    "outcomes": {
+      "unsupported": 1
+    }
+  },
+  "checkCompleted": true,
+  "integrity": {
+    "status": "ok",
+    "before": {
+      "pipeline/config/sources.yaml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "raw/manifest.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "after": {
+      "pipeline/config/sources.yaml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "raw/manifest.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  },
+  "persistence": {
+    "status": "verified",
+    "stateSha256": "7a5f136d243b779a9dfbe5cbb746718d20d53b4b1f55549004a20b36e8c19333"
+  },
+  "exitCode": 1,
+  "runStatus": "attention_required"
+}

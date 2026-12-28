@@ -1,0 +1,70 @@
+commit 52e03a8ce891e3ffcaf9397217d489a8dfabace0
+Author:     b <66017805+bryanseah234@users.noreply.github.com>
+AuthorDate: Fri Aug 14 18:11:30 2026 +0800
+Commit:     b <66017805+bryanseah234@users.noreply.github.com>
+CommitDate: Fri Aug 14 18:11:30 2026 +0800
+
+    fix: resolve diag script raw paths from repo root
+
+diff --git a/pipeline/diag_c2.py b/pipeline/diag_c2.py
+index 50894bf..85ab307 100644
+--- a/pipeline/diag_c2.py
++++ b/pipeline/diag_c2.py
+@@ -3,7 +3,7 @@ import zipfile
+ import geopandas as gpd
+ from pathlib import Path
+ 
+-raw_dir = Path("X:/01 REPOSITORIES/SHIOK/raw")
++raw_dir = Path(__file__).resolve().parents[1] / "raw"
+ 
+ 
+ def get_gdf_from_zip(pattern):
+diff --git a/pipeline/diag_f3.py b/pipeline/diag_f3.py
+index b9b49bd..5c1814e 100644
+--- a/pipeline/diag_f3.py
++++ b/pipeline/diag_f3.py
+@@ -1,8 +1,11 @@
+ import json
+ from pathlib import Path
+ 
+-path = Path(
+-    "X:/01 REPOSITORIES/SHIOK/raw/7c987511548de3a82da403cabca02702031e02ade8703a9e401417883dfeb702/building_points.geojson"
++path = (
++    Path(__file__).resolve().parents[1]
++    / "raw"
++    / "7c987511548de3a82da403cabca02702031e02ade8703a9e401417883dfeb702"
++    / "building_points.geojson"
+ )
+ if path.exists():
+     with open(path, "r", encoding="utf-8") as f:
+diff --git a/pipeline/diag_linkway_length.py b/pipeline/diag_linkway_length.py
+index b97418d..f08f6cd 100644
+--- a/pipeline/diag_linkway_length.py
++++ b/pipeline/diag_linkway_length.py
+@@ -5,7 +5,7 @@ from pathlib import Path
+ 
+ 
+ def get_linkways():
+-    raw_dir = Path("X:/01 REPOSITORIES/SHIOK/raw")
++    raw_dir = Path(__file__).resolve().parents[1] / "raw"
+     zip_path = list(raw_dir.rglob("covered_linkway.zip"))
+     if not zip_path:
+         print("covered_linkway.zip not found")
+diff --git a/pipeline/diag_traffic_signals.py b/pipeline/diag_traffic_signals.py
+index fd6fac5..3ab21fe 100644
+--- a/pipeline/diag_traffic_signals.py
++++ b/pipeline/diag_traffic_signals.py
+@@ -4,8 +4,11 @@ import zipfile
+ import geopandas as gpd
+ from pathlib import Path
+ 
+-zip_path = Path(
+-    "X:/01 REPOSITORIES/SHIOK/raw/942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af/traffic_signals.zip"
++zip_path = (
++    Path(__file__).resolve().parents[1]
++    / "raw"
++    / "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
++    / "traffic_signals.zip"
+ )
+ if not zip_path.exists():
+     print("Traffic signals zip not found")

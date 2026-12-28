@@ -1,0 +1,32 @@
+{
+  "bundle": "generated_20261010_full_rescore_phase4_merged",
+  "bundle_manifest_sha256": "227f0fa8b906cc0cbc6cbf17d3a97ec5fc0c0ae2f06a31919f78a9be427e68a2",
+  "checks": {
+    "both_domains_serve_exact_candidate_manifest": true,
+    "both_home_pages_200": true,
+    "client_page_chunk_contains_candidate_bundle": true,
+    "configured_domains_verified": true,
+    "production_aliases_attached": true,
+    "provider_ready": true,
+    "publisher_release_gates": true
+  },
+  "completed_date": "2026-10-11",
+  "data_as_of": "2026-08-25T12:35:08.603848+00:00",
+  "deployment": {
+    "contextName": "theprawnvercel",
+    "id": "dpl_CYm6EAxHRq37XDcptzpQRBi5VEP3",
+    "name": "sgshiok",
+    "readyState": "READY",
+    "target": "production",
+    "url": "sgshiok-ninso3w78-theprawnvercel.vercel.app"
+  },
+  "ok": true,
+  "production_smoke_verified": true,
+  "receipts": [
+    "qa/revamp-r1/post-rescore-20261001/phase4_production_publish_resume_stage_20261011.json",
+    "qa/revamp-r1/post-rescore-20261001/phase4_production_smoke_20261011.json",
+    "qa/revamp-r1/post-rescore-20261001/phase4_production_runtime_smoke_20261011.json"
+  ],
+  "release_manifest_sha256": "7338227aa7d98ffed479762484191be4d73060661cda1fa1b7df91723d619a38",
+  "source_revision": "643c862bd8b69157605952b2b2d9bde788401462"
+}

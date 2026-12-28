@@ -1,0 +1,169 @@
+installed_dependencies=ok
+✔ test entry refuses the real MapLibre 6.4.1 lock versus 6.1.0 install shape before Vitest (269.5651ms)
+✔ matching versions may launch the test entry (914.267ms)
+✔ a failing native guard contract suite prevents Vitest from starting (571.327ms)
+✔ build entry refuses stale dependencies before even the preparation double (329.5315ms)
+✔ matching build reaches only the refusing preparation double, never Next (382.7055ms)
+✔ release CLI checks dependencies before retention/build with installed 6.1.0 (206.7397ms)
+✔ release CLI checks dependencies before retention/build with installed 6.4.1 (208.6129ms)
+✔ reports exact resolved versions for runtime and development dependencies (33.4479ms)
+✔ development dependency drift also fails (45.3318ms)
+✔ a manifest edit without matching lock-root metadata is not accepted (45.2295ms)
+✔ refuses invalid JSON in package.json (44.3311ms)
+✔ refuses null in package.json (27.6219ms)
+✔ refuses [] in package.json (27.5993ms)
+✔ refuses invalid JSON in package-lock.json (27.0952ms)
+✔ refuses null in package-lock.json (26.012ms)
+✔ refuses [] in package-lock.json (26.7697ms)
+✔ refuses invalid JSON in node_modules/maplibre-gl/package.json (31.2561ms)
+✔ refuses null in node_modules/maplibre-gl/package.json (24.733ms)
+✔ refuses [] in node_modules/maplibre-gl/package.json (27.4421ms)
+✔ refuses malformed dependencies (28.5086ms)
+✔ refuses malformed devDependencies (43.1168ms)
+✔ unsupported lock format 1 fails closed (45.2825ms)
+✔ unsupported lock format 4 fails closed (43.9354ms)
+✔ unsupported lock format "3" fails closed (39.9706ms)
+✔ unsupported lock format null fails closed (59.0653ms)
+✔ lock v2 resolved-package metadata is supported (47.5002ms)
+✔ refuses unresolved lock entry null (48.0879ms)
+✔ refuses unresolved lock entry {} (32.729ms)
+✔ refuses unresolved lock entry {"link":true,"version":"6.4.1"} (31.2287ms)
+✔ refuses unresolved lock entry {"version":""} (51.0643ms)
+✔ missing installed package is reported without loading or executing it (52.2347ms)
+✔ refuses unsafe dependency name ../escape (59.3886ms)
+✔ refuses unsafe dependency name @scope/../../escape (49.3382ms)
+✔ refuses unsafe dependency name C:\escape (57.0731ms)
+✔ refuses unsafe dependency name /escape (49.3324ms)
+✔ refuses unsafe dependency name @scope\escape (63.9331ms)
+✔ refuses unsafe dependency name .hidden (57.4725ms)
+✔ scoped packages and a dependency listed in both sections are checked once (58.0716ms)
+✔ empty dependency metadata cannot authorize a vacuous success (52.6543ms)
+✔ matching null dependencies sections are invalid, not absent (57.852ms)
+✔ matching null devDependencies sections are invalid, not absent (47.2084ms)
+✔ package executable exports are never imported by the version check (48.2079ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4699.9763
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v4.1.11 C:/sgSHIOK2026/web
+
+ ❯ lib/__tests__/deployment.test.ts (34 tests | 1 failed) 703ms
+     × uploads the active generated data bundle to Vercel 30ms
+ ❯ lib/__tests__/source-freshness.test.ts (43 tests | 1 failed) 139ms
+     × pins the historical manifest-only check and does not manufacture a release timestamp 19ms
+ ❯ lib/__tests__/data-base.test.ts (5 tests | 1 failed) 25ms
+     × keeps pinned first-load metadata aligned with the recorded manifest fixture 14ms
+ ❯ lib/__tests__/accessibility-render.test.tsx (47 tests | 2 failed) 628ms
+     × separates recorded source updates, static check, bundle generation and unknown publication 35ms
+     × keeps a known publisher date distinct from unknown freshness 9ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  lib/__tests__/accessibility-render.test.tsx > rendered accessibility output > separates recorded source updates, static check, bundle generation and unknown publication
+AssertionError: expected '<details class="_dataLimits_00c8fe"><…' to contain '30 Aug 2026, 01:23 SGT'
+
+Expected: "30 Aug 2026, 01:23 SGT"
+Received: "<details class="_dataLimits_00c8fe"><summary>About data</summary><div class="_dataBody_00c8fe"><p><strong>Bundle data reference:</strong> <time dateTime="2026-08-01T21:49:20.977Z">2 Aug 2026, 05:49 SGT</time></p><p><strong>Bundle generated:</strong> <time dateTime="2026-08-05T14:00:15.974Z">5 Aug 2026, 22:00 SGT</time></p><p><strong>Publication date:</strong> Unknown</p><p><strong>Last recorded source-age check:</strong> Unknown</p><p>Some newer addresses and some locked scores are not in this release.</p><p>Address list: June 2020 OneMap-derived postal scrape; newer developments may be missing.</p><details class="_freshnessDetails_00c8fe"><summary>Source freshness detail</summary><p>P19 v2 28 Aug 2026 public-source sample: 6 coordinate-backed HDB missing rows (SUN PLAZA SPRING and YISHUN BEACON, three postals each) plus 2 unverified MCST address candidates (CANAAN and MYRA) out of 976 sampled 2021-2026 public-source rows with postals: 0.61% confirmed, or 0.82% including address-quality warnings. This is sampled evidence, not a complete missing-address count or approval to replace the June 2020 address list.</p><p>28 Aug 2026 OSM addr:postcode coverage cross-check: 25,919 valid distinct postcodes measured; 25,899 overlap the 124,443 June 2020 address-list postcodes, with 20 valid OSM-only postcodes. OSM remains geometry evidence, not the address registry.</p></details><p>NParks Leaf Area Index is a freshness-only reference table here; walk heat evidence uses shelter plus sparse walk-adjacent greenery geometry, not LAI or measured temperature.</p><p>Sources: LTA/data.gov.sg and OneMap/SLA for official data; OpenStreetMap contributes geometry evidence, not the address registry (© OpenStreetMap contributors, <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">ODbL</a>). <a href="https://github.com/hongyime/sgSHIOK2026/blob/main/ATTRIBUTION.md" target="_blank" rel="noopener noreferrer">ATTRIBUTION.md</a></p><p>Heat estimate: shelter plus sparse nearby greenery, not measured temperature</p></div></details>"
+
+ ❯ lib/__tests__/accessibility-render.test.tsx:250:18
+    248|     expect(html).toMatch(/Publication date:<\/strong> Unknown/);
+    249|     expect(html).toContain("Last recorded source-age check:");
+    250|     expect(html).toContain("30 Aug 2026, 01:23 SGT");
+       |                  ^
+    251|     expect(html).toContain("Static manifest-only check, not live monit…
+    252|     expect(html).toContain("Covered Linkway");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  lib/__tests__/accessibility-render.test.tsx > rendered accessibility output > keeps a known publisher date distinct from unknown freshness
+AssertionError: expected '<details class="_dataLimits_00c8fe"><…' to match /Covered Li…/time>\. Freshness unknown\.
+
+- Expected:
+/Covered Linkway:[\s\S]*?6 Mar 2026, 16:24 SGT<\/time>\. Freshness unknown\./
+
++ Received:
+"<details class=\"_dataLimits_00c8fe\"><summary>About data</summary><div class=\"_dataBody_00c8fe\"><p><strong>Bundle data reference:</strong> Unknown</p><p><strong>Bundle generated:</strong> Unknown</p><p><strong>Publication date:</strong> Unknown</p><p><strong>Last recorded source-age check:</strong> Unknown</p><p>Some newer addresses and some locked scores are not in this release.</p><p>Address list: June 2020 OneMap-derived postal scrape; newer developments may be missing.</p><details class=\"_freshnessDetails_00c8fe\"><summary>Source freshness detail</summary><p>P19 v2 28 Aug 2026 public-source sample: 6 coordinate-backed HDB missing rows (SUN PLAZA SPRING and YISHUN BEACON, three postals each) plus 2 unverified MCST address candidates (CANAAN and MYRA) out of 976 sampled 2021-2026 public-source rows with postals: 0.61% confirmed, or 0.82% including address-quality warnings. This is sampled evidence, not a complete missing-address count or approval to replace the June 2020 address list.</p><p>28 Aug 2026 OSM addr:postcode coverage cross-check: 25,919 valid distinct postcodes measured; 25,899 overlap the 124,443 June 2020 address-list postcodes, with 20 valid OSM-only postcodes. OSM remains geometry evidence, not the address registry.</p></details><p>NParks Leaf Area Index is a freshness-only reference table here; walk heat evidence uses shelter plus sparse walk-adjacent greenery geometry, not LAI or measured temperature.</p><p>Sources: LTA/data.gov.sg and OneMap/SLA for official data; OpenStreetMap contributes geometry evidence, not the address registry (© OpenStreetMap contributors, <a href=\"https://opendatacommons.org/licenses/odbl/1-0/\" target=\"_blank\" rel=\"noopener noreferrer\">ODbL</a>). <a href=\"https://github.com/hongyime/sgSHIOK2026/blob/main/ATTRIBUTION.md\" target=\"_blank\" rel=\"noopener noreferrer\">ATTRIBUTION.md</a></p><p>Heat estimate: shelter plus sparse nearby greenery, not measured temperature</p></div></details>"
+
+ ❯ lib/__tests__/accessibility-render.test.tsx:272:20
+    270|     try {
+    271|       const html = renderToStaticMarkup(<DataDetails manifest={null} /…
+    272|       expect(html).toMatch(/Covered Linkway:[\s\S]*?6 Mar 2026, 16:24 …
+       |                    ^
+    273|       expect(html).toMatch(/Bus Stops: Unknown\. Update date unknown\.…
+    274|     } finally { mock.mockRestore(); }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  lib/__tests__/data-base.test.ts > normalizeDataBase > keeps pinned first-load metadata aligned with the recorded manifest fixture
+AssertionError: expected 'generated_20261010_full_rescore_phase…' to be 'generated_20261002_full_rescore_bus_r…' // Object.is equality
+
+Expected: "generated_20261002_full_rescore_bus_remodel_network_repair"
+Received: "generated_20261010_full_rescore_phase4_merged"
+
+ ❯ lib/__tests__/data-base.test.ts:33:31
+     31|     const fixtureBytes = readFileSync(join(__dirname, "fixtures/publis…
+     32|
+     33|     expect(dataBundle.bundle).toBe(fixtureProvenance.bundle);
+       |                               ^
+     34|     expect(dataBundle.bundle).toBe(manifestFixture.bundle);
+     35|     expect(createHash("sha256").update(fixtureBytes).digest("hex")).to…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  lib/__tests__/deployment.test.ts > deployment packaging > uploads the active generated data bundle to Vercel
+AssertionError: expected '.next/\n.vercel/\nnode_modules/\npubl…' to contain '!public/data/generated_20261010_full_…'
+
+- Expected
++ Received
+
+- !public/data/generated_20261010_full_rescore_phase4_merged/
++ .next/
++ .vercel/
++ node_modules/
++ public/data/generated_*/
++ !public/data/generated_20260805_prefer_scored_routed/
++ !public/data/generated_20260805_prefer_scored_routed/**
++ !public/data/generated_20261002_full_rescore_bus_remodel_network_repair/
++ !public/data/generated_20261002_full_rescore_bus_remodel_network_repair/**
++
+
+ ❯ lib/__tests__/deployment.test.ts:19:23
+     17|
+     18|     expect(webIgnore).toContain("public/data/generated_*/");
+     19|     expect(webIgnore).toContain(`!public/data/${activeBundle}/`);
+       |                       ^
+     20|     expect(webIgnore).toContain(`!public/data/${activeBundle}/**`);
+     21|     expect(rootIgnore).toContain("web/public/data/generated_*/");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+ FAIL  lib/__tests__/source-freshness.test.ts > currently recorded metadata, not a new freshness baseline > pins the historical manifest-only check and does not manufacture a release timestamp
+AssertionError: expected 'generated_20261002_full_rescore_bus_r…' to be 'generated_20261010_full_rescore_phase…' // Object.is equality
+
+Expected: "generated_20261010_full_rescore_phase4_merged"
+Received: "generated_20261002_full_rescore_bus_remodel_network_repair"
+
+ ❯ lib/__tests__/source-freshness.test.ts:98:46
+     96| describe('currently recorded metadata, not a new freshness baseline', …
+     97|   it('pins the historical manifest-only check and does not manufacture…
+     98|     expect(RECORDED_SOURCE_FRESHNESS.bundle).toBe(bundle.bundle);
+       |                                              ^
+     99|     expect(RECORDED_SOURCE_FRESHNESS.checkedAt).toBe('2026-08-29T17:23…
+    100|     expect(RECORDED_SOURCE_FRESHNESS.checkKind).toBe('manifest-only');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+
+
+ Test Files  4 failed | 82 passed (86)
+      Tests  5 failed | 3352 passed (3357)
+   Start at  03:10:53
+   Duration  104.43s (transform 8.19s, setup 0ms, import 16.91s, tests 38.12s, environment 31ms)
+

@@ -1,0 +1,30 @@
+{
+  "target": "production",
+  "url_path": "/?postal=018956",
+  "http_404s": [
+    {
+      "status": 404,
+      "path": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/prefix-index.json.gz",
+      "resource_type": "fetch"
+    },
+    {
+      "status": 404,
+      "path": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/geom/h3/886520db39fffff.json.gz",
+      "resource_type": "fetch"
+    },
+    {
+      "status": 404,
+      "path": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/scores/DOWNTOWN_CORE_PART_001.json.gz",
+      "resource_type": "fetch"
+    },
+    {
+      "status": 404,
+      "path": "https://sgshiok.vercel.app/data/generated_20261010_full_rescore_phase4_merged/transit/h3/886520db3dfffff.json.gz",
+      "resource_type": "fetch"
+    }
+  ],
+  "page_errors": [],
+  "api_paths": [],
+  "http_status": 200,
+  "map_ready": true
+}

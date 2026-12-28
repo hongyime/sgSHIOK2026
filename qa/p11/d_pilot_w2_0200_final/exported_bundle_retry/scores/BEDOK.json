@@ -1,0 +1,392 @@
+[
+  {
+    "best_node": {
+      "exit": "72011",
+      "name": "Blk 322",
+      "routed_m": 162.1,
+      "snap_distance_m": 13.4,
+      "station": "Blk 322",
+      "straight_line_m": 83.7,
+      "type": "bus_stop"
+    },
+    "candidates": [
+      {
+        "direct_distance_m": 30.6,
+        "geometry_ref": "145803_bus:72019",
+        "node_id": "bus:72019",
+        "node_name": "Opp Blk 322",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.407,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 66.2,
+          "shortest_m": 66.2
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 83.7,
+        "geometry_ref": "145803_bus:72011",
+        "node_id": "bus:72011",
+        "node_name": "Blk 322",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.717,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 162.1,
+          "shortest_m": 162.1
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "sheltered",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 237.6,
+        "geometry_ref": "145803_bus:72029",
+        "node_id": "bus:72029",
+        "node_name": "Opp Blk 646",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 308.9,
+          "shortest_m": 308.9
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "shortest_due_to_detour",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 239.8,
+        "geometry_ref": "145803_bus:72021",
+        "node_id": "bus:72021",
+        "node_name": "Blk 646",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.0,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 333.2,
+          "shortest_m": 333.2
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "shortest_due_to_detour",
+        "state": "SCORED"
+      },
+      {
+        "direct_distance_m": 259.2,
+        "geometry_ref": "145803_bus:71099",
+        "node_id": "bus:71099",
+        "node_name": "Blk 311",
+        "node_type": "bus_stop",
+        "paths": {
+          "covered_ratio": 0.377,
+          "detour_pct": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 356.0,
+          "shortest_m": 356.0
+        },
+        "route_trust": "graph_routed_bus_stop",
+        "routing_type": "shortest_due_to_detour",
+        "state": "SCORED"
+      }
+    ],
+    "data_as_of": "2026-08-01T21:49:20.977890+00:00",
+    "exposure_gaps": [
+      {
+        "label": "exposed gap near 1.32874, 103.90573",
+        "len_m": 32.4,
+        "location": {
+          "lat": 1.328745,
+          "lon": 103.905731
+        }
+      },
+      {
+        "label": "exposed gap near 1.32818, 103.90543",
+        "len_m": 13.4,
+        "location": {
+          "lat": 1.32818,
+          "lon": 103.905425
+        }
+      }
+    ],
+    "paths": {
+      "bus_stop_access_connector_m": 0.0,
+      "covered_m": 116.2,
+      "covered_ratio": 0.717,
+      "destination_snap_connector_m": 13.4,
+      "detour_pct": 0.0,
+      "endpoint_snap_connector_m": 31.3,
+      "heat_comfort_m": 116.2,
+      "heat_comfort_ratio": 0.717,
+      "mrt_lrt_exit_access_connector_m": 0.0,
+      "origin_snap_connector_m": 17.9,
+      "routing_type": "sheltered",
+      "shade_m": 0.0,
+      "shade_ratio": 0.0,
+      "sheltered_m": 162.1,
+      "shortest_covered_ratio": 0.717,
+      "shortest_m": 162.1,
+      "shortest_shade_ratio": 0.0
+    },
+    "postal": "145803",
+    "provenance": {
+      "bus_connectivity": {
+        "expected_wait_min": 0.152,
+        "nearest_routed_m": 41.5,
+        "routed_stop_count": 2,
+        "service_count": 31,
+        "straight_line_stop_count": 6
+      },
+      "candidate_selection": {
+        "node_set_eligible_count": 5,
+        "reason": "excluded_graph_routed_bus_candidates_beyond_routed_cap_from_default_choice",
+        "selected_total_rank": 1,
+        "skipped_ineligible_count": 4
+      },
+      "manifest": "raw/manifest.json",
+      "network_digest": "e459daf2085fc291773765c1",
+      "origin_snap_distance_m": 17.9,
+      "postal_universe": "qa\\p11\\d_pilot_w2_0200_final\\partitions\\part02_of02.parquet",
+      "routing": {
+        "detour_budget": 1.25,
+        "network": "processed\\network_island.parquet",
+        "shelter_lambda": 2.0
+      },
+      "routing_diagnostics": {
+        "candidate_destination_nodes": 10,
+        "candidate_scores": 10,
+        "nearest_routed_m": 41.5,
+        "route_results": 10,
+        "routes_within_access_range": 9
+      },
+      "scoring_fingerprint_digest": "1e312a49f13cdc8a42902b1e",
+      "scoring_input_digest": "c414a291814de303e1cae20a",
+      "source_hashes": {
+        "bus_routes": "a52a1503aa2d68a0a9e59703ea96a9c0e6cff1720e10d0479384c6f97a88f829",
+        "bus_services": "2d2b12b89ed2b2314be7d1ac2738afbdcd2af10a07a7cb6db1fb890d56348e2f",
+        "bus_stops": "0362ab970c661de6b322a3372c9ab980faf49805921891a7a1da260687a16a4a",
+        "covered_linkway": "d943fe2a992ad50c449c40484e0c642da480598b17f6008907c7b253d87b19ee",
+        "leaf_area_index": "26281dbacf4d8707df48d40b83060c65bf81c3f1a39ff81aebaefb8fd628c899",
+        "mrt_lrt_exits": "a7eaa90f30991dc0ac4aa970d704123ce3ec9e60c82b42c32a32e74be7dc0327",
+        "nparks_heritage_road_green_buffers": "87238ae673f898a30b1fcbf5b5527625b4c49c7aa1769567adb92b93b9b685b5",
+        "nparks_heritage_trees": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+        "nparks_nature_ways": "9b4e0e1e9d868cc9bff468e1b3028214707f2a41661bc8f279c61e88094f2d11",
+        "nparks_park_connector_loop": "83c1838bea9ee355d2ba52c2060eb185612dd0e2e3fdb113aff9cdd6e5c27efd",
+        "nparks_tracks": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+        "osm_extract": "0cd4f995c2ab6b38b2985ba9417861e93dc1f58c8ffae06c3deecc37f259128d",
+        "overhead_bridge_underpass": "bfa4a0a08a32c72a1ca35aad30e89f940a59ef6fdc137ddf8135a50760d7d444",
+        "traffic_signals": "942ff2506603f431f0782a3acdc70fec75d4b15c73b54f1a983c804c60d818af"
+      },
+      "subscore_status": {
+        "access": "real_routed_shortest_distance",
+        "bus": "real",
+        "crossing": "real_traffic_signals_with_grade_separated_exemption",
+        "heat": "provisional_covered_plus_nparks_shade_proxy_heat_only",
+        "rain": "real_routed_covered_length_ratio"
+      },
+      "transit_node_set": {
+        "bus_stop_candidate_radius_m": 300.0,
+        "bus_stop_candidate_selection_radius_m": 305.0,
+        "bus_stop_candidate_tolerance_m": 5.0,
+        "bus_stop_candidates_direct": 6,
+        "mrt_lrt_exit_candidates": 4
+      }
+    },
+    "route_options": {
+      "best_transit": {
+        "best_node": {
+          "exit": "72011",
+          "name": "Blk 322",
+          "routed_m": 162.1,
+          "snap_distance_m": 13.4,
+          "station": "Blk 322",
+          "straight_line_m": 83.7,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.32874, 103.90573",
+            "len_m": 32.4,
+            "location": {
+              "lat": 1.328745,
+              "lon": 103.905731
+            }
+          },
+          {
+            "label": "exposed gap near 1.32818, 103.90543",
+            "len_m": 13.4,
+            "location": {
+              "lat": 1.32818,
+              "lon": 103.905425
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 116.2,
+          "covered_ratio": 0.717,
+          "destination_snap_connector_m": 13.4,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 31.3,
+          "heat_comfort_m": 116.2,
+          "heat_comfort_ratio": 0.717,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 17.9,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 162.1,
+          "shortest_covered_ratio": 0.717,
+          "shortest_m": 162.1,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 71.7,
+          "rain": 71.7
+        },
+        "total": 88.7
+      },
+      "bus": {
+        "best_node": {
+          "exit": "72011",
+          "name": "Blk 322",
+          "routed_m": 162.1,
+          "snap_distance_m": 13.4,
+          "station": "Blk 322",
+          "straight_line_m": 83.7,
+          "type": "bus_stop"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.32874, 103.90573",
+            "len_m": 32.4,
+            "location": {
+              "lat": 1.328745,
+              "lon": 103.905731
+            }
+          },
+          {
+            "label": "exposed gap near 1.32818, 103.90543",
+            "len_m": 13.4,
+            "location": {
+              "lat": 1.32818,
+              "lon": 103.905425
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 116.2,
+          "covered_ratio": 0.717,
+          "destination_snap_connector_m": 13.4,
+          "detour_pct": 0.0,
+          "endpoint_snap_connector_m": 31.3,
+          "heat_comfort_m": 116.2,
+          "heat_comfort_ratio": 0.717,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 17.9,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 162.1,
+          "shortest_covered_ratio": 0.717,
+          "shortest_m": 162.1,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 100.0,
+          "bus": 100.0,
+          "crossing": 100.0,
+          "heat": 71.7,
+          "rain": 71.7
+        },
+        "total": 88.7
+      },
+      "mrt_lrt": {
+        "best_node": {
+          "exit": "Exit A",
+          "name": "UBI MRT STATION Exit A",
+          "routed_m": 951.5,
+          "snap_distance_m": 15.8,
+          "station": "UBI MRT STATION",
+          "straight_line_m": 663.1,
+          "type": "mrt_lrt_exit"
+        },
+        "exposure_gaps": [
+          {
+            "label": "exposed gap near 1.32874, 103.90573",
+            "len_m": 32.4,
+            "location": {
+              "lat": 1.328745,
+              "lon": 103.905731
+            }
+          },
+          {
+            "label": "exposed gap near 1.32965, 103.90330",
+            "len_m": 59.9,
+            "location": {
+              "lat": 1.329653,
+              "lon": 103.903296
+            }
+          },
+          {
+            "label": "exposed gap near 1.32997, 103.89981",
+            "len_m": 15.8,
+            "location": {
+              "lat": 1.329966,
+              "lon": 103.899807
+            }
+          }
+        ],
+        "paths": {
+          "bus_stop_access_connector_m": 0.0,
+          "covered_m": 980.7,
+          "covered_ratio": 0.901,
+          "destination_snap_connector_m": 15.8,
+          "detour_pct": 14.4,
+          "endpoint_snap_connector_m": 33.7,
+          "heat_comfort_m": 980.7,
+          "heat_comfort_ratio": 0.901,
+          "mrt_lrt_exit_access_connector_m": 0.0,
+          "origin_snap_connector_m": 17.9,
+          "routing_type": "sheltered",
+          "shade_m": 0.0,
+          "shade_ratio": 0.0,
+          "sheltered_m": 1088.9,
+          "shortest_covered_ratio": 0.598,
+          "shortest_m": 951.5,
+          "shortest_shade_ratio": 0.0
+        },
+        "state": "SCORED",
+        "subscores": {
+          "access": 24.8,
+          "bus": 100.0,
+          "crossing": 60.0,
+          "heat": 90.1,
+          "rain": 90.1
+        },
+        "total": 67.7
+      }
+    },
+    "state": "SCORED",
+    "subscores": {
+      "access": 100.0,
+      "bus": 100.0,
+      "crossing": 100.0,
+      "heat": 71.7,
+      "rain": 71.7
+    },
+    "total": 88.7
+  }
+]

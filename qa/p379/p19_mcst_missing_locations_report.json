@@ -1,0 +1,69 @@
+{
+  "cache_path": "qa/p379/p19_mcst_missing_onemap_cache.json",
+  "cache_queries": [
+    "11 MATTAR ROAD 378720",
+    "378720",
+    "9 MEYAPPA CHETTIAR ROAD 935456",
+    "935456"
+  ],
+  "cache_written": false,
+  "detail_path": "qa/p19/universe_gap_measurement_detail.json",
+  "generated_at_utc": "2026-08-21T08:32:55.136711+00:00",
+  "located": [],
+  "located_rows": 0,
+  "mcst_missing_rows": 2,
+  "mode": "p379_p19_mcst_missing_locations",
+  "report_path": "qa/p379/p19_mcst_missing_locations_report.json",
+  "unlocated": [
+    {
+      "address": null,
+      "candidate_postals_by_query": {
+        "11 MATTAR ROAD 378720": [
+          "387720"
+        ],
+        "378720": []
+      },
+      "coordinate": null,
+      "development_location": "11 MATTAR ROAD 378720",
+      "development_name": "CANAAN",
+      "found": 1,
+      "matched_postal": null,
+      "matched_query": null,
+      "mc_form_year": 2023,
+      "postal": "378720",
+      "queries": [
+        "11 MATTAR ROAD 378720",
+        "378720"
+      ],
+      "searchval": null,
+      "status_code": 200,
+      "usr_mcno": "4841"
+    },
+    {
+      "address": null,
+      "candidate_postals_by_query": {
+        "9 MEYAPPA CHETTIAR ROAD 935456": [],
+        "935456": []
+      },
+      "coordinate": null,
+      "development_location": "9 MEYAPPA CHETTIAR ROAD 935456",
+      "development_name": "MYRA",
+      "found": 0,
+      "matched_postal": null,
+      "matched_query": null,
+      "mc_form_year": 2024,
+      "postal": "935456",
+      "queries": [
+        "9 MEYAPPA CHETTIAR ROAD 935456",
+        "935456"
+      ],
+      "searchval": null,
+      "status_code": 200,
+      "usr_mcno": "4918"
+    }
+  ],
+  "unlocated_rows": 2,
+  "will_export": false,
+  "will_mutate_p19": false,
+  "will_score": false
+}
