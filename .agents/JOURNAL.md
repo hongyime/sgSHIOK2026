@@ -90,3 +90,4 @@ Machine-specific values in this document use privacy placeholders.
 - 2026-10-10 16:46:21 +08:00 [PRAWN-E14/codex/session-start] branch=main head=eaa677ae dirty=0
 - 2026-10-10 17:13:48 +08:00 [PRAWN-E14/codex/session-start] branch=main head=eaa677ae dirty=0
 - 2026-12-28: added QA evidence that existed only on the 3410 repos drive; key-bearing captures, logs with private addresses and extracted build assets left out.
+- 2026-12-28: upgraded next, vite, certifi, black, filelock, virtualenv for Dependabot alerts; pytest results identical before and after (same pre-existing failures), 3378 web tests and build pass.
