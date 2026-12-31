@@ -56,7 +56,7 @@ Thumbs.db
 
 
 
-# AI / editor dot directories (managed via sourcerepo)
+# AI / editor dot directories (managed via theprawnsource)
 .*
 !.github/
 !.agents/
@@ -90,7 +90,7 @@ Thumbs.db
 skills/
 skills-lock.json
 docs/
-# End AI / editor dot directories (managed via sourcerepo)
+# End AI / editor dot directories (managed via theprawnsource)
 
 # Repository-owned protections, outside the replaceable sourcerepo block.
 !.vercelignore
@@ -99,3 +99,4 @@ venv/
 dist/
 build/
 coverage/
+lefthook-local.yml
