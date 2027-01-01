@@ -12,10 +12,3 @@ condition = "AND"
 paths = ['''^qa/.*''']
 regexes = ['''^[0-9a-f]{64}$''']
 
-# raw/manifest.json holds expired July 2026 AWS STS temporary credentials
-# (2026-07-25/27, expired by design). Scoped to that file AND STS shapes.
-[[allowlists]]
-description = "expired July 2026 AWS STS entries in raw/manifest.json"
-condition = "AND"
-paths = ['''^raw/manifest\.json$''']
-regexes = ['''^(ASIA|ABIA|ACCA)[A-Z2-7]{16}$''', '''^[A-Za-z0-9+/=]{500,}$''']
