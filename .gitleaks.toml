@@ -1,0 +1,21 @@
+title = "sgSHIOK2026 gitleaks config"
+
+[extend]
+useDefault = true
+
+# qa/** cache_key / file-hash values are SHA-256 hex digests (verified
+# 2027-01-01: 76,062 findings, every secret exactly 64 lowercase hex chars),
+# not credentials. Scoped to qa/ paths AND hex64 secret shape only.
+[[allowlists]]
+description = "qa SHA-256 cache_key/file hashes"
+condition = "AND"
+paths = ['''^qa/.*''']
+regexes = ['''^[0-9a-f]{64}$''']
+
+# raw/manifest.json holds expired July 2026 AWS STS temporary credentials
+# (2026-07-25/27, expired by design). Scoped to that file AND STS shapes.
+[[allowlists]]
+description = "expired July 2026 AWS STS entries in raw/manifest.json"
+condition = "AND"
+paths = ['''^raw/manifest\.json$''']
+regexes = ['''^(ASIA|ABIA|ACCA)[A-Z2-7]{16}$''', '''^[A-Za-z0-9+/=]{500,}$''']

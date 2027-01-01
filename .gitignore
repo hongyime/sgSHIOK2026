@@ -100,3 +100,9 @@ dist/
 build/
 coverage/
 lefthook-local.yml
+
+# Chromium QA browser profiles/receipts: disposable local artifacts, never commit.
+qa/**/profile/
+qa/**/browser.json
+!.gitleaks.toml
+!.gitleaksignore
