@@ -1,4 +1,5 @@
 import React from "react";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 const metadataTitle = "S.H.I.O.K. Shelter Map";
 const metadataDescription =
@@ -49,7 +50,7 @@ export default function RootLayout({
         }}
       >
         {children}
-      </body>
+      <SpeedInsights /></body>
     </html>
   );
 }
